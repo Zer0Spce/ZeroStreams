@@ -10,26 +10,6 @@
     "page": "https://ppv.st/live/nfl-network"
   },
   {
-    "name": "Texas Longhorns vs Texas A&M Aggies",
-    "poster": "https://static.ppvservices.st/assets/thumb/e8b1777ba2392937ac1af162a1803fa3-thumbnail.jpg",
-    "tag": "College Football",
-    "category": "American Football",
-    "uri": "cfb/2026-11-27/tex-tam",
-    "starts_at": 1795825800,
-    "ends_at": 1795840200,
-    "page": "https://ppv.st/live/cfb/2026-11-27/tex-tam"
-  },
-  {
-    "name": "West Virginia Mountaineers vs Utah Utes",
-    "poster": "https://static.ppvservices.st/assets/thumb/64cf8a138bda6758ba6a26f1ca39bb4d-thumbnail.jpg",
-    "tag": "College Football",
-    "category": "American Football",
-    "uri": "cfb/2026-11-27/wvu-utah",
-    "starts_at": 1795831200,
-    "ends_at": 1795845600,
-    "page": "https://ppv.st/live/cfb/2026-11-27/wvu-utah"
-  },
-  {
     "name": "Fox Footy",
     "poster": "https://static.ppvservices.st/assets/thumb/514cf8272ec290889a5ce6fd299fb9c8-thumbnail.jpg",
     "tag": "24/7 channel",
@@ -38,76 +18,6 @@
     "starts_at": -60,
     "ends_at": 10740,
     "page": "https://ppv.st/live/247-fox-footy"
-  },
-  {
-    "name": "Atlanta Hawks vs Boston Celtics",
-    "poster": "https://static.ppvservices.st/assets/thumb/9e1d713d51433b3b4ae9828aea173f98-thumbnail.jpg",
-    "tag": "NBA",
-    "category": "Basketball",
-    "uri": "nba/2026-11-27/atl-bos",
-    "starts_at": 1795827600,
-    "ends_at": 1795838400,
-    "page": "https://ppv.st/live/nba/2026-11-27/atl-bos"
-  },
-  {
-    "name": "Memphis Grizzlies vs Minnesota Timberwolves",
-    "poster": "https://static.ppvservices.st/assets/thumb/9b6af34e377a3bfbc75d08462e3ca1a7-thumbnail.jpg",
-    "tag": "NBA",
-    "category": "Basketball",
-    "uri": "nba/2026-11-27/mem-min",
-    "starts_at": 1795829400,
-    "ends_at": 1795840200,
-    "page": "https://ppv.st/live/nba/2026-11-27/mem-min"
-  },
-  {
-    "name": "Dallas Mavericks vs Phoenix Suns",
-    "poster": "https://static.ppvservices.st/assets/thumb/dd45df696a6757e5cff5b6c0eb3ee405-thumbnail.jpg",
-    "tag": "NBA",
-    "category": "Basketball",
-    "uri": "nba/2026-11-27/dal-phx",
-    "starts_at": 1795831200,
-    "ends_at": 1795842000,
-    "page": "https://ppv.st/live/nba/2026-11-27/dal-phx"
-  },
-  {
-    "name": "Los Angeles Lakers vs San Antonio Spurs",
-    "poster": "https://static.ppvservices.st/assets/thumb/d7e2c4dd185f7d9b795cca4f9e9a327e-thumbnail.jpg",
-    "tag": "NBA",
-    "category": "Basketball",
-    "uri": "nba/2026-11-27/lal-sa",
-    "starts_at": 1795833000,
-    "ends_at": 1795843800,
-    "page": "https://ppv.st/live/nba/2026-11-27/lal-sa"
-  },
-  {
-    "name": "Denver Nuggets vs Utah Jazz",
-    "poster": "https://static.ppvservices.st/assets/thumb/4e5dc37469424e4d422f7f5e7c6b41bf-thumbnail.jpg",
-    "tag": "NBA",
-    "category": "Basketball",
-    "uri": "nba/2026-11-27/den-utah",
-    "starts_at": 1795833000,
-    "ends_at": 1795843800,
-    "page": "https://ppv.st/live/nba/2026-11-27/den-utah"
-  },
-  {
-    "name": "New Orleans Pelicans vs Los Angeles Clippers",
-    "poster": "https://static.ppvservices.st/assets/thumb/f71ca46a948baed113f2f71f25ce62c3-thumbnail.jpg",
-    "tag": "NBA",
-    "category": "Basketball",
-    "uri": "nba/2026-11-27/no-lac",
-    "starts_at": 1795833000,
-    "ends_at": 1795843800,
-    "page": "https://ppv.st/live/nba/2026-11-27/no-lac"
-  },
-  {
-    "name": "Golden State Warriors vs Portland Trail Blazers",
-    "poster": "https://static.ppvservices.st/assets/thumb/e4b703576104c3f8fbb7e6e80e69df28-thumbnail.jpg",
-    "tag": "NBA",
-    "category": "Basketball",
-    "uri": "nba/2026-11-27/gs-por",
-    "starts_at": 1795833000,
-    "ends_at": 1795843800,
-    "page": "https://ppv.st/live/nba/2026-11-27/gs-por"
   },
   {
     "name": "Willow",
@@ -130,26 +40,6 @@
     "page": "https://ppv.st/live/247-fox-cricket"
   },
   {
-    "name": "Columbus Crew vs Inter Miami CF",
-    "poster": "https://static.ppvservices.st/assets/thumb/96dc5274feda674f51eacac2d955beac-thumbnail.jpg",
-    "tag": "MLS",
-    "category": "Football",
-    "uri": "mls/2026-11-27/clb-mia",
-    "starts_at": 1795827600,
-    "ends_at": 1795838400,
-    "page": "https://ppv.st/live/mls/2026-11-27/clb-mia"
-  },
-  {
-    "name": "Real Salt Lake vs Vancouver Whitecaps",
-    "poster": "https://static.ppvservices.st/assets/thumb/a69bd9c6b636e2e1ab1fde35c4a8c810-thumbnail.jpg",
-    "tag": "MLS",
-    "category": "Football",
-    "uri": "mls/2026-11-27/rsl-van",
-    "starts_at": 1795834800,
-    "ends_at": 1795845600,
-    "page": "https://ppv.st/live/mls/2026-11-27/rsl-van"
-  },
-  {
     "name": "NHL Network",
     "poster": "https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg",
     "tag": "24/7 channel",
@@ -158,26 +48,6 @@
     "starts_at": 0,
     "ends_at": 14400,
     "page": "https://ppv.st/live/nhl-network-29780"
-  },
-  {
-    "name": "Pittsburgh Penguins vs Buffalo Sabres",
-    "poster": "https://static.ppvservices.st/assets/thumb/96d11bc805680a8ec53c8fb2c872cb99-thumbnail.jpg",
-    "tag": "NHL",
-    "category": "Ice Hockey",
-    "uri": "nhl/2026-11-27/pit-buf",
-    "starts_at": 1795827600,
-    "ends_at": 1795838400,
-    "page": "https://ppv.st/live/nhl/2026-11-27/pit-buf"
-  },
-  {
-    "name": "Seattle Kraken vs Edmonton Oilers",
-    "poster": "https://static.ppvservices.st/assets/thumb/8ac945ebf90d7dfbb9efd9a666732f04-thumbnail.jpg",
-    "tag": "NHL",
-    "category": "Ice Hockey",
-    "uri": "nhl/2026-11-27/sea-edm",
-    "starts_at": 1795827600,
-    "ends_at": 1795838400,
-    "page": "https://ppv.st/live/nhl/2026-11-27/sea-edm"
   },
   {
     "name": "Fox League",
@@ -198,16 +68,6 @@
     "starts_at": 60,
     "ends_at": 10860,
     "page": "https://ppv.st/live/tennis-channel"
-  },
-  {
-    "name": "WWE Friday Night Smackdown",
-    "poster": "https://static.ppvservices.st/assets/thumb/ec7810b68fc39115ce3510bcf9687a63-thumbnail.jpg",
-    "tag": "Wrestling",
-    "category": "Wrestling",
-    "uri": "wwe/2026-11-27",
-    "starts_at": 1795827600,
-    "ends_at": 1795838400,
-    "page": "https://ppv.st/live/wwe/2026-11-27"
   },
   {
     "name": "24/7 South Park",
