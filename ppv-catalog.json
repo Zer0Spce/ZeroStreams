@@ -10,6 +10,96 @@
     "page": "https://ppv.st/live/nfl-network"
   },
   {
+    "name": "Notre Dame Fighting Irish vs Syracuse Orange",
+    "poster": "https://static.ppvservices.st/assets/thumb/59aa176a85de8afa8596d8c5ddca89a6-thumbnail.jpg",
+    "tag": "College Football",
+    "category": "American Football",
+    "uri": "cfb/2026-11-28/nd-syr",
+    "starts_at": 1795885200,
+    "ends_at": 1795899600,
+    "page": "https://ppv.st/live/cfb/2026-11-28/nd-syr"
+  },
+  {
+    "name": "Boston College Eagles vs Miami Hurricanes",
+    "poster": "https://static.ppvservices.st/assets/thumb/99db668bcd232d81b865b4c9fadcc85c-thumbnail.jpg",
+    "tag": "College Football",
+    "category": "American Football",
+    "uri": "cfb/2026-11-28/bc-mia",
+    "starts_at": 1795885200,
+    "ends_at": 1795899600,
+    "page": "https://ppv.st/live/cfb/2026-11-28/bc-mia"
+  },
+  {
+    "name": "Michigan Wolverines vs Ohio State Buckeyes",
+    "poster": "https://static.ppvservices.st/assets/thumb/c850aea120817cc438a77607204d8227-thumbnail.jpg",
+    "tag": "College Football",
+    "category": "American Football",
+    "uri": "cfb/2026-11-28/mich-osu",
+    "starts_at": 1795885200,
+    "ends_at": 1795899600,
+    "page": "https://ppv.st/live/cfb/2026-11-28/mich-osu"
+  },
+  {
+    "name": "Louisville Cardinals vs Kentucky Wildcats",
+    "poster": "https://static.ppvservices.st/assets/thumb/311b5a941602397266927e462c6f7545-thumbnail.jpg",
+    "tag": "College Football",
+    "category": "American Football",
+    "uri": "cfb/2026-11-28/lou-uk",
+    "starts_at": 1795885200,
+    "ends_at": 1795899600,
+    "page": "https://ppv.st/live/cfb/2026-11-28/lou-uk"
+  },
+  {
+    "name": "South Carolina Gamecocks vs Clemson Tigers",
+    "poster": "https://static.ppvservices.st/assets/thumb/6aa4e2150b402ced094e1d7088444055-thumbnail.jpg",
+    "tag": "College Football",
+    "category": "American Football",
+    "uri": "cfb/2026-11-28/sc-clem",
+    "starts_at": 1795896000,
+    "ends_at": 1795910400,
+    "page": "https://ppv.st/live/cfb/2026-11-28/sc-clem"
+  },
+  {
+    "name": "Georgia Tech Yellow Jackets vs Georgia Bulldogs",
+    "poster": "https://static.ppvservices.st/assets/thumb/a21fd08169ad357bada2af18982fd9b9-thumbnail.jpg",
+    "tag": "College Football",
+    "category": "American Football",
+    "uri": "cfb/2026-11-28/gt-uga",
+    "starts_at": 1795897800,
+    "ends_at": 1795912200,
+    "page": "https://ppv.st/live/cfb/2026-11-28/gt-uga"
+  },
+  {
+    "name": "USC Trojans vs UCLA Bruins",
+    "poster": "https://static.ppvservices.st/assets/thumb/e538a87d708b9da344bfd5baadf03781-thumbnail.jpg",
+    "tag": "College Football",
+    "category": "American Football",
+    "uri": "cfb/2026-11-28/usc-ucla",
+    "starts_at": 1795897800,
+    "ends_at": 1795912200,
+    "page": "https://ppv.st/live/cfb/2026-11-28/usc-ucla"
+  },
+  {
+    "name": "Cincinnati Bearcats vs BYU Cougars",
+    "poster": "https://static.ppvservices.st/assets/thumb/b999a9fdcb4b23c1753cce02b0450598-thumbnail.jpg",
+    "tag": "College Football",
+    "category": "American Football",
+    "uri": "cfb/2026-11-28/cin-byu",
+    "starts_at": 1795897800,
+    "ends_at": 1795912200,
+    "page": "https://ppv.st/live/cfb/2026-11-28/cin-byu"
+  },
+  {
+    "name": "Duke Blue Devils vs Wake Forest Demon Deacons",
+    "poster": "https://static.ppvservices.st/assets/thumb/0b16522b909728d85f806883216e14f8-thumbnail.jpg",
+    "tag": "College Football",
+    "category": "American Football",
+    "uri": "cfb/2026-11-28/duke-wake",
+    "starts_at": 1795897800,
+    "ends_at": 1795912200,
+    "page": "https://ppv.st/live/cfb/2026-11-28/duke-wake"
+  },
+  {
     "name": "Fox Footy",
     "poster": "https://static.ppvservices.st/assets/thumb/514cf8272ec290889a5ce6fd299fb9c8-thumbnail.jpg",
     "tag": "24/7 channel",
@@ -18,6 +108,16 @@
     "starts_at": -60,
     "ends_at": 10740,
     "page": "https://ppv.st/live/247-fox-footy"
+  },
+  {
+    "name": "Agit Kabayel vs Nelson Hysa",
+    "poster": "https://static.ppvservices.st/assets/thumb/b6f09a7b0c2400a1211145b2fa1a41ad-thumbnail.jpg",
+    "tag": "Boxing",
+    "category": "Combat Sports",
+    "uri": "agit-kabayel-vs-nelson-hysa-33084",
+    "starts_at": 1795888800,
+    "ends_at": 1795910400,
+    "page": "https://ppv.st/live/agit-kabayel-vs-nelson-hysa-33084"
   },
   {
     "name": "Willow",
@@ -38,6 +138,56 @@
     "starts_at": -3600,
     "ends_at": 10800,
     "page": "https://ppv.st/live/247-fox-cricket"
+  },
+  {
+    "name": "Players Championship Finals | Day 2 Session 2",
+    "poster": "https://static.ppvservices.st/assets/thumb/aaceb79bab84f3b63d778d5ec12c796b-thumbnail.jpg",
+    "tag": "Darts",
+    "category": "Darts",
+    "uri": "players-championship-finals--day-2-session-2-33043",
+    "starts_at": 1795892400,
+    "ends_at": 1795906800,
+    "page": "https://ppv.st/live/players-championship-finals--day-2-session-2-33043"
+  },
+  {
+    "name": "Houston Dynamo FC vs San Jose Earthquakes",
+    "poster": "https://static.ppvservices.st/assets/thumb/64df67d1f17179875dbf4299cf9cb4b0-thumbnail.jpg",
+    "tag": "MLS",
+    "category": "Football",
+    "uri": "mls/2026-11-28/hou-sj",
+    "starts_at": 1795894200,
+    "ends_at": 1795905000,
+    "page": "https://ppv.st/live/mls/2026-11-28/hou-sj"
+  },
+  {
+    "name": "Inter Milan vs Genoa",
+    "poster": "https://static.ppvservices.st/assets/thumb/91e08dbfd074134b3189c8a6a20fd244-thumbnail.jpg",
+    "tag": "Serie A",
+    "category": "Football",
+    "uri": "seriea/2026-11-28/int-gen",
+    "starts_at": 1795895100,
+    "ends_at": 1795904100,
+    "page": "https://ppv.st/live/seriea/2026-11-28/int-gen"
+  },
+  {
+    "name": "Real Madrid vs Alav\u00e9s",
+    "poster": "https://static.ppvservices.st/assets/thumb/f95a111da4b9c7a3a69ff9f47462a984-thumbnail.jpg",
+    "tag": "LaLiga",
+    "category": "Football",
+    "uri": "laliga/2026-11-28/rma-ala",
+    "starts_at": 1795896000,
+    "ends_at": 1795905000,
+    "page": "https://ppv.st/live/laliga/2026-11-28/rma-ala"
+  },
+  {
+    "name": "SC Cambuur vs Sparta Rotterdam",
+    "poster": "https://static.ppvservices.st/assets/thumb/501080b1c9bbc15d7bd6a58de11fddc8-thumbnail.jpg",
+    "tag": "Eredivisie",
+    "category": "Football",
+    "uri": "eredivisie/2026-11-28/cam-spa",
+    "starts_at": 1795896000,
+    "ends_at": 1795905000,
+    "page": "https://ppv.st/live/eredivisie/2026-11-28/cam-spa"
   },
   {
     "name": "NHL Network",
