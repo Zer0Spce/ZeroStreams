@@ -10,94 +10,84 @@
     "page": "https://ppv.st/live/nfl-network"
   },
   {
-    "name": "Notre Dame Fighting Irish vs Syracuse Orange",
-    "poster": "https://static.ppvservices.st/assets/thumb/59aa176a85de8afa8596d8c5ddca89a6-thumbnail.jpg",
+    "name": "Boise State Broncos vs Colorado State Rams",
+    "poster": "https://static.ppvservices.st/assets/thumb/85d06488c23a32026c78ae48a40c0f13-thumbnail.jpg",
     "tag": "College Football",
     "category": "American Football",
-    "uri": "cfb/2026-11-28/nd-syr",
-    "starts_at": 1795885200,
-    "ends_at": 1795899600,
-    "page": "https://ppv.st/live/cfb/2026-11-28/nd-syr"
+    "uri": "cfb/2026-11-28/bois-csu",
+    "starts_at": 1795906800,
+    "ends_at": 1795921200,
+    "page": "https://ppv.st/live/cfb/2026-11-28/bois-csu"
   },
   {
-    "name": "Boston College Eagles vs Miami Hurricanes",
-    "poster": "https://static.ppvservices.st/assets/thumb/99db668bcd232d81b865b4c9fadcc85c-thumbnail.jpg",
+    "name": "San Diego State Aztecs vs Washington State Cougars",
+    "poster": "https://static.ppvservices.st/assets/thumb/06389693858d474c88da69f17bf0fd24-thumbnail.jpg",
     "tag": "College Football",
     "category": "American Football",
-    "uri": "cfb/2026-11-28/bc-mia",
-    "starts_at": 1795885200,
-    "ends_at": 1795899600,
-    "page": "https://ppv.st/live/cfb/2026-11-28/bc-mia"
+    "uri": "cfb/2026-11-28/sdsu-wsu",
+    "starts_at": 1795908600,
+    "ends_at": 1795923000,
+    "page": "https://ppv.st/live/cfb/2026-11-28/sdsu-wsu"
   },
   {
-    "name": "Michigan Wolverines vs Ohio State Buckeyes",
-    "poster": "https://static.ppvservices.st/assets/thumb/c850aea120817cc438a77607204d8227-thumbnail.jpg",
+    "name": "Purdue Boilermakers vs Indiana Hoosiers",
+    "poster": "https://static.ppvservices.st/assets/thumb/5b4727e34e341966427f63cc88dc35a8-thumbnail.jpg",
     "tag": "College Football",
     "category": "American Football",
-    "uri": "cfb/2026-11-28/mich-osu",
-    "starts_at": 1795885200,
-    "ends_at": 1795899600,
-    "page": "https://ppv.st/live/cfb/2026-11-28/mich-osu"
+    "uri": "cfb/2026-11-28/pur-iu",
+    "starts_at": 1795910400,
+    "ends_at": 1795924800,
+    "page": "https://ppv.st/live/cfb/2026-11-28/pur-iu"
   },
   {
-    "name": "Louisville Cardinals vs Kentucky Wildcats",
-    "poster": "https://static.ppvservices.st/assets/thumb/311b5a941602397266927e462c6f7545-thumbnail.jpg",
+    "name": "Tennessee Volunteers vs Vanderbilt Commodores",
+    "poster": "https://static.ppvservices.st/assets/thumb/10423b41f5e21860a7f38e8116ecfa11-thumbnail.jpg",
     "tag": "College Football",
     "category": "American Football",
-    "uri": "cfb/2026-11-28/lou-uk",
-    "starts_at": 1795885200,
-    "ends_at": 1795899600,
-    "page": "https://ppv.st/live/cfb/2026-11-28/lou-uk"
+    "uri": "cfb/2026-11-28/tenn-van",
+    "starts_at": 1795910400,
+    "ends_at": 1795924800,
+    "page": "https://ppv.st/live/cfb/2026-11-28/tenn-van"
   },
   {
-    "name": "South Carolina Gamecocks vs Clemson Tigers",
-    "poster": "https://static.ppvservices.st/assets/thumb/6aa4e2150b402ced094e1d7088444055-thumbnail.jpg",
+    "name": "Auburn Tigers vs Alabama Crimson Tide",
+    "poster": "https://static.ppvservices.st/assets/thumb/e47359e97191b8ff6765ff230de30031-thumbnail.jpg",
     "tag": "College Football",
     "category": "American Football",
-    "uri": "cfb/2026-11-28/sc-clem",
-    "starts_at": 1795896000,
-    "ends_at": 1795910400,
-    "page": "https://ppv.st/live/cfb/2026-11-28/sc-clem"
+    "uri": "cfb/2026-11-28/aub-ala",
+    "starts_at": 1795912200,
+    "ends_at": 1795926600,
+    "page": "https://ppv.st/live/cfb/2026-11-28/aub-ala"
   },
   {
-    "name": "Georgia Tech Yellow Jackets vs Georgia Bulldogs",
-    "poster": "https://static.ppvservices.st/assets/thumb/a21fd08169ad357bada2af18982fd9b9-thumbnail.jpg",
+    "name": "Washington Huskies vs Oregon Ducks",
+    "poster": "https://static.ppvservices.st/assets/thumb/e80e7bf1fbd1ab01bf9b2bcf7e3a9234-thumbnail.jpg",
     "tag": "College Football",
     "category": "American Football",
-    "uri": "cfb/2026-11-28/gt-uga",
-    "starts_at": 1795897800,
-    "ends_at": 1795912200,
-    "page": "https://ppv.st/live/cfb/2026-11-28/gt-uga"
+    "uri": "cfb/2026-11-28/wash-ore",
+    "starts_at": 1795912200,
+    "ends_at": 1795926600,
+    "page": "https://ppv.st/live/cfb/2026-11-28/wash-ore"
   },
   {
-    "name": "USC Trojans vs UCLA Bruins",
-    "poster": "https://static.ppvservices.st/assets/thumb/e538a87d708b9da344bfd5baadf03781-thumbnail.jpg",
+    "name": "Arizona State Sun Devils vs Arizona Wildcats",
+    "poster": "https://static.ppvservices.st/assets/thumb/ae802ae94c7907586ecde4b5f8f0bfc2-thumbnail.jpg",
     "tag": "College Football",
     "category": "American Football",
-    "uri": "cfb/2026-11-28/usc-ucla",
-    "starts_at": 1795897800,
-    "ends_at": 1795912200,
-    "page": "https://ppv.st/live/cfb/2026-11-28/usc-ucla"
+    "uri": "cfb/2026-11-28/asu-ariz",
+    "starts_at": 1795917600,
+    "ends_at": 1795932000,
+    "page": "https://ppv.st/live/cfb/2026-11-28/asu-ariz"
   },
   {
-    "name": "Cincinnati Bearcats vs BYU Cougars",
-    "poster": "https://static.ppvservices.st/assets/thumb/b999a9fdcb4b23c1753cce02b0450598-thumbnail.jpg",
+    "name": "Baylor Bears vs Houston Cougars",
+    "poster": "https://static.ppvservices.st/assets/thumb/02caffe3f7edefaa97a405f15be10a4d-thumbnail.jpg",
     "tag": "College Football",
     "category": "American Football",
-    "uri": "cfb/2026-11-28/cin-byu",
-    "starts_at": 1795897800,
-    "ends_at": 1795912200,
-    "page": "https://ppv.st/live/cfb/2026-11-28/cin-byu"
-  },
-  {
-    "name": "Duke Blue Devils vs Wake Forest Demon Deacons",
-    "poster": "https://static.ppvservices.st/assets/thumb/0b16522b909728d85f806883216e14f8-thumbnail.jpg",
-    "tag": "College Football",
-    "category": "American Football",
-    "uri": "cfb/2026-11-28/duke-wake",
-    "starts_at": 1795897800,
-    "ends_at": 1795912200,
-    "page": "https://ppv.st/live/cfb/2026-11-28/duke-wake"
+    "uri": "cfb/2026-11-28/bay-hou",
+    "starts_at": 1795919400,
+    "ends_at": 1795933800,
+    "page": "https://ppv.st/live/cfb/2026-11-28/bay-hou"
   },
   {
     "name": "Fox Footy",
@@ -110,14 +100,34 @@
     "page": "https://ppv.st/live/247-fox-footy"
   },
   {
-    "name": "Agit Kabayel vs Nelson Hysa",
-    "poster": "https://static.ppvservices.st/assets/thumb/b6f09a7b0c2400a1211145b2fa1a41ad-thumbnail.jpg",
-    "tag": "Boxing",
-    "category": "Combat Sports",
-    "uri": "agit-kabayel-vs-nelson-hysa-33084",
-    "starts_at": 1795888800,
-    "ends_at": 1795910400,
-    "page": "https://ppv.st/live/agit-kabayel-vs-nelson-hysa-33084"
+    "name": "Indiana Pacers vs Chicago Bulls",
+    "poster": "https://static.ppvservices.st/assets/thumb/60612847b66b8b639e7d61e1371140bf-thumbnail.jpg",
+    "tag": "NBA",
+    "category": "Basketball",
+    "uri": "nba/2026-11-28/ind-chi",
+    "starts_at": 1795914000,
+    "ends_at": 1795924800,
+    "page": "https://ppv.st/live/nba/2026-11-28/ind-chi"
+  },
+  {
+    "name": "Oklahoma City Thunder vs Milwaukee Bucks",
+    "poster": "https://static.ppvservices.st/assets/thumb/5123de18068cf2a9ecddf921f534aa54-thumbnail.jpg",
+    "tag": "NBA",
+    "category": "Basketball",
+    "uri": "nba/2026-11-28/okc-mil",
+    "starts_at": 1795914000,
+    "ends_at": 1795924800,
+    "page": "https://ppv.st/live/nba/2026-11-28/okc-mil"
+  },
+  {
+    "name": "Philadelphia 76ers vs Houston Rockets",
+    "poster": "https://static.ppvservices.st/assets/thumb/d36cdd85ff94a73fc6753114f3861a1e-thumbnail.jpg",
+    "tag": "NBA",
+    "category": "Basketball",
+    "uri": "nba/2026-11-28/phi-hou",
+    "starts_at": 1795915800,
+    "ends_at": 1795926600,
+    "page": "https://ppv.st/live/nba/2026-11-28/phi-hou"
   },
   {
     "name": "Willow",
@@ -140,54 +150,14 @@
     "page": "https://ppv.st/live/247-fox-cricket"
   },
   {
-    "name": "Players Championship Finals | Day 2 Session 2",
-    "poster": "https://static.ppvservices.st/assets/thumb/aaceb79bab84f3b63d778d5ec12c796b-thumbnail.jpg",
-    "tag": "Darts",
-    "category": "Darts",
-    "uri": "players-championship-finals--day-2-session-2-33043",
-    "starts_at": 1795892400,
-    "ends_at": 1795906800,
-    "page": "https://ppv.st/live/players-championship-finals--day-2-session-2-33043"
-  },
-  {
-    "name": "Houston Dynamo FC vs San Jose Earthquakes",
-    "poster": "https://static.ppvservices.st/assets/thumb/64df67d1f17179875dbf4299cf9cb4b0-thumbnail.jpg",
+    "name": "LAFC vs St. Louis CITY SC",
+    "poster": "https://static.ppvservices.st/assets/thumb/18dbadd6d24f234aa7669956eab5b8cf-thumbnail.jpg",
     "tag": "MLS",
     "category": "Football",
-    "uri": "mls/2026-11-28/hou-sj",
-    "starts_at": 1795894200,
-    "ends_at": 1795905000,
-    "page": "https://ppv.st/live/mls/2026-11-28/hou-sj"
-  },
-  {
-    "name": "Inter Milan vs Genoa",
-    "poster": "https://static.ppvservices.st/assets/thumb/91e08dbfd074134b3189c8a6a20fd244-thumbnail.jpg",
-    "tag": "Serie A",
-    "category": "Football",
-    "uri": "seriea/2026-11-28/int-gen",
-    "starts_at": 1795895100,
-    "ends_at": 1795904100,
-    "page": "https://ppv.st/live/seriea/2026-11-28/int-gen"
-  },
-  {
-    "name": "Real Madrid vs Alav\u00e9s",
-    "poster": "https://static.ppvservices.st/assets/thumb/f95a111da4b9c7a3a69ff9f47462a984-thumbnail.jpg",
-    "tag": "LaLiga",
-    "category": "Football",
-    "uri": "laliga/2026-11-28/rma-ala",
-    "starts_at": 1795896000,
-    "ends_at": 1795905000,
-    "page": "https://ppv.st/live/laliga/2026-11-28/rma-ala"
-  },
-  {
-    "name": "SC Cambuur vs Sparta Rotterdam",
-    "poster": "https://static.ppvservices.st/assets/thumb/501080b1c9bbc15d7bd6a58de11fddc8-thumbnail.jpg",
-    "tag": "Eredivisie",
-    "category": "Football",
-    "uri": "eredivisie/2026-11-28/cam-spa",
-    "starts_at": 1795896000,
-    "ends_at": 1795905000,
-    "page": "https://ppv.st/live/eredivisie/2026-11-28/cam-spa"
+    "uri": "mls/2026-11-28/lafc-stl",
+    "starts_at": 1795915800,
+    "ends_at": 1795926600,
+    "page": "https://ppv.st/live/mls/2026-11-28/lafc-stl"
   },
   {
     "name": "NHL Network",
@@ -198,6 +168,106 @@
     "starts_at": 0,
     "ends_at": 14400,
     "page": "https://ppv.st/live/nhl-network-29780"
+  },
+  {
+    "name": "Nashville Predators vs Detroit Red Wings",
+    "poster": "https://static.ppvservices.st/assets/thumb/61c2aa1e2b2c6867d4482dd75d254e28-thumbnail.jpg",
+    "tag": "NHL",
+    "category": "Ice Hockey",
+    "uri": "nhl/2026-11-28/nsh-det",
+    "starts_at": 1795910400,
+    "ends_at": 1795921200,
+    "page": "https://ppv.st/live/nhl/2026-11-28/nsh-det"
+  },
+  {
+    "name": "Winnipeg Jets vs New Jersey Devils",
+    "poster": "https://static.ppvservices.st/assets/thumb/1a928ecf0c569752a982288aa00a84c7-thumbnail.jpg",
+    "tag": "NHL",
+    "category": "Ice Hockey",
+    "uri": "nhl/2026-11-28/wpg-nj",
+    "starts_at": 1795910400,
+    "ends_at": 1795921200,
+    "page": "https://ppv.st/live/nhl/2026-11-28/wpg-nj"
+  },
+  {
+    "name": "Calgary Flames vs New York Rangers",
+    "poster": "https://static.ppvservices.st/assets/thumb/3816d97b6e1c7204e0c2a8e89faf80c0-thumbnail.jpg",
+    "tag": "NHL",
+    "category": "Ice Hockey",
+    "uri": "nhl/2026-11-28/cgy-nyr",
+    "starts_at": 1795910400,
+    "ends_at": 1795921200,
+    "page": "https://ppv.st/live/nhl/2026-11-28/cgy-nyr"
+  },
+  {
+    "name": "Toronto Maple Leafs vs Pittsburgh Penguins",
+    "poster": "https://static.ppvservices.st/assets/thumb/f624f8be133f88d8adeb92c609773e0b-thumbnail.jpg",
+    "tag": "NHL",
+    "category": "Ice Hockey",
+    "uri": "nhl/2026-11-28/tor-pit",
+    "starts_at": 1795910400,
+    "ends_at": 1795921200,
+    "page": "https://ppv.st/live/nhl/2026-11-28/tor-pit"
+  },
+  {
+    "name": "Ottawa Senators vs Carolina Hurricanes",
+    "poster": "https://static.ppvservices.st/assets/thumb/ea96280181d73695c4a086213c400df7-thumbnail.jpg",
+    "tag": "NHL",
+    "category": "Ice Hockey",
+    "uri": "nhl/2026-11-28/ott-car",
+    "starts_at": 1795910400,
+    "ends_at": 1795921200,
+    "page": "https://ppv.st/live/nhl/2026-11-28/ott-car"
+  },
+  {
+    "name": "Washington Capitals vs St. Louis Blues",
+    "poster": "https://static.ppvservices.st/assets/thumb/3ddd55c7d47570d149d80204a49b0762-thumbnail.jpg",
+    "tag": "NHL",
+    "category": "Ice Hockey",
+    "uri": "nhl/2026-11-28/wsh-stl",
+    "starts_at": 1795910400,
+    "ends_at": 1795921200,
+    "page": "https://ppv.st/live/nhl/2026-11-28/wsh-stl"
+  },
+  {
+    "name": "New York Islanders vs Philadelphia Flyers",
+    "poster": "https://static.ppvservices.st/assets/thumb/7a0cf2fcfb7eed3dfa653be027c4743f-thumbnail.jpg",
+    "tag": "NHL",
+    "category": "Ice Hockey",
+    "uri": "nhl/2026-11-28/nyi-phi",
+    "starts_at": 1795912200,
+    "ends_at": 1795923000,
+    "page": "https://ppv.st/live/nhl/2026-11-28/nyi-phi"
+  },
+  {
+    "name": "Utah Mammoth vs Dallas Stars",
+    "poster": "https://static.ppvservices.st/assets/thumb/f21b87541056b5610ffa0cc67121c568-thumbnail.jpg",
+    "tag": "NHL",
+    "category": "Ice Hockey",
+    "uri": "nhl/2026-11-28/uta-dal",
+    "starts_at": 1795914000,
+    "ends_at": 1795924800,
+    "page": "https://ppv.st/live/nhl/2026-11-28/uta-dal"
+  },
+  {
+    "name": "San Jose Sharks vs Colorado Avalanche",
+    "poster": "https://static.ppvservices.st/assets/thumb/2889883eb3fd430cf17012175a70a57a-thumbnail.jpg",
+    "tag": "NHL",
+    "category": "Ice Hockey",
+    "uri": "nhl/2026-11-28/sj-col",
+    "starts_at": 1795917600,
+    "ends_at": 1795928400,
+    "page": "https://ppv.st/live/nhl/2026-11-28/sj-col"
+  },
+  {
+    "name": "Anaheim Ducks vs Los Angeles Kings",
+    "poster": "https://static.ppvservices.st/assets/thumb/a5663630e489d6790995fbe3cf201128-thumbnail.jpg",
+    "tag": "NHL",
+    "category": "Ice Hockey",
+    "uri": "nhl/2026-11-28/ana-la",
+    "starts_at": 1795917600,
+    "ends_at": 1795928400,
+    "page": "https://ppv.st/live/nhl/2026-11-28/ana-la"
   },
   {
     "name": "Fox League",
@@ -218,6 +288,26 @@
     "starts_at": 60,
     "ends_at": 10860,
     "page": "https://ppv.st/live/tennis-channel"
+  },
+  {
+    "name": "WWE Survivor Series: WarGames",
+    "poster": "https://static.ppvservices.st/assets/thumb/98f83fafc8f8165ae196ebe6e614ebcf-thumbnail.jpg",
+    "tag": "Wrestling",
+    "category": "Wrestling",
+    "uri": "wwe-survivor-series-wargames-33085",
+    "starts_at": 1795906800,
+    "ends_at": 1795924800,
+    "page": "https://ppv.st/live/wwe-survivor-series-wargames-33085"
+  },
+  {
+    "name": "AEW Saturday Night Collision",
+    "poster": "https://static.ppvservices.st/assets/thumb/6e29b1bb679dd5133c85bbaadc2c4b13-thumbnail.jpg",
+    "tag": "Wrestling",
+    "category": "Wrestling",
+    "uri": "aew/2026-11-28",
+    "starts_at": 1795914000,
+    "ends_at": 1795924800,
+    "page": "https://ppv.st/live/aew/2026-11-28"
   },
   {
     "name": "24/7 South Park",
