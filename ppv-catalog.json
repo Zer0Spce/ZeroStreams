@@ -10,6 +10,86 @@
     "page": "https://ppv.st/live/nfl-network"
   },
   {
+    "name": "New Orleans Saints vs Cincinnati Bengals",
+    "poster": "https://static.ppvservices.st/assets/thumb/04515848d29837bb5bed84d1257c6c77-thumbnail.jpg",
+    "tag": "NFL",
+    "category": "American Football",
+    "uri": "nfl/2026-11-29/no-cin",
+    "starts_at": 1795975200,
+    "ends_at": 1795989600,
+    "page": "https://ppv.st/live/nfl/2026-11-29/no-cin"
+  },
+  {
+    "name": "New York Giants vs Indianapolis Colts",
+    "poster": "https://static.ppvservices.st/assets/thumb/5911dded8e6ccdfca954b885b0afe8e2-thumbnail.jpg",
+    "tag": "NFL",
+    "category": "American Football",
+    "uri": "nfl/2026-11-29/nyg-ind",
+    "starts_at": 1795975200,
+    "ends_at": 1795989600,
+    "page": "https://ppv.st/live/nfl/2026-11-29/nyg-ind"
+  },
+  {
+    "name": "New York Jets vs Miami Dolphins",
+    "poster": "https://static.ppvservices.st/assets/thumb/5dc3b2bb64b0b3359d07f084bc8bd2fd-thumbnail.jpg",
+    "tag": "NFL",
+    "category": "American Football",
+    "uri": "nfl/2026-11-29/nyj-mia",
+    "starts_at": 1795975200,
+    "ends_at": 1795989600,
+    "page": "https://ppv.st/live/nfl/2026-11-29/nyj-mia"
+  },
+  {
+    "name": "Atlanta Falcons vs Minnesota Vikings",
+    "poster": "https://static.ppvservices.st/assets/thumb/fab8e930e9ef6ad257643d965aeea32c-thumbnail.jpg",
+    "tag": "NFL",
+    "category": "American Football",
+    "uri": "nfl/2026-11-29/atl-min",
+    "starts_at": 1795975200,
+    "ends_at": 1795989600,
+    "page": "https://ppv.st/live/nfl/2026-11-29/atl-min"
+  },
+  {
+    "name": "Tennessee Titans vs Jacksonville Jaguars",
+    "poster": "https://static.ppvservices.st/assets/thumb/67a77fa58b7c1067df3eeb4dac46f6a5-thumbnail.jpg",
+    "tag": "NFL",
+    "category": "American Football",
+    "uri": "nfl/2026-11-29/ten-jax",
+    "starts_at": 1795975200,
+    "ends_at": 1795989600,
+    "page": "https://ppv.st/live/nfl/2026-11-29/ten-jax"
+  },
+  {
+    "name": "Baltimore Ravens vs Houston Texans",
+    "poster": "https://static.ppvservices.st/assets/thumb/e1ddb27c82e98dae7d3c8659d35b0075-thumbnail.jpg",
+    "tag": "NFL",
+    "category": "American Football",
+    "uri": "nfl/2026-11-29/bal-hou",
+    "starts_at": 1795975200,
+    "ends_at": 1795989600,
+    "page": "https://ppv.st/live/nfl/2026-11-29/bal-hou"
+  },
+  {
+    "name": "NFL RedZone",
+    "poster": "https://static.ppvservices.st/assets/thumb/a66bbcaa04317bdc032f473fdc8c9add-thumbnail.jpg",
+    "tag": "NFL",
+    "category": "American Football",
+    "uri": "nfl-redzone-33106",
+    "starts_at": 1795975200,
+    "ends_at": 1796000400,
+    "page": "https://ppv.st/live/nfl-redzone-33106"
+  },
+  {
+    "name": "New England Patriots vs Los Angeles Chargers",
+    "poster": "https://static.ppvservices.st/assets/thumb/cfd9177a9fc43bf1390c1cad8cfa3688-thumbnail.jpg",
+    "tag": "NFL",
+    "category": "American Football",
+    "uri": "nfl/2026-11-29/ne-lac",
+    "starts_at": 1795986300,
+    "ends_at": 1796000700,
+    "page": "https://ppv.st/live/nfl/2026-11-29/ne-lac"
+  },
+  {
     "name": "Fox Footy",
     "poster": "https://static.ppvservices.st/assets/thumb/514cf8272ec290889a5ce6fd299fb9c8-thumbnail.jpg",
     "tag": "24/7 channel",
@@ -18,6 +98,46 @@
     "starts_at": -60,
     "ends_at": 10740,
     "page": "https://ppv.st/live/247-fox-footy"
+  },
+  {
+    "name": "Miami Heat vs Cleveland Cavaliers",
+    "poster": "https://static.ppvservices.st/assets/thumb/4a56361ce0e0de05042b64a58a980b89-thumbnail.jpg",
+    "tag": "NBA",
+    "category": "Basketball",
+    "uri": "nba/2026-11-29/mia-cle",
+    "starts_at": 1795984200,
+    "ends_at": 1795995000,
+    "page": "https://ppv.st/live/nba/2026-11-29/mia-cle"
+  },
+  {
+    "name": "Los Angeles Lakers vs Memphis Grizzlies",
+    "poster": "https://static.ppvservices.st/assets/thumb/83aaa97845449755481889c3826c1413-thumbnail.jpg",
+    "tag": "NBA",
+    "category": "Basketball",
+    "uri": "nba/2026-11-29/lal-mem",
+    "starts_at": 1795986000,
+    "ends_at": 1795996800,
+    "page": "https://ppv.st/live/nba/2026-11-29/lal-mem"
+  },
+  {
+    "name": "Boston Celtics vs San Antonio Spurs",
+    "poster": "https://static.ppvservices.st/assets/thumb/d6d8d669397891478cf14725c21de54d-thumbnail.jpg",
+    "tag": "NBA",
+    "category": "Basketball",
+    "uri": "nba/2026-11-29/bos-sa",
+    "starts_at": 1795986000,
+    "ends_at": 1795996800,
+    "page": "https://ppv.st/live/nba/2026-11-29/bos-sa"
+  },
+  {
+    "name": "Queens University Royals vs Houston Cougars",
+    "poster": "https://static.ppvservices.st/assets/thumb/cb2e07645094b5c1c3bfb3c38b76cfa4-thumbnail.jpg",
+    "tag": "College Basketball",
+    "category": "Basketball",
+    "uri": "cbb/2026-11-29/quc-hou",
+    "starts_at": 1795986000,
+    "ends_at": 1795996800,
+    "page": "https://ppv.st/live/cbb/2026-11-29/quc-hou"
   },
   {
     "name": "Willow",
@@ -40,44 +160,44 @@
     "page": "https://ppv.st/live/247-fox-cricket"
   },
   {
-    "name": "ADO Den Haag vs FC Utrecht",
-    "poster": "https://static.ppvservices.st/assets/thumb/a37d82232df8cd9529032ff61e1da7ec-thumbnail.jpg",
+    "name": "Players Championship Finals | Day 3 Session 2",
+    "poster": "https://static.ppvservices.st/assets/thumb/aaceb79bab84f3b63d778d5ec12c796b-thumbnail.jpg",
+    "tag": "Darts",
+    "category": "Darts",
+    "uri": "players-championship-finals--day-3-session-2-33047",
+    "starts_at": 1795978800,
+    "ends_at": 1795993200,
+    "page": "https://ppv.st/live/players-championship-finals--day-3-session-2-33047"
+  },
+  {
+    "name": "NEC Nijmegen vs FC Twente",
+    "poster": "https://static.ppvservices.st/assets/thumb/35085efea6f0b4e308787f6bc4c2c3e6-thumbnail.jpg",
     "tag": "Eredivisie",
     "category": "Football",
-    "uri": "eredivisie/2026-11-29/ado-utr",
-    "starts_at": 1795950900,
-    "ends_at": 1795959900,
-    "page": "https://ppv.st/live/eredivisie/2026-11-29/ado-utr"
+    "uri": "eredivisie/2026-11-29/nec-twe",
+    "starts_at": 1795978800,
+    "ends_at": 1795987800,
+    "page": "https://ppv.st/live/eredivisie/2026-11-29/nec-twe"
   },
   {
-    "name": "Udinese vs Fiorentina",
-    "poster": "https://static.ppvservices.st/assets/thumb/371acd6d6fee618b84000e867387d934-thumbnail.jpg",
+    "name": "Como vs Juventus",
+    "poster": "https://static.ppvservices.st/assets/thumb/cd1f89ba736e180d1377203cba11f055-thumbnail.jpg",
     "tag": "Serie A",
     "category": "Football",
-    "uri": "seriea/2026-11-29/udi-fio",
-    "starts_at": 1795951800,
-    "ends_at": 1795960800,
-    "page": "https://ppv.st/live/seriea/2026-11-29/udi-fio"
+    "uri": "seriea/2026-11-29/como-juv",
+    "starts_at": 1795981500,
+    "ends_at": 1795990500,
+    "page": "https://ppv.st/live/seriea/2026-11-29/como-juv"
   },
   {
-    "name": "Everton vs Liverpool",
-    "poster": "https://static.ppvservices.st/assets/thumb/e53a43b2efb0f13776be57f6212e573a-thumbnail.jpg",
-    "tag": "Premier League",
+    "name": "Real Sociedad vs Sevilla",
+    "poster": "https://static.ppvservices.st/assets/thumb/c94709c546e082312d4a6a39b6908ab3-thumbnail.jpg",
+    "tag": "LaLiga",
     "category": "Football",
-    "uri": "pl/2026-11-29/eve-liv",
-    "starts_at": 1795953600,
-    "ends_at": 1795962600,
-    "page": "https://ppv.st/live/pl/2026-11-29/eve-liv"
-  },
-  {
-    "name": "Swansea City vs Cardiff City",
-    "poster": "https://static.ppvservices.st/assets/thumb/d62951180a658070eb468fde0466d31a-thumbnail.jpg",
-    "tag": "EFL Championship",
-    "category": "Football",
-    "uri": "efl-championship/2026-11-29/swa-car",
-    "starts_at": 1795953600,
-    "ends_at": 1795962600,
-    "page": "https://ppv.st/live/efl-championship/2026-11-29/swa-car"
+    "uri": "laliga/2026-11-29/rso-sev",
+    "starts_at": 1795982400,
+    "ends_at": 1795991400,
+    "page": "https://ppv.st/live/laliga/2026-11-29/rso-sev"
   },
   {
     "name": "NHL Network",
@@ -88,6 +208,16 @@
     "starts_at": 0,
     "ends_at": 14400,
     "page": "https://ppv.st/live/nhl-network-29780"
+  },
+  {
+    "name": "Minnesota Wild vs Chicago Blackhawks",
+    "poster": "https://static.ppvservices.st/assets/thumb/912e6703cc418686a3183b303a823f43-thumbnail.jpg",
+    "tag": "NHL",
+    "category": "Ice Hockey",
+    "uri": "nhl/2026-11-29/min-chi",
+    "starts_at": 1795978800,
+    "ends_at": 1795989600,
+    "page": "https://ppv.st/live/nhl/2026-11-29/min-chi"
   },
   {
     "name": "Fox League",
