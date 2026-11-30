@@ -10,16 +10,6 @@
     "page": "https://ppv.st/live/nfl-network"
   },
   {
-    "name": "Las Vegas Raiders vs Cleveland Browns",
-    "poster": "https://static.ppvservices.st/assets/thumb/57ce551d32ccd51ce9ad8bcccd40cdbf-thumbnail.jpg",
-    "tag": "NFL",
-    "category": "American Football",
-    "uri": "nfl/2026-11-29/lv-cle",
-    "starts_at": 1796001600,
-    "ends_at": 1796016000,
-    "page": "https://ppv.st/live/nfl/2026-11-29/lv-cle"
-  },
-  {
     "name": "Fox Footy",
     "poster": "https://static.ppvservices.st/assets/thumb/514cf8272ec290889a5ce6fd299fb9c8-thumbnail.jpg",
     "tag": "24/7 channel",
@@ -28,26 +18,6 @@
     "starts_at": -60,
     "ends_at": 10740,
     "page": "https://ppv.st/live/247-fox-footy"
-  },
-  {
-    "name": "Los Angeles Clippers vs Golden State Warriors",
-    "poster": "https://static.ppvservices.st/assets/thumb/49c621f724464cf50e272747685375ba-thumbnail.jpg",
-    "tag": "NBA",
-    "category": "Basketball",
-    "uri": "nba/2026-11-29/lac-gs",
-    "starts_at": 1796002200,
-    "ends_at": 1796013000,
-    "page": "https://ppv.st/live/nba/2026-11-29/lac-gs"
-  },
-  {
-    "name": "Minnesota Timberwolves vs Sacramento Kings",
-    "poster": "https://static.ppvservices.st/assets/thumb/0713a76772e7a8f47e31133b1ece30d4-thumbnail.jpg",
-    "tag": "NBA",
-    "category": "Basketball",
-    "uri": "nba/2026-11-29/min-sac",
-    "starts_at": 1796004000,
-    "ends_at": 1796014800,
-    "page": "https://ppv.st/live/nba/2026-11-29/min-sac"
   },
   {
     "name": "Willow",
