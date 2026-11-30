@@ -10,24 +10,14 @@
     "page": "https://ppv.st/live/nfl-network"
   },
   {
-    "name": "Washington Commanders vs Arizona Cardinals",
-    "poster": "https://static.ppvservices.st/assets/thumb/82e38bf94e63cf658788725e1d49b5b6-thumbnail.jpg",
+    "name": "Las Vegas Raiders vs Cleveland Browns",
+    "poster": "https://static.ppvservices.st/assets/thumb/57ce551d32ccd51ce9ad8bcccd40cdbf-thumbnail.jpg",
     "tag": "NFL",
     "category": "American Football",
-    "uri": "nfl/2026-11-29/wsh-ari",
-    "starts_at": 1795987500,
-    "ends_at": 1796001900,
-    "page": "https://ppv.st/live/nfl/2026-11-29/wsh-ari"
-  },
-  {
-    "name": "Seattle Seahawks vs San Francisco 49ers",
-    "poster": "https://static.ppvservices.st/assets/thumb/3f4358d42d47b01aa5f053e2a98dbf61-thumbnail.jpg",
-    "tag": "NFL",
-    "category": "American Football",
-    "uri": "nfl/2026-11-29/sea-sf",
-    "starts_at": 1795987500,
-    "ends_at": 1796001900,
-    "page": "https://ppv.st/live/nfl/2026-11-29/sea-sf"
+    "uri": "nfl/2026-11-29/lv-cle",
+    "starts_at": 1796001600,
+    "ends_at": 1796016000,
+    "page": "https://ppv.st/live/nfl/2026-11-29/lv-cle"
   },
   {
     "name": "Fox Footy",
@@ -40,44 +30,24 @@
     "page": "https://ppv.st/live/247-fox-footy"
   },
   {
-    "name": "Orlando Magic vs Detroit Pistons",
-    "poster": "https://static.ppvservices.st/assets/thumb/5a1989b847f4d7a9161e93d7d94c2e6c-thumbnail.jpg",
+    "name": "Los Angeles Clippers vs Golden State Warriors",
+    "poster": "https://static.ppvservices.st/assets/thumb/49c621f724464cf50e272747685375ba-thumbnail.jpg",
     "tag": "NBA",
     "category": "Basketball",
-    "uri": "nba/2026-11-29/orl-det",
-    "starts_at": 1795993200,
-    "ends_at": 1796004000,
-    "page": "https://ppv.st/live/nba/2026-11-29/orl-det"
+    "uri": "nba/2026-11-29/lac-gs",
+    "starts_at": 1796002200,
+    "ends_at": 1796013000,
+    "page": "https://ppv.st/live/nba/2026-11-29/lac-gs"
   },
   {
-    "name": "Atlanta Hawks vs New York Knicks",
-    "poster": "https://static.ppvservices.st/assets/thumb/35cb7ccd2d6f6a4e50afc63579f4f923-thumbnail.jpg",
+    "name": "Minnesota Timberwolves vs Sacramento Kings",
+    "poster": "https://static.ppvservices.st/assets/thumb/0713a76772e7a8f47e31133b1ece30d4-thumbnail.jpg",
     "tag": "NBA",
     "category": "Basketball",
-    "uri": "nba/2026-11-29/atl-ny",
-    "starts_at": 1795993200,
-    "ends_at": 1796004000,
-    "page": "https://ppv.st/live/nba/2026-11-29/atl-ny"
-  },
-  {
-    "name": "Denver Nuggets vs Toronto Raptors",
-    "poster": "https://static.ppvservices.st/assets/thumb/ec36f5f2255e910a778045fdf9453d5d-thumbnail.jpg",
-    "tag": "NBA",
-    "category": "Basketball",
-    "uri": "nba/2026-11-29/den-tor",
-    "starts_at": 1795993200,
-    "ends_at": 1796004000,
-    "page": "https://ppv.st/live/nba/2026-11-29/den-tor"
-  },
-  {
-    "name": "New Orleans Pelicans vs Portland Trail Blazers",
-    "poster": "https://static.ppvservices.st/assets/thumb/b44fcf923812794460f23ec64270882e-thumbnail.jpg",
-    "tag": "NBA",
-    "category": "Basketball",
-    "uri": "nba/2026-11-29/no-por",
-    "starts_at": 1795993200,
-    "ends_at": 1796004000,
-    "page": "https://ppv.st/live/nba/2026-11-29/no-por"
+    "uri": "nba/2026-11-29/min-sac",
+    "starts_at": 1796004000,
+    "ends_at": 1796014800,
+    "page": "https://ppv.st/live/nba/2026-11-29/min-sac"
   },
   {
     "name": "Willow",
