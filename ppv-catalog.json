@@ -20,6 +20,126 @@
     "page": "https://ppv.st/live/247-fox-footy"
   },
   {
+    "name": "New York Knicks vs Chicago Bulls",
+    "poster": "https://static.ppvservices.st/assets/thumb/f229ea09ea10c7dc17403f8bc6eaacee-thumbnail.jpg",
+    "tag": "NBA",
+    "category": "Basketball",
+    "uri": "nba/2026-12-01/ny-chi",
+    "starts_at": 1796173200,
+    "ends_at": 1796184000,
+    "page": "https://ppv.st/live/nba/2026-12-01/ny-chi"
+  },
+  {
+    "name": "Northern Iowa Panthers vs Kansas Jayhawks",
+    "poster": "https://static.ppvservices.st/assets/thumb/b777d7c4c8b99781179cb6edd7f602ed-thumbnail.jpg",
+    "tag": "College Basketball",
+    "category": "Basketball",
+    "uri": "cbb/2026-12-01/uni-ku",
+    "starts_at": 1796173200,
+    "ends_at": 1796184000,
+    "page": "https://ppv.st/live/cbb/2026-12-01/uni-ku"
+  },
+  {
+    "name": "Rutgers Scarlet Knights vs Indiana Hoosiers",
+    "poster": "https://static.ppvservices.st/assets/thumb/481ffeda4c4d95151761926c92f7f606-thumbnail.jpg",
+    "tag": "College Basketball",
+    "category": "Basketball",
+    "uri": "cbb/2026-12-01/rutg-iu",
+    "starts_at": 1796173200,
+    "ends_at": 1796184000,
+    "page": "https://ppv.st/live/cbb/2026-12-01/rutg-iu"
+  },
+  {
+    "name": "Toronto Raptors vs Houston Rockets",
+    "poster": "https://static.ppvservices.st/assets/thumb/f50870fb55a1aaed6c5a513aa6b42683-thumbnail.jpg",
+    "tag": "NBA",
+    "category": "Basketball",
+    "uri": "nba/2026-12-01/tor-hou",
+    "starts_at": 1796175000,
+    "ends_at": 1796185800,
+    "page": "https://ppv.st/live/nba/2026-12-01/tor-hou"
+  },
+  {
+    "name": "Los Angeles Clippers vs Phoenix Suns",
+    "poster": "https://static.ppvservices.st/assets/thumb/a6f8e8d82351ac43d8465b4658bd9029-thumbnail.jpg",
+    "tag": "NBA",
+    "category": "Basketball",
+    "uri": "nba/2026-12-01/lac-phx",
+    "starts_at": 1796176800,
+    "ends_at": 1796187600,
+    "page": "https://ppv.st/live/nba/2026-12-01/lac-phx"
+  },
+  {
+    "name": "Texas Longhorns vs Louisville Cardinals",
+    "poster": "https://static.ppvservices.st/assets/thumb/c2a1d4138807f1fdb3fa5b666a70438a-thumbnail.jpg",
+    "tag": "College Basketball",
+    "category": "Basketball",
+    "uri": "cbb/2026-12-01/tex-lou",
+    "starts_at": 1796176800,
+    "ends_at": 1796187600,
+    "page": "https://ppv.st/live/cbb/2026-12-01/tex-lou"
+  },
+  {
+    "name": "LSU New Orleans Privateers vs Arizona Wildcats",
+    "poster": "https://static.ppvservices.st/assets/thumb/f7f26827fbc23c528b086854cf480a93-thumbnail.jpg",
+    "tag": "College Basketball",
+    "category": "Basketball",
+    "uri": "cbb/2026-12-01/nola-ariz",
+    "starts_at": 1796176800,
+    "ends_at": 1796187600,
+    "page": "https://ppv.st/live/cbb/2026-12-01/nola-ariz"
+  },
+  {
+    "name": "Wake Forest Demon Deacons vs LSU Tigers",
+    "poster": "https://static.ppvservices.st/assets/thumb/aee00293e11f92d7b433e4a7da40c3ff-thumbnail.jpg",
+    "tag": "College Basketball",
+    "category": "Basketball",
+    "uri": "cbb/2026-12-01/wake-lsu",
+    "starts_at": 1796176800,
+    "ends_at": 1796187600,
+    "page": "https://ppv.st/live/cbb/2026-12-01/wake-lsu"
+  },
+  {
+    "name": "Ole Miss Rebels vs Virginia Tech Hokies",
+    "poster": "https://static.ppvservices.st/assets/thumb/8e747840c90da74db1c5fd9c352be10a-thumbnail.jpg",
+    "tag": "College Basketball",
+    "category": "Basketball",
+    "uri": "cbb/2026-12-01/miss-vt",
+    "starts_at": 1796176800,
+    "ends_at": 1796187600,
+    "page": "https://ppv.st/live/cbb/2026-12-01/miss-vt"
+  },
+  {
+    "name": "Duke Blue Devils vs Florida Gators",
+    "poster": "https://static.ppvservices.st/assets/thumb/585c5580097f7c9eaf93c5165f95339a-thumbnail.jpg",
+    "tag": "College Basketball",
+    "category": "Basketball",
+    "uri": "cbb/2026-12-01/duke-fla",
+    "starts_at": 1796178600,
+    "ends_at": 1796189400,
+    "page": "https://ppv.st/live/cbb/2026-12-01/duke-fla"
+  },
+  {
+    "name": "Utah Jazz vs Golden State Warriors",
+    "poster": "https://static.ppvservices.st/assets/thumb/a98e4b8039185eee90dc9b9ad4e9a5ac-thumbnail.jpg",
+    "tag": "NBA",
+    "category": "Basketball",
+    "uri": "nba/2026-12-01/utah-gs",
+    "starts_at": 1796180400,
+    "ends_at": 1796191200,
+    "page": "https://ppv.st/live/nba/2026-12-01/utah-gs"
+  },
+  {
+    "name": "Oregon Ducks vs UCLA Bruins",
+    "poster": "https://static.ppvservices.st/assets/thumb/d586ca9366f9348698612f1d75fa2f53-thumbnail.jpg",
+    "tag": "College Basketball",
+    "category": "Basketball",
+    "uri": "cbb/2026-12-01/ore-ucla",
+    "starts_at": 1796180400,
+    "ends_at": 1796191200,
+    "page": "https://ppv.st/live/cbb/2026-12-01/ore-ucla"
+  },
+  {
     "name": "Willow",
     "poster": "https://static.ppvservices.st/assets/thumb/2e3cba2a94ae6af4b958675e73fe91e9-thumbnail.jpg",
     "tag": "24/7 channel",
@@ -40,6 +160,16 @@
     "page": "https://ppv.st/live/247-fox-cricket"
   },
   {
+    "name": "United States vs Jamaica",
+    "poster": "https://static.ppvservices.st/assets/thumb/5fa1368f956e843d6352c537c65c9e15-thumbnail.jpg",
+    "tag": "Concacaf W Championship",
+    "category": "Football",
+    "uri": "concacaf-w-championship/2026-12-02/usa-jam",
+    "starts_at": 1796175000,
+    "ends_at": 1796184000,
+    "page": "https://ppv.st/live/concacaf-w-championship/2026-12-02/usa-jam"
+  },
+  {
     "name": "NHL Network",
     "poster": "https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg",
     "tag": "24/7 channel",
@@ -48,6 +178,56 @@
     "starts_at": 0,
     "ends_at": 14400,
     "page": "https://ppv.st/live/nhl-network-29780"
+  },
+  {
+    "name": "Colorado Avalanche vs Boston Bruins",
+    "poster": "https://static.ppvservices.st/assets/thumb/ecc1493fd4e559367e7b492d83512878-thumbnail.jpg",
+    "tag": "NHL",
+    "category": "Ice Hockey",
+    "uri": "nhl/2026-12-01/col-bos",
+    "starts_at": 1796173200,
+    "ends_at": 1796184000,
+    "page": "https://ppv.st/live/nhl/2026-12-01/col-bos"
+  },
+  {
+    "name": "Buffalo Sabres vs Edmonton Oilers",
+    "poster": "https://static.ppvservices.st/assets/thumb/b2558ce5560a026bf67e3b79ce7b9ec7-thumbnail.jpg",
+    "tag": "NHL",
+    "category": "Ice Hockey",
+    "uri": "nhl/2026-12-01/buf-edm",
+    "starts_at": 1796173200,
+    "ends_at": 1796184000,
+    "page": "https://ppv.st/live/nhl/2026-12-01/buf-edm"
+  },
+  {
+    "name": "Dallas Stars vs Seattle Kraken",
+    "poster": "https://static.ppvservices.st/assets/thumb/f85b10e03dbfc62b056c4a51f86e84d2-thumbnail.jpg",
+    "tag": "NHL",
+    "category": "Ice Hockey",
+    "uri": "nhl/2026-12-01/dal-sea",
+    "starts_at": 1796179200,
+    "ends_at": 1796190000,
+    "page": "https://ppv.st/live/nhl/2026-12-01/dal-sea"
+  },
+  {
+    "name": "Minnesota Wild vs Anaheim Ducks",
+    "poster": "https://static.ppvservices.st/assets/thumb/a25ff3cd2e7cdc49229b1f1b3654b840-thumbnail.jpg",
+    "tag": "NHL",
+    "category": "Ice Hockey",
+    "uri": "nhl/2026-12-01/min-ana",
+    "starts_at": 1796180400,
+    "ends_at": 1796191200,
+    "page": "https://ppv.st/live/nhl/2026-12-01/min-ana"
+  },
+  {
+    "name": "Vegas Golden Knights vs Los Angeles Kings",
+    "poster": "https://static.ppvservices.st/assets/thumb/7f13cae45af5c05d53ba489b6e708d33-thumbnail.jpg",
+    "tag": "NHL",
+    "category": "Ice Hockey",
+    "uri": "nhl/2026-12-01/vgk-la",
+    "starts_at": 1796180400,
+    "ends_at": 1796191200,
+    "page": "https://ppv.st/live/nhl/2026-12-01/vgk-la"
   },
   {
     "name": "Fox League",
@@ -68,6 +248,16 @@
     "starts_at": 60,
     "ends_at": 10860,
     "page": "https://ppv.st/live/tennis-channel"
+  },
+  {
+    "name": "WWE NXT",
+    "poster": "https://static.ppvservices.st/assets/thumb/ef5595e08561ede45c52b36a0b62af76-thumbnail.jpg",
+    "tag": "Wrestling",
+    "category": "Wrestling",
+    "uri": "wwe/2026-12-01",
+    "starts_at": 1796173200,
+    "ends_at": 1796184000,
+    "page": "https://ppv.st/live/wwe/2026-12-01"
   },
   {
     "name": "24/7 South Park",
