@@ -30,24 +30,14 @@
     "page": "https://ppv.st/live/247-fox-footy"
   },
   {
-    "name": "Washington Wizards vs Miami Heat",
-    "poster": "https://static.ppvservices.st/assets/thumb/4941d715ded2d8c7f2a881d12fcf2736-thumbnail.jpg",
+    "name": "Utah Jazz vs Portland Trail Blazers",
+    "poster": "https://static.ppvservices.st/assets/thumb/8b1acb0c3c8ee167a0a874d6c623456f-thumbnail.jpg",
     "tag": "NBA",
     "category": "Basketball",
-    "uri": "nba/2026-12-03/wsh-mia",
-    "starts_at": 1796344200,
-    "ends_at": 1796355000,
-    "page": "https://ppv.st/live/nba/2026-12-03/wsh-mia"
-  },
-  {
-    "name": "Cleveland Cavaliers vs Chicago Bulls",
-    "poster": "https://static.ppvservices.st/assets/thumb/7c1f60709858aa6098794af1814a5085-thumbnail.jpg",
-    "tag": "NBA",
-    "category": "Basketball",
-    "uri": "nba/2026-12-03/cle-chi",
-    "starts_at": 1796346000,
-    "ends_at": 1796356800,
-    "page": "https://ppv.st/live/nba/2026-12-03/cle-chi"
+    "uri": "nba/2026-12-03/utah-por",
+    "starts_at": 1796353200,
+    "ends_at": 1796364000,
+    "page": "https://ppv.st/live/nba/2026-12-03/utah-por"
   },
   {
     "name": "Willow",
@@ -80,94 +70,34 @@
     "page": "https://ppv.st/live/nhl-network-29780"
   },
   {
-    "name": "Florida Panthers vs Toronto Maple Leafs",
-    "poster": "https://static.ppvservices.st/assets/thumb/15b8c5ccee3c078d765025b684ae6deb-thumbnail.jpg",
+    "name": "Dallas Stars vs Seattle Kraken",
+    "poster": "https://static.ppvservices.st/assets/thumb/f85b10e03dbfc62b056c4a51f86e84d2-thumbnail.jpg",
     "tag": "NHL",
     "category": "Ice Hockey",
-    "uri": "nhl/2026-12-03/fla-tor",
-    "starts_at": 1796342400,
-    "ends_at": 1796353200,
-    "page": "https://ppv.st/live/nhl/2026-12-03/fla-tor"
+    "uri": "nhl/2026-12-03/dal-sea",
+    "starts_at": 1796353200,
+    "ends_at": 1796364000,
+    "page": "https://ppv.st/live/nhl/2026-12-03/dal-sea"
   },
   {
-    "name": "New Jersey Devils vs Ottawa Senators",
-    "poster": "https://static.ppvservices.st/assets/thumb/f47285c81619dfb1eafe04bbbf9b0314-thumbnail.jpg",
+    "name": "Utah Mammoth vs Vegas Golden Knights",
+    "poster": "https://static.ppvservices.st/assets/thumb/034b62c895fc45295c8bc22189b49fac-thumbnail.jpg",
     "tag": "NHL",
     "category": "Ice Hockey",
-    "uri": "nhl/2026-12-03/nj-ott",
-    "starts_at": 1796342400,
-    "ends_at": 1796353200,
-    "page": "https://ppv.st/live/nhl/2026-12-03/nj-ott"
+    "uri": "nhl/2026-12-03/uta-vgk",
+    "starts_at": 1796353200,
+    "ends_at": 1796364000,
+    "page": "https://ppv.st/live/nhl/2026-12-03/uta-vgk"
   },
   {
-    "name": "Colorado Avalanche vs Detroit Red Wings",
-    "poster": "https://static.ppvservices.st/assets/thumb/77552b8a5f4e957f3084dd0987bffe11-thumbnail.jpg",
+    "name": "Minnesota Wild vs Los Angeles Kings",
+    "poster": "https://static.ppvservices.st/assets/thumb/635a63987a47a16c22fa9075cb5fa42c-thumbnail.jpg",
     "tag": "NHL",
     "category": "Ice Hockey",
-    "uri": "nhl/2026-12-03/col-det",
-    "starts_at": 1796342400,
-    "ends_at": 1796353200,
-    "page": "https://ppv.st/live/nhl/2026-12-03/col-det"
-  },
-  {
-    "name": "San Jose Sharks vs New York Rangers",
-    "poster": "https://static.ppvservices.st/assets/thumb/3dd889a6254f7ea9cfcbe56c63ac9b93-thumbnail.jpg",
-    "tag": "NHL",
-    "category": "Ice Hockey",
-    "uri": "nhl/2026-12-03/sj-nyr",
-    "starts_at": 1796342400,
-    "ends_at": 1796353200,
-    "page": "https://ppv.st/live/nhl/2026-12-03/sj-nyr"
-  },
-  {
-    "name": "Columbus Blue Jackets vs Carolina Hurricanes",
-    "poster": "https://static.ppvservices.st/assets/thumb/043b620ece9653cec66050fa960445b5-thumbnail.jpg",
-    "tag": "NHL",
-    "category": "Ice Hockey",
-    "uri": "nhl/2026-12-03/cbj-car",
-    "starts_at": 1796342400,
-    "ends_at": 1796353200,
-    "page": "https://ppv.st/live/nhl/2026-12-03/cbj-car"
-  },
-  {
-    "name": "New York Islanders vs Philadelphia Flyers",
-    "poster": "https://static.ppvservices.st/assets/thumb/7a0cf2fcfb7eed3dfa653be027c4743f-thumbnail.jpg",
-    "tag": "NHL",
-    "category": "Ice Hockey",
-    "uri": "nhl/2026-12-03/nyi-phi",
-    "starts_at": 1796344200,
-    "ends_at": 1796355000,
-    "page": "https://ppv.st/live/nhl/2026-12-03/nyi-phi"
-  },
-  {
-    "name": "Chicago Blackhawks vs Nashville Predators",
-    "poster": "https://static.ppvservices.st/assets/thumb/eca3c27a92991766fe1c12099c417592-thumbnail.jpg",
-    "tag": "NHL",
-    "category": "Ice Hockey",
-    "uri": "nhl/2026-12-03/chi-nsh",
-    "starts_at": 1796346000,
-    "ends_at": 1796356800,
-    "page": "https://ppv.st/live/nhl/2026-12-03/chi-nsh"
-  },
-  {
-    "name": "Buffalo Sabres vs Calgary Flames",
-    "poster": "https://static.ppvservices.st/assets/thumb/973639d88b4b57b1f4fca66bfaf6db58-thumbnail.jpg",
-    "tag": "NHL",
-    "category": "Ice Hockey",
-    "uri": "nhl/2026-12-03/buf-cgy",
-    "starts_at": 1796346000,
-    "ends_at": 1796356800,
-    "page": "https://ppv.st/live/nhl/2026-12-03/buf-cgy"
-  },
-  {
-    "name": "Washington Capitals vs Edmonton Oilers",
-    "poster": "https://static.ppvservices.st/assets/thumb/c4ab4b7af7005307e889e2ee2a58fc65-thumbnail.jpg",
-    "tag": "NHL",
-    "category": "Ice Hockey",
-    "uri": "nhl/2026-12-03/wsh-edm",
-    "starts_at": 1796346000,
-    "ends_at": 1796356800,
-    "page": "https://ppv.st/live/nhl/2026-12-03/wsh-edm"
+    "uri": "nhl/2026-12-03/min-la",
+    "starts_at": 1796353200,
+    "ends_at": 1796364000,
+    "page": "https://ppv.st/live/nhl/2026-12-03/min-la"
   },
   {
     "name": "Fox League",
