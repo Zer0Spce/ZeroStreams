@@ -10,26 +10,6 @@
     "page": "https://ppv.st/live/nfl-network"
   },
   {
-    "name": "Texas Tech Red Raiders vs Utah Utes",
-    "poster": "https://static.ppvservices.st/assets/thumb/3b29be5ad4ce4eb29e546f13a3b6347b-thumbnail.jpg",
-    "tag": "College Football",
-    "category": "American Football",
-    "uri": "cfb/2026-12-04/ttu-utah",
-    "starts_at": 1796432400,
-    "ends_at": 1796446800,
-    "page": "https://ppv.st/live/cfb/2026-12-04/ttu-utah"
-  },
-  {
-    "name": "San Diego State Aztecs vs Boise State Broncos",
-    "poster": "https://static.ppvservices.st/assets/thumb/1ec5880baade157cb28df3f340797d7f-thumbnail.jpg",
-    "tag": "CFB Pac-12 Championship",
-    "category": "American Football",
-    "uri": "cfb/2026-12-05/sdsu-bois",
-    "starts_at": 1796432400,
-    "ends_at": 1796446800,
-    "page": "https://ppv.st/live/cfb/2026-12-05/sdsu-bois"
-  },
-  {
     "name": "Fox Footy",
     "poster": "https://static.ppvservices.st/assets/thumb/514cf8272ec290889a5ce6fd299fb9c8-thumbnail.jpg",
     "tag": "24/7 channel",
@@ -40,14 +20,14 @@
     "page": "https://ppv.st/live/247-fox-footy"
   },
   {
-    "name": "San Antonio Spurs vs Dallas Mavericks",
-    "poster": "https://static.ppvservices.st/assets/thumb/099c013aafb0f83b764db732044e6f30-thumbnail.jpg",
-    "tag": "NBA",
-    "category": "Basketball",
-    "uri": "nba/2026-12-04/sa-dal",
-    "starts_at": 1796437800,
-    "ends_at": 1796448600,
-    "page": "https://ppv.st/live/nba/2026-12-04/sa-dal"
+    "name": "UFC Fight Night: Adesanya vs Kopylov",
+    "poster": "https://static.ppvservices.st/assets/thumb/bc896ad9b87b3654a3afd6a342ac29cb-thumbnail.jpg",
+    "tag": "MMA",
+    "category": "Combat Sports",
+    "uri": "ufc-fight-night-adesanya-vs-kopylov-33406",
+    "starts_at": 1796482800,
+    "ends_at": 1796515200,
+    "page": "https://ppv.st/live/ufc-fight-night-adesanya-vs-kopylov-33406"
   },
   {
     "name": "Willow",
@@ -70,6 +50,126 @@
     "page": "https://ppv.st/live/247-fox-cricket"
   },
   {
+    "name": "Monza vs Como",
+    "poster": "https://static.ppvservices.st/assets/thumb/5cb2778a2c043909292dbcb738dbc36f-thumbnail.jpg",
+    "tag": "Serie A",
+    "category": "Football",
+    "uri": "seriea/2026-12-05/mon-como",
+    "starts_at": 1796479200,
+    "ends_at": 1796488200,
+    "page": "https://ppv.st/live/seriea/2026-12-05/mon-como"
+  },
+  {
+    "name": "1. FC Union Berlin vs Hamburg SV",
+    "poster": "https://static.ppvservices.st/assets/thumb/d0b33ec7042cb518e5fa49b575776c36-thumbnail.jpg",
+    "tag": "Bundesliga",
+    "category": "Football",
+    "uri": "bundesliga/2026-12-05/fcu-hsv",
+    "starts_at": 1796481000,
+    "ends_at": 1796490000,
+    "page": "https://ppv.st/live/bundesliga/2026-12-05/fcu-hsv"
+  },
+  {
+    "name": "Bayer Leverkusen vs Borussia M\u00f6nchengladbach",
+    "poster": "https://static.ppvservices.st/assets/thumb/da11f767c1c01acbfcd623000077349a-thumbnail.jpg",
+    "tag": "Bundesliga",
+    "category": "Football",
+    "uri": "bundesliga/2026-12-05/b04-bmg",
+    "starts_at": 1796481000,
+    "ends_at": 1796490000,
+    "page": "https://ppv.st/live/bundesliga/2026-12-05/b04-bmg"
+  },
+  {
+    "name": "FC Augsburg vs FC Cologne",
+    "poster": "https://static.ppvservices.st/assets/thumb/7738f914e3fdb273fe5868adb2491323-thumbnail.jpg",
+    "tag": "Bundesliga",
+    "category": "Football",
+    "uri": "bundesliga/2026-12-05/fca-koe",
+    "starts_at": 1796481000,
+    "ends_at": 1796490000,
+    "page": "https://ppv.st/live/bundesliga/2026-12-05/fca-koe"
+  },
+  {
+    "name": "RB Leipzig vs Mainz",
+    "poster": "https://static.ppvservices.st/assets/thumb/eaf70ec74cb0b487f6989539269de9ff-thumbnail.jpg",
+    "tag": "Bundesliga",
+    "category": "Football",
+    "uri": "bundesliga/2026-12-05/rbl-m05",
+    "starts_at": 1796481000,
+    "ends_at": 1796490000,
+    "page": "https://ppv.st/live/bundesliga/2026-12-05/rbl-m05"
+  },
+  {
+    "name": "SC Freiburg vs TSG Hoffenheim",
+    "poster": "https://static.ppvservices.st/assets/thumb/4f4b5d2ba7a5305d3a0fbc2051b30cd0-thumbnail.jpg",
+    "tag": "Bundesliga",
+    "category": "Football",
+    "uri": "bundesliga/2026-12-05/scf-tsg",
+    "starts_at": 1796481000,
+    "ends_at": 1796490000,
+    "page": "https://ppv.st/live/bundesliga/2026-12-05/scf-tsg"
+  },
+  {
+    "name": "AFC Bournemouth vs Hull City",
+    "poster": "https://static.ppvservices.st/assets/thumb/bfb4200b89e061a9b981e3d735400c05-thumbnail.jpg",
+    "tag": "Premier League",
+    "category": "Football",
+    "uri": "pl/2026-12-05/bou-hul",
+    "starts_at": 1796482800,
+    "ends_at": 1796491800,
+    "page": "https://ppv.st/live/pl/2026-12-05/bou-hul"
+  },
+  {
+    "name": "Aston Villa vs Crystal Palace",
+    "poster": "https://static.ppvservices.st/assets/thumb/979215d240c8a3bf8ab18e9e3a162c9c-thumbnail.jpg",
+    "tag": "Premier League",
+    "category": "Football",
+    "uri": "pl/2026-12-05/avl-cry",
+    "starts_at": 1796482800,
+    "ends_at": 1796491800,
+    "page": "https://ppv.st/live/pl/2026-12-05/avl-cry"
+  },
+  {
+    "name": "Leeds United vs Ipswich Town",
+    "poster": "https://static.ppvservices.st/assets/thumb/e4495cefe2cf53084972cee05e682376-thumbnail.jpg",
+    "tag": "Premier League",
+    "category": "Football",
+    "uri": "pl/2026-12-05/lee-ips",
+    "starts_at": 1796482800,
+    "ends_at": 1796491800,
+    "page": "https://ppv.st/live/pl/2026-12-05/lee-ips"
+  },
+  {
+    "name": "Manchester United vs Coventry City",
+    "poster": "https://static.ppvservices.st/assets/thumb/07ce678de48b34ab5dacee04e37d9e2e-thumbnail.jpg",
+    "tag": "Premier League",
+    "category": "Football",
+    "uri": "pl/2026-12-05/mun-cov",
+    "starts_at": 1796482800,
+    "ends_at": 1796491800,
+    "page": "https://ppv.st/live/pl/2026-12-05/mun-cov"
+  },
+  {
+    "name": "Rayo Vallecano vs Levante",
+    "poster": "https://static.ppvservices.st/assets/thumb/ec007181a6b116ae57ec68869aeea0d2-thumbnail.jpg",
+    "tag": "LaLiga",
+    "category": "Football",
+    "uri": "laliga/2026-12-05/ray-lev",
+    "starts_at": 1796483700,
+    "ends_at": 1796492700,
+    "page": "https://ppv.st/live/laliga/2026-12-05/ray-lev"
+  },
+  {
+    "name": "Willem II vs Feyenoord Rotterdam",
+    "poster": "https://static.ppvservices.st/assets/thumb/326102f58a867f8c0f603d2c4eeddd2b-thumbnail.jpg",
+    "tag": "Eredivisie",
+    "category": "Football",
+    "uri": "eredivisie/2026-12-05/wil-fey",
+    "starts_at": 1796484600,
+    "ends_at": 1796493600,
+    "page": "https://ppv.st/live/eredivisie/2026-12-05/wil-fey"
+  },
+  {
     "name": "NHL Network",
     "poster": "https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg",
     "tag": "24/7 channel",
@@ -78,26 +178,6 @@
     "starts_at": 0,
     "ends_at": 14400,
     "page": "https://ppv.st/live/nhl-network-29780"
-  },
-  {
-    "name": "Buffalo Sabres vs Vancouver Canucks",
-    "poster": "https://static.ppvservices.st/assets/thumb/72b8e19fbcf9efab7d9465c7db6e5eea-thumbnail.jpg",
-    "tag": "NHL",
-    "category": "Ice Hockey",
-    "uri": "nhl/2026-12-04/buf-van",
-    "starts_at": 1796436000,
-    "ends_at": 1796446800,
-    "page": "https://ppv.st/live/nhl/2026-12-04/buf-van"
-  },
-  {
-    "name": "Seattle Kraken vs Anaheim Ducks",
-    "poster": "https://static.ppvservices.st/assets/thumb/5389ba522a94e95b9aec3c5b5934258c-thumbnail.jpg",
-    "tag": "NHL",
-    "category": "Ice Hockey",
-    "uri": "nhl/2026-12-04/sea-ana",
-    "starts_at": 1796439600,
-    "ends_at": 1796450400,
-    "page": "https://ppv.st/live/nhl/2026-12-04/sea-ana"
   },
   {
     "name": "Fox League",

@@ -1,11 +1,11 @@
 {
-  "updated_utc": "2026-12-05T04:03:42.766241+00:00",
-  "pages": 50,
-  "candidate_urls": 52,
-  "live_urls": 51,
-  "published_urls": 52,
-  "unverified_urls": 1,
-  "verified_urls": 51,
+  "updated_utc": "2026-12-05T16:02:27.265323+00:00",
+  "pages": 54,
+  "candidate_urls": 55,
+  "live_urls": 18,
+  "published_urls": 55,
+  "unverified_urls": 37,
+  "verified_urls": 18,
   "reachable_urls": 0,
   "not_checked_urls": 0,
   "validation_mode": "lightweight_hls",
@@ -14,333 +14,351 @@
   "errors": [],
   "ppv": {
     "status": "embed-only",
-    "active_events": 20,
+    "active_events": 28,
     "direct_candidates": 0,
-    "embed_only_events": 20,
+    "embed_only_events": 28,
     "errors": []
   },
-  "event_groups": 41,
-  "event_posters": 4,
+  "event_groups": 47,
+  "event_posters": 3,
   "roxie_source": "https://roxiestreams.info/",
   "roxie_attempts": [
     {
       "base": "https://roxiestreams.info/",
-      "pages": 50,
+      "pages": 54,
       "errors": []
     }
   ],
   "streams": [
     {
-      "url": "https://admin2.formaturamaxi.com.br/flo2.m3u8",
-      "name": "Live | Eibach Gateway Dirt Nationals: Race",
+      "url": "https://admin2.formaturamaxi.com.br/f1.m3u8",
+      "name": "Formula 1",
       "status": "verified",
-      "checked_at": "2026-12-05T04:03:38.184063+00:00"
+      "checked_at": "2026-12-05T16:02:23.009550+00:00"
     },
     {
-      "url": "https://admin.formaturamaxi.com.br/ncaa.m3u8",
-      "name": "Live | Jacksonville State vs Liberty",
-      "status": "verified",
-      "checked_at": "2026-12-05T04:03:38.184063+00:00"
-    },
-    {
-      "url": "https://tedesco.formaturamaxi.com.br/ncaa2.m3u8",
-      "name": "Live | Louisiana Tech vs Georgia Southern",
-      "status": "verified",
-      "checked_at": "2026-12-05T04:03:38.184063+00:00"
-    },
-    {
-      "url": "https://admin2.formaturamaxi.com.br/ncaa5.m3u8",
-      "name": "Live | North Dakota State vs New Mexico",
-      "status": "verified",
-      "checked_at": "2026-12-05T04:03:38.184063+00:00"
-    },
-    {
-      "url": "https://admin2.formaturamaxi.com.br/ncaa4.m3u8",
-      "name": "Live | San Diego State vs Boise State",
-      "status": "verified",
-      "checked_at": "2026-12-05T04:03:38.184063+00:00"
+      "url": "https://admin2.formaturamaxi.com.br/ppv2.m3u8",
+      "name": "Live | BENAVIDEZ vs CIESLAK",
+      "status": "unverified",
+      "checked_at": "2026-12-05T16:02:23.009550+00:00"
     },
     {
       "url": "https://admin2.formaturamaxi.com.br/flo.m3u8",
-      "name": "Live | Snowball Derby",
-      "status": "verified",
-      "checked_at": "2026-12-05T04:03:38.184063+00:00"
+      "name": "Live | Eibach Gateway Dirt Nationals: Race",
+      "status": "unverified",
+      "checked_at": "2026-12-05T16:02:23.009550+00:00"
+    },
+    {
+      "url": "https://tedesco.formaturamaxi.com.br/ncaa2.m3u8",
+      "name": "Live | Toledo vs Buffalo",
+      "status": "unverified",
+      "checked_at": "2026-12-05T16:02:23.009550+00:00"
     },
     {
       "url": "https://admin2.formaturamaxi.com.br/ncaa3.m3u8",
-      "name": "Live | Texas Tech vs Utah",
-      "status": "verified",
-      "checked_at": "2026-12-05T04:03:38.184063+00:00"
+      "name": "Live | UCLA vs Indiana",
+      "status": "unverified",
+      "checked_at": "2026-12-05T16:02:23.009550+00:00"
+    },
+    {
+      "url": "https://admin.formaturamaxi.com.br/ncaa.m3u8",
+      "name": "Live | Wake Forest vs Miami",
+      "status": "unverified",
+      "checked_at": "2026-12-05T16:02:23.009550+00:00"
+    },
+    {
+      "url": "https://tedesco.formaturamaxi.com.br/ppv.m3u8",
+      "name": "Live | Walker vs Rocha: Wolf vs the Door",
+      "status": "unverified",
+      "checked_at": "2026-12-05T16:02:23.009550+00:00"
     },
     {
       "url": "https://admin2.formaturamaxi.com.br/nba.m3u8",
-      "name": "NBA | Philadelphia 76ers vs Atlanta Hawks \u2014 Feed 1",
-      "status": "verified",
-      "checked_at": "2026-12-05T04:03:38.184063+00:00"
+      "name": "NBA | Boston Celtics vs Detroit Pistons \u2014 Feed 1",
+      "status": "unverified",
+      "checked_at": "2026-12-05T16:02:23.009550+00:00"
     },
     {
       "url": "https://admin2.formaturamaxi.com.br/nbaalt.m3u8",
-      "name": "NBA | Philadelphia 76ers vs Atlanta Hawks \u2014 Feed 2",
-      "status": "verified",
-      "checked_at": "2026-12-05T04:03:38.184063+00:00"
+      "name": "NBA | Boston Celtics vs Detroit Pistons \u2014 Feed 2",
+      "status": "unverified",
+      "checked_at": "2026-12-05T16:02:23.009550+00:00"
     },
     {
       "url": "https://admin2.formaturamaxi.com.br/nba2.m3u8",
-      "name": "NBA | San Antonio Spurs vs Dallas Mavericks \u2014 Feed 1",
-      "status": "verified",
-      "checked_at": "2026-12-05T04:03:38.184063+00:00"
+      "name": "NBA | Memphis Grizzlies vs Portland Trail Blazers \u2014 Feed 1",
+      "status": "unverified",
+      "checked_at": "2026-12-05T16:02:23.009550+00:00"
     },
     {
       "url": "https://admin2.formaturamaxi.com.br/nba2alt.m3u8",
-      "name": "NBA | San Antonio Spurs vs Dallas Mavericks \u2014 Feed 2",
-      "status": "verified",
-      "checked_at": "2026-12-05T04:03:38.184063+00:00"
+      "name": "NBA | Memphis Grizzlies vs Portland Trail Blazers \u2014 Feed 2",
+      "status": "unverified",
+      "checked_at": "2026-12-05T16:02:23.009550+00:00"
+    },
+    {
+      "url": "https://admin2.formaturamaxi.com.br/nhl7.m3u8",
+      "name": "NHL | Colorado Avalanche vs New York Rangers",
+      "status": "unverified",
+      "checked_at": "2026-12-05T16:02:23.009550+00:00"
     },
     {
       "url": "https://tedesco.formaturamaxi.com.br/nhl3.m3u8",
-      "name": "NHL | Buffalo Sabres vs Vancouver Canucks",
-      "status": "verified",
-      "checked_at": "2026-12-05T04:03:38.184063+00:00"
+      "name": "NHL | Columbus Blue Jackets vs Nashville Predators",
+      "status": "unverified",
+      "checked_at": "2026-12-05T16:02:23.009550+00:00"
     },
     {
-      "url": "https://tedesco.formaturamaxi.com.br/nhl2.m3u8",
-      "name": "NHL | Chicago Blackhawks vs St. Louis Blues",
-      "status": "verified",
-      "checked_at": "2026-12-05T04:03:38.184063+00:00"
+      "url": "https://admin2.formaturamaxi.com.br/nhl12.m3u8",
+      "name": "NHL | Dallas Stars vs Vancouver Canucks",
+      "status": "unverified",
+      "checked_at": "2026-12-05T16:02:23.009550+00:00"
     },
     {
       "url": "https://tedesco.formaturamaxi.com.br/nhl.m3u8",
-      "name": "NHL | San Jose Sharks vs New York Islanders",
-      "status": "verified",
-      "checked_at": "2026-12-05T04:03:38.184063+00:00"
+      "name": "NHL | Detroit Red Wings vs Boston Bruins",
+      "status": "unverified",
+      "checked_at": "2026-12-05T16:02:23.009550+00:00"
+    },
+    {
+      "url": "https://tedesco.formaturamaxi.com.br/nhl2.m3u8",
+      "name": "NHL | Florida Panthers vs Montreal Canadiens",
+      "status": "unverified",
+      "checked_at": "2026-12-05T16:02:23.009550+00:00"
     },
     {
       "url": "https://admin2.formaturamaxi.com.br/nhl4.m3u8",
-      "name": "NHL | Seattle Kraken vs Anaheim Ducks",
-      "status": "verified",
-      "checked_at": "2026-12-05T04:03:38.184063+00:00"
+      "name": "NHL | New Jersey Devils vs Pittsburgh Penguins",
+      "status": "unverified",
+      "checked_at": "2026-12-05T16:02:23.009550+00:00"
     },
     {
-      "url": "https://admin2.formaturamaxi.com.br/f1.m3u8",
-      "name": "Shared Channels | F1 \u2014 Shared Feed",
-      "status": "verified",
-      "checked_at": "2026-12-05T04:03:38.184063+00:00"
+      "url": "https://admin2.formaturamaxi.com.br/nhl10.m3u8",
+      "name": "NHL | Philadelphia Flyers vs Minnesota Wild",
+      "status": "unverified",
+      "checked_at": "2026-12-05T16:02:23.009550+00:00"
     },
     {
-      "url": "https://tedesco.formaturamaxi.com.br/foxd.m3u8",
-      "name": "Shared Channels | FOXD \u2014 Shared Feed",
-      "status": "verified",
-      "checked_at": "2026-12-05T04:03:38.184063+00:00"
+      "url": "https://admin2.formaturamaxi.com.br/nhl6.m3u8",
+      "name": "NHL | Tampa Bay Lightning vs Ottawa Senators",
+      "status": "unverified",
+      "checked_at": "2026-12-05T16:02:23.009550+00:00"
     },
     {
-      "url": "https://admin.formaturamaxi.com.br/l1max.m3u8",
-      "name": "Shared Channels | L1MAX \u2014 Shared Feed",
-      "status": "verified",
-      "checked_at": "2026-12-05T04:03:38.184063+00:00"
+      "url": "https://admin2.formaturamaxi.com.br/nhl8.m3u8",
+      "name": "NHL | Toronto Maple Leafs vs Carolina Hurricanes",
+      "status": "unverified",
+      "checked_at": "2026-12-05T16:02:23.009550+00:00"
     },
     {
-      "url": "https://admin2.formaturamaxi.com.br/play.m3u8",
+      "url": "https://tedesco.formaturamaxi.com.br/nhl11.m3u8",
+      "name": "NHL | Utah Mammoth vs Los Angeles Kings",
+      "status": "unverified",
+      "checked_at": "2026-12-05T16:02:23.009550+00:00"
+    },
+    {
+      "url": "https://admin2.formaturamaxi.com.br/nhl5.m3u8",
+      "name": "NHL | Washington Capitals vs Calgary Flames",
+      "status": "unverified",
+      "checked_at": "2026-12-05T16:02:23.009550+00:00"
+    },
+    {
+      "url": "https://admin2.formaturamaxi.com.br/nhl9.m3u8",
+      "name": "NHL | Winnipeg Jets vs Vegas Golden Knights",
+      "status": "unverified",
+      "checked_at": "2026-12-05T16:02:23.009550+00:00"
+    },
+    {
+      "url": "https://admin2.formaturamaxi.com.br/main.m3u8",
+      "name": "Shared Channels | MAIN \u2014 Shared Feed",
+      "status": "verified",
+      "checked_at": "2026-12-05T16:02:23.009550+00:00"
+    },
+    {
+      "url": "https://tedesco.formaturamaxi.com.br/nbcsn.m3u8",
+      "name": "Shared Channels | NBCSN \u2014 Shared Feed",
+      "status": "verified",
+      "checked_at": "2026-12-05T16:02:23.009550+00:00"
+    },
+    {
+      "url": "https://admin2.formaturamaxi.com.br/aston.m3u8",
       "name": "Soccer | Aston Villa vs Crystal Palace",
       "status": "verified",
-      "checked_at": "2026-12-05T04:03:38.184063+00:00"
+      "checked_at": "2026-12-05T16:02:23.009550+00:00"
     },
     {
       "url": "https://admin.formaturamaxi.com.br/fana11.m3u8",
       "name": "Soccer | Barrow vs Kidderminster Harriers",
+      "status": "unverified",
+      "checked_at": "2026-12-05T16:02:23.009550+00:00"
+    },
+    {
+      "url": "https://admin2.formaturamaxi.com.br/one.m3u8",
+      "name": "Soccer | Bayer Leverkusen vs M'gladbach",
       "status": "verified",
-      "checked_at": "2026-12-05T04:03:38.184063+00:00"
+      "checked_at": "2026-12-05T16:02:23.009550+00:00"
+    },
+    {
+      "url": "https://tedesco.formaturamaxi.com.br/usa.m3u8",
+      "name": "Soccer | Bournemouth vs Hull",
+      "status": "verified",
+      "checked_at": "2026-12-05T16:02:23.009550+00:00"
     },
     {
       "url": "https://admin2.formaturamaxi.com.br/mls.m3u8",
       "name": "Soccer | Brentford vs Manchester City",
-      "status": "verified",
-      "checked_at": "2026-12-05T04:03:38.184063+00:00"
+      "status": "unverified",
+      "checked_at": "2026-12-05T16:02:23.009550+00:00"
     },
     {
-      "url": "https://tedesco.formaturamaxi.com.br/fsp.m3u8",
-      "name": "Soccer | Bristol City vs Swansea City",
+      "url": "https://tedesco.formaturamaxi.com.br/cbssn.m3u8",
+      "name": "Soccer | Bristol vs Swansea",
       "status": "verified",
-      "checked_at": "2026-12-05T04:03:38.184063+00:00"
-    },
-    {
-      "url": "https://admin2.formaturamaxi.com.br/one.m3u8",
-      "name": "Soccer | Bundesliga \u2014 Feed 1",
-      "status": "verified",
-      "checked_at": "2026-12-05T04:03:38.184063+00:00"
-    },
-    {
-      "url": "https://admin2.formaturamaxi.com.br/peacock.m3u8",
-      "name": "Soccer | Bundesliga \u2014 Feed 2",
-      "status": "verified",
-      "checked_at": "2026-12-05T04:03:38.184063+00:00"
-    },
-    {
-      "url": "https://admin2.formaturamaxi.com.br/skyde.m3u8",
-      "name": "Soccer | Bundesliga \u2014 Feed 3",
-      "status": "verified",
-      "checked_at": "2026-12-05T04:03:38.184063+00:00"
+      "checked_at": "2026-12-05T16:02:23.009550+00:00"
     },
     {
       "url": "https://admin2.formaturamaxi.com.br/tnt.m3u8",
       "name": "Soccer | Chelsea vs Liverpool",
       "status": "verified",
-      "checked_at": "2026-12-05T04:03:38.184063+00:00"
+      "checked_at": "2026-12-05T16:02:23.009550+00:00"
     },
     {
-      "url": "https://admin.formaturamaxi.com.br/fana2.m3u8",
+      "url": "https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlistR1080p.m3u8",
       "name": "Soccer | Club Africain vs Young Africans",
       "status": "verified",
-      "checked_at": "2026-12-05T04:03:38.184063+00:00"
-    },
-    {
-      "url": "https://admin2.formaturamaxi.com.br/concacafw.m3u8",
-      "name": "Soccer | Cruz Azul vs Toluca",
-      "status": "unverified",
-      "checked_at": "2026-12-05T04:03:38.184063+00:00"
+      "checked_at": "2026-12-05T16:02:23.009550+00:00"
     },
     {
       "url": "https://admin.formaturamaxi.com.br/fana5.m3u8",
       "name": "Soccer | Dover Athletic vs Leicester City",
-      "status": "verified",
-      "checked_at": "2026-12-05T04:03:38.184063+00:00"
+      "status": "unverified",
+      "checked_at": "2026-12-05T16:02:23.009550+00:00"
     },
     {
-      "url": "https://admin.formaturamaxi.com.br/fana4.m3u8",
-      "name": "Soccer | Frosinone vs Internazionale \u2014 Feed 1",
-      "status": "verified",
-      "checked_at": "2026-12-05T04:03:38.184063+00:00"
-    },
-    {
-      "url": "https://admin.formaturamaxi.com.br/fana4es.m3u8",
-      "name": "Soccer | Frosinone vs Internazionale \u2014 Feed 2",
-      "status": "verified",
-      "checked_at": "2026-12-05T04:03:38.184063+00:00"
-    },
-    {
-      "url": "https://tedesco.formaturamaxi.com.br/dep.m3u8",
+      "url": "https://admin2.formaturamaxi.com.br/dep.m3u8",
       "name": "Soccer | Laliga",
       "status": "verified",
-      "checked_at": "2026-12-05T04:03:38.184063+00:00"
+      "checked_at": "2026-12-05T16:02:23.009550+00:00"
     },
     {
-      "url": "https://admin2.formaturamaxi.com.br/manunited.m3u8",
-      "name": "Soccer | Leeds United vs Ipswich Town \u2014 Feed 1",
+      "url": "https://admin2.formaturamaxi.com.br/leeds.m3u8",
+      "name": "Soccer | Leeds vs Ipswich",
       "status": "verified",
-      "checked_at": "2026-12-05T04:03:38.184063+00:00"
-    },
-    {
-      "url": "https://admin2.formaturamaxi.com.br/nbcsn.m3u8",
-      "name": "Soccer | Leeds United vs Ipswich Town \u2014 Feed 2",
-      "status": "verified",
-      "checked_at": "2026-12-05T04:03:38.184063+00:00"
+      "checked_at": "2026-12-05T16:02:23.009550+00:00"
     },
     {
       "url": "https://admin.formaturamaxi.com.br/fana8.m3u8",
       "name": "Soccer | Lens vs Le Havre \u2014 Feed 1",
-      "status": "verified",
-      "checked_at": "2026-12-05T04:03:38.184063+00:00"
+      "status": "unverified",
+      "checked_at": "2026-12-05T16:02:23.009550+00:00"
     },
     {
       "url": "https://admin.formaturamaxi.com.br/fana8en.m3u8",
       "name": "Soccer | Lens vs Le Havre \u2014 Feed 2",
-      "status": "verified",
-      "checked_at": "2026-12-05T04:03:38.184063+00:00"
+      "status": "unverified",
+      "checked_at": "2026-12-05T16:02:23.009550+00:00"
+    },
+    {
+      "url": "https://admin2.formaturamaxi.com.br/concacafw.m3u8",
+      "name": "Soccer | Liga MX Apertura Semifinals",
+      "status": "unverified",
+      "checked_at": "2026-12-05T16:02:23.009550+00:00"
     },
     {
       "url": "https://admin.formaturamaxi.com.br/fana3.m3u8",
       "name": "Soccer | Lille vs Auxerre \u2014 Feed 1",
-      "status": "verified",
-      "checked_at": "2026-12-05T04:03:38.184063+00:00"
+      "status": "unverified",
+      "checked_at": "2026-12-05T16:02:23.009550+00:00"
     },
     {
       "url": "https://admin.formaturamaxi.com.br/fana3es.m3u8",
       "name": "Soccer | Lille vs Auxerre \u2014 Feed 2",
-      "status": "verified",
-      "checked_at": "2026-12-05T04:03:38.184063+00:00"
+      "status": "unverified",
+      "checked_at": "2026-12-05T16:02:23.009550+00:00"
     },
     {
-      "url": "https://admin2.formaturamaxi.com.br/colo.m3u8",
+      "url": "https://admin2.formaturamaxi.com.br/prem.m3u8",
       "name": "Soccer | Manchester United vs Coventry City",
       "status": "verified",
-      "checked_at": "2026-12-05T04:03:38.184063+00:00"
+      "checked_at": "2026-12-05T16:02:23.009550+00:00"
     },
     {
-      "url": "https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlistR1080p.m3u8",
+      "url": "https://admin2.formaturamaxi.com.br/golazo.m3u8",
       "name": "Soccer | Middlesbrough vs Derby County",
       "status": "verified",
-      "checked_at": "2026-12-05T04:03:38.184063+00:00"
+      "checked_at": "2026-12-05T16:02:23.009550+00:00"
     },
     {
-      "url": "https://tedesco.formaturamaxi.com.br/beinhk.m3u8",
+      "url": "https://admin2.formaturamaxi.com.br/beinhk.m3u8",
       "name": "Soccer | Monza vs Como",
       "status": "verified",
-      "checked_at": "2026-12-05T04:03:38.184063+00:00"
+      "checked_at": "2026-12-05T16:02:23.009550+00:00"
     },
     {
-      "url": "https://tedesco.formaturamaxi.com.br/fana.m3u8",
+      "url": "https://admin2.formaturamaxi.com.br/benfica.m3u8",
       "name": "Soccer | Nacional vs Benfica",
       "status": "verified",
-      "checked_at": "2026-12-05T04:03:38.184063+00:00"
-    },
-    {
-      "url": "https://admin.formaturamaxi.com.br/fana10.m3u8",
-      "name": "Soccer | Napoli vs Lecce \u2014 Feed 1",
-      "status": "verified",
-      "checked_at": "2026-12-05T04:03:38.184063+00:00"
-    },
-    {
-      "url": "https://admin.formaturamaxi.com.br/fana10en.m3u8",
-      "name": "Soccer | Napoli vs Lecce \u2014 Feed 2",
-      "status": "verified",
-      "checked_at": "2026-12-05T04:03:38.184063+00:00"
+      "checked_at": "2026-12-05T16:02:23.009550+00:00"
     },
     {
       "url": "https://admin2.formaturamaxi.com.br/aztecadeportesmx.m3u8",
       "name": "Soccer | New England vs Columbus Crew",
-      "status": "verified",
-      "checked_at": "2026-12-05T04:03:38.184063+00:00"
+      "status": "unverified",
+      "checked_at": "2026-12-05T16:02:23.009550+00:00"
     },
     {
       "url": "https://admin.formaturamaxi.com.br/fana7.m3u8",
-      "name": "Soccer | Nottingham Forest vs Brighton & Hove Albion",
-      "status": "verified",
-      "checked_at": "2026-12-05T04:03:38.184063+00:00"
+      "name": "Soccer | Nottingham vs Brighton",
+      "status": "unverified",
+      "checked_at": "2026-12-05T16:02:23.009550+00:00"
     },
     {
-      "url": "https://admin2.formaturamaxi.com.br/beines.m3u8",
-      "name": "Soccer | Racing Santander vs Deportivo La Coru\u00f1a \u2014 Feed 1",
+      "url": "https://bein-esp-xumo.amagi.tv/playlist.m3u8",
+      "name": "Soccer | Orlando Pirates vs RSB Berkane",
       "status": "verified",
-      "checked_at": "2026-12-05T04:03:38.184063+00:00"
-    },
-    {
-      "url": "https://tedesco.formaturamaxi.com.br/bein.m3u8",
-      "name": "Soccer | Racing Santander vs Deportivo La Coru\u00f1a \u2014 Feed 2",
-      "status": "verified",
-      "checked_at": "2026-12-05T04:03:38.184063+00:00"
+      "checked_at": "2026-12-05T16:02:23.009550+00:00"
     },
     {
       "url": "https://admin.formaturamaxi.com.br/fana6.m3u8",
       "name": "Soccer | St. Mirren vs Hearts \u2014 Feed 1",
-      "status": "verified",
-      "checked_at": "2026-12-05T04:03:38.184063+00:00"
+      "status": "unverified",
+      "checked_at": "2026-12-05T16:02:23.009550+00:00"
     },
     {
       "url": "https://admin.formaturamaxi.com.br/l1.m3u8",
       "name": "Soccer | St. Mirren vs Hearts \u2014 Feed 2",
-      "status": "verified",
-      "checked_at": "2026-12-05T04:03:38.184063+00:00"
+      "status": "unverified",
+      "checked_at": "2026-12-05T16:02:23.009550+00:00"
     },
     {
-      "url": "https://admin.formaturamaxi.com.br/fana9.m3u8",
-      "name": "Soccer | Strasbourg vs Lorient",
-      "status": "verified",
-      "checked_at": "2026-12-05T04:03:38.184063+00:00"
+      "url": "https://tedesco.formaturamaxi.com.br/dep.m3u8",
+      "name": "Soccer | Stoke City vs QPR",
+      "status": "unverified",
+      "checked_at": "2026-12-05T16:02:23.009550+00:00"
     },
     {
-      "url": "https://admin2.formaturamaxi.com.br/wwe.m3u8",
-      "name": "WWE Smackdown",
+      "url": "https://admin2.formaturamaxi.com.br/para.m3u8",
+      "name": "UFC FN: Adesanya vs Kopylov \u2014 Feed 1",
       "status": "verified",
-      "checked_at": "2026-12-05T04:03:38.184063+00:00"
+      "checked_at": "2026-12-05T16:02:23.009550+00:00"
+    },
+    {
+      "url": "https://temp.formaturamaxi.com.br/abbiecadabrii.m3u8",
+      "name": "UFC FN: Adesanya vs Kopylov \u2014 Feed 2",
+      "status": "verified",
+      "checked_at": "2026-12-05T16:02:23.009550+00:00"
+    },
+    {
+      "url": "https://temp.formaturamaxi.com.br/sn.m3u8",
+      "name": "UFC FN: Adesanya vs Kopylov \u2014 Feed 3",
+      "status": "unverified",
+      "checked_at": "2026-12-05T16:02:23.009550+00:00"
+    },
+    {
+      "url": "https://temp.formaturamaxi.com.br/tnt.m3u8",
+      "name": "UFC FN: Adesanya vs Kopylov \u2014 Feed 4",
+      "status": "unverified",
+      "checked_at": "2026-12-05T16:02:23.009550+00:00"
     }
   ]
 }
