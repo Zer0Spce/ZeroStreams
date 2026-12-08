@@ -32,6 +32,32 @@ class ParserTests(unittest.TestCase):
             self.assertEqual(scraper.BASE,backup)
             self.assertEqual(result[3],[])
 
+    def test_page_failure_keeps_successful_mirror(self):
+        primary = 'https://roxiestreams.info/'
+        error = {'page': primary+'tna', 'error': 'timeout'}
+        candidates = {'https://example.org/live.m3u8': []}
+        with patch('scraper.BASE', primary), patch('scraper.BACKUPS', ('https://roxiestreams.biz/',)), patch('scraper.discover_roxie', return_value=({primary:'ok'}, {}, [error])) as discover, patch('scraper.collect_roxie', return_value=(candidates, [], [])):
+            result = scraper.select_roxie(None)
+            self.assertEqual(result[1], candidates)
+            self.assertEqual(result[3], [error])
+            self.assertEqual(discover.call_count, 1)
+
+    def test_partial_discovery_publishes_playlist(self):
+        url = 'https://example.org/live.m3u8'
+        entry = {'name': 'Football Match', 'group': 'NFL', 'page': scraper.BASE+'nfl',
+                 'url': url, 'provider': 'RoxieStreams'}
+        error = {'page': scraper.BASE+'tna', 'error': 'timeout'}
+        with patch('scraper.select_roxie', return_value=({scraper.BASE:'ok'}, {url:[entry]}, [], [error], [])), patch('scraper.ppv_catalog', return_value=([], [], {})), patch('scraper.verify_candidates', return_value={}), patch('scraper.Path.write_text') as writes, patch('scraper.Path.replace') as replace:
+            scraper.main()
+            self.assertTrue(replace.called)
+            self.assertTrue(any('timeout' in str(call.args[0]) for call in writes.call_args_list))
+
+    def test_empty_discovery_preserves_playlist(self):
+        with patch('scraper.select_roxie', return_value=({}, {}, [], [{'error':'offline'}], [])), patch('scraper.ppv_catalog', return_value=([], [], {})), patch('scraper.verify_candidates', return_value={}), patch('scraper.Path.write_text'), patch('scraper.Path.replace') as replace:
+            with self.assertRaises(RuntimeError):
+                scraper.main()
+            replace.assert_not_called()
+
     def test_reject_vod_and_fake_manifest(self):
         for text in ['<html>Denied</html>', '#EXTM3U\n#EXTINF:6,\nx.ts\n#EXT-X-ENDLIST']:
             with patch('scraper.fetch', return_value=text):
