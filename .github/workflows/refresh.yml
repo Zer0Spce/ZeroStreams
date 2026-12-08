@@ -16,6 +16,9 @@ jobs:
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -39,5 +42,14 @@ jobs:
           git add playlist.m3u status.json ppv-catalog.json
           if ! git diff --cached --quiet; then
             git commit -m 'Refresh live playlist'
-            git push
+            for attempt in 1 2 3; do
+              git fetch origin main
+              git rebase origin/main
+              if git push origin HEAD:main; then
+                exit 0
+              fi
+              sleep "$((attempt * 2))"
+            done
+            echo '::error::Unable to push playlist after three attempts'
+            exit 1
           fi
