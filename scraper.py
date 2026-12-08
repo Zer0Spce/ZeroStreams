@@ -261,6 +261,7 @@ def collect_roxie(pages, labels):
 def select_roxie(pool):
     global BASE
     attempts = []
+    best = None
     for base in dict.fromkeys((BASE, *BACKUPS)):
         BASE = base
         try:
@@ -273,8 +274,17 @@ def select_roxie(pool):
             pages, candidates, unsupported, errors = {}, {}, [], [{'error':str(exc)}]
         attempts.append({'base':base,'pages':len(pages),'errors':errors.copy()})
         if not errors:
-            break
+            return pages, candidates, unsupported, errors, attempts
+        # Page-level errors must not discard usable results from this mirror.
+        if candidates:
+            if best is None or len(candidates) > len(best[2]):
+                best = (base, pages, candidates, unsupported, errors)
+            if all(error.get('page') for error in errors):
+                print(f'Skipping {len(errors)} failed pages on {base}; continuing', flush=True)
+                return pages, candidates, unsupported, errors, attempts
         print(f'Incomplete discovery on {base}; trying backup',flush=True)
+    if best is not None:
+        BASE, pages, candidates, unsupported, errors = best
     return pages, candidates, unsupported, errors, attempts
 
 
@@ -311,9 +321,11 @@ def main():
     Path('ppv-catalog.json').write_text(json.dumps(catalog, indent=2) + '\n')
     Path('status.json').write_text(json.dumps(report, indent=2) + '\n')
     print(json.dumps(report, indent=2))
-    # Retain the last successful playlist if every mirror fails discovery.
-    if errors or not candidates:
-        raise RuntimeError('Incomplete discovery; playlist was not updated. See status.json.')
+    # Retain the last successful playlist only when no entries were discovered.
+    if not entries:
+        raise RuntimeError('No entries discovered; playlist was not updated. See status.json.')
+    if errors:
+        print(f'Publishing partial discovery; {len(errors)} errors recorded in status.json.', flush=True)
     temporary = Path('playlist.m3u.tmp')
     temporary.write_text(render(entries), encoding='utf-8')
     temporary.replace('playlist.m3u')
