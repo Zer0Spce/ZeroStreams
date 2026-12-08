@@ -140,6 +140,16 @@
     "page": "https://ppv.st/live/nhl/2026-12-07/nj-nyr"
   },
   {
+    "name": "Washington Capitals vs Vancouver Canucks",
+    "poster": "https://static.ppvservices.st/assets/thumb/4af0e2108592e9decfc4762512af99f8-thumbnail.jpg",
+    "tag": "NHL",
+    "category": "Ice Hockey",
+    "uri": "nhl/2026-12-07/wsh-van",
+    "starts_at": 1796695200,
+    "ends_at": 1796706000,
+    "page": "https://ppv.st/live/nhl/2026-12-07/wsh-van"
+  },
+  {
     "name": "Fox League",
     "poster": "https://static.ppvservices.st/assets/thumb/5ec4933f4ae6363e151dfe5c75ad24e3-thumbnail.jpg",
     "tag": "24/7 channel",

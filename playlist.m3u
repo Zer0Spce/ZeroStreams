@@ -31,7 +31,11 @@ https://admin2.formaturamaxi.com.br/ppv.m3u8
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/ppv-streams-3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
 https://admin2.formaturamaxi.com.br/ppv3.m3u8
-#EXTINF:-1 tvg-id="zerostreams.c159187f22261475" tvg-name="NBA | Brooklyn Nets vs Chicago Bulls" tvg-logo="https://static.ppvservices.st/assets/thumb/7dddadf71747cd05bbfa402029243b2e-thumbnail.jpg" group-title="NBA" x-stream-status="verified",NBA | Brooklyn Nets vs Chicago Bulls
+#EXTINF:-1 tvg-id="zerostreams.a96973e26e41e7e4" tvg-name="NBA | Brooklyn Nets vs Chicago Bulls — Feed 1" tvg-logo="https://static.ppvservices.st/assets/thumb/7dddadf71747cd05bbfa402029243b2e-thumbnail.jpg" group-title="NBA" x-stream-status="verified",NBA | Brooklyn Nets vs Chicago Bulls — Feed 1
+#EXTVLCOPT:http-referrer=https://roxiestreams.info/nba-streams-3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://admin2.formaturamaxi.com.br/nba3.m3u8
+#EXTINF:-1 tvg-id="zerostreams.c159187f22261475" tvg-name="NBA | Brooklyn Nets vs Chicago Bulls — Feed 2" tvg-logo="https://static.ppvservices.st/assets/thumb/7dddadf71747cd05bbfa402029243b2e-thumbnail.jpg" group-title="NBA" x-stream-status="verified",NBA | Brooklyn Nets vs Chicago Bulls — Feed 2
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/nba-streams-3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
 https://tedesco.formaturamaxi.com.br/nba3.m3u8
@@ -71,7 +75,7 @@ https://admin2.formaturamaxi.com.br/nhl.m3u8
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/nhl-streams-2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
 https://tedesco.formaturamaxi.com.br/nhl2.m3u8
-#EXTINF:-1 tvg-id="zerostreams.c54faeee4b6db3c6" tvg-name="NHL | Washington Capitals vs Vancouver Canucks" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroStreams/main/assets/logos/nhl.png" group-title="NHL" x-stream-status="unverified",NHL | Washington Capitals vs Vancouver Canucks
+#EXTINF:-1 tvg-id="zerostreams.c54faeee4b6db3c6" tvg-name="NHL | Washington Capitals vs Vancouver Canucks" tvg-logo="https://static.ppvservices.st/assets/thumb/4af0e2108592e9decfc4762512af99f8-thumbnail.jpg" group-title="NHL" x-stream-status="verified",NHL | Washington Capitals vs Vancouver Canucks
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/nhl-streams-3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
 https://admin2.formaturamaxi.com.br/nhl3.m3u8
