@@ -20,26 +20,6 @@
     "page": "https://ppv.st/live/247-fox-footy"
   },
   {
-    "name": "West Virginia Mountaineers vs Pittsburgh Panthers",
-    "poster": "https://static.ppvservices.st/assets/thumb/c1642483f0bc8b88c09d23e16055a9b2-thumbnail.jpg",
-    "tag": "College Basketball",
-    "category": "Basketball",
-    "uri": "cbb/2026-12-09/wvu-pitt",
-    "starts_at": 1796857200,
-    "ends_at": 1796868000,
-    "page": "https://ppv.st/live/cbb/2026-12-09/wvu-pitt"
-  },
-  {
-    "name": "Michigan State Spartans vs Maryland Terrapins",
-    "poster": "https://static.ppvservices.st/assets/thumb/8a67c361b6613908e40522173c5f1181-thumbnail.jpg",
-    "tag": "College Basketball",
-    "category": "Basketball",
-    "uri": "cbb/2026-12-09/msu-md",
-    "starts_at": 1796866200,
-    "ends_at": 1796877000,
-    "page": "https://ppv.st/live/cbb/2026-12-09/msu-md"
-  },
-  {
     "name": "Willow",
     "poster": "https://static.ppvservices.st/assets/thumb/2e3cba2a94ae6af4b958675e73fe91e9-thumbnail.jpg",
     "tag": "24/7 channel",
@@ -70,26 +50,6 @@
     "page": "https://ppv.st/live/nhl-network-29780"
   },
   {
-    "name": "Detroit Red Wings vs New Jersey Devils",
-    "poster": "https://static.ppvservices.st/assets/thumb/63da3f872b9a8bd4bf94a6d89a440406-thumbnail.jpg",
-    "tag": "NHL",
-    "category": "Ice Hockey",
-    "uri": "nhl/2026-12-09/det-nj",
-    "starts_at": 1796860800,
-    "ends_at": 1796871600,
-    "page": "https://ppv.st/live/nhl/2026-12-09/det-nj"
-  },
-  {
-    "name": "Toronto Maple Leafs vs Dallas Stars",
-    "poster": "https://static.ppvservices.st/assets/thumb/c9c5136bb6f913fb5edb8e0a6004ae94-thumbnail.jpg",
-    "tag": "NHL",
-    "category": "Ice Hockey",
-    "uri": "nhl/2026-12-09/tor-dal",
-    "starts_at": 1796862600,
-    "ends_at": 1796873400,
-    "page": "https://ppv.st/live/nhl/2026-12-09/tor-dal"
-  },
-  {
     "name": "Fox League",
     "poster": "https://static.ppvservices.st/assets/thumb/5ec4933f4ae6363e151dfe5c75ad24e3-thumbnail.jpg",
     "tag": "24/7 channel",
@@ -108,16 +68,6 @@
     "starts_at": 60,
     "ends_at": 10860,
     "page": "https://ppv.st/live/tennis-channel"
-  },
-  {
-    "name": "AEW Wednesday Night Dynamite",
-    "poster": "https://static.ppvservices.st/assets/thumb/b406ff9100d91b9210600260350246ff-thumbnail.jpg",
-    "tag": "Wrestling",
-    "category": "Wrestling",
-    "uri": "aew/2026-12-09",
-    "starts_at": 1796864400,
-    "ends_at": 1796875200,
-    "page": "https://ppv.st/live/aew/2026-12-09"
   },
   {
     "name": "24/7 South Park",
