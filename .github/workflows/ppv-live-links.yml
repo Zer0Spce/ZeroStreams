@@ -1,0 +1,20 @@
+name: PPV live event links
+on:
+  workflow_dispatch:
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install playwright
+      - run: python -m playwright install --with-deps chromium
+      - run: python ppv_live_links.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: PPV-event-links
+          path: PPV.m3u
