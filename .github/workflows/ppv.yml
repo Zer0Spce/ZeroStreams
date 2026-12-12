@@ -1,0 +1,35 @@
+name: Refresh Livsport PPV
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '27 */4 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: livsport-ppv
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install browser
+        working-directory: ppv
+        run: |
+          npm install --no-save playwright@1.56.1
+          npx playwright install --with-deps chromium
+      - name: Collect Livsport HLS links
+        run: node ppv/refresh.cjs
+      - name: Update PPV only
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- PPV.m3u
+          git diff --cached --quiet && exit 0
+          git commit -m 'Refresh Livsport PPV playlist'
+          git pull --rebase origin main
+          git push origin HEAD:main
