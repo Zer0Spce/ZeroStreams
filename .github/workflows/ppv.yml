@@ -23,7 +23,7 @@ jobs:
           npm install --no-save playwright@1.62.1
           npx playwright install --with-deps chromium
       - name: Collect Livsport HLS links
-        run: node ppv/refresh.cjs
+        run: xvfb-run -a node ppv/refresh.cjs
       - name: Update PPV only
         run: |
           git config user.name 'github-actions[bot]'

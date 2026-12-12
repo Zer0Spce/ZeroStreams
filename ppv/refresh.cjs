@@ -1,6 +1,6 @@
 const {chromium} = require('playwright');
 const fs = require('node:fs');
-const api = 'https://api.ppv.st/api/streams';
+const home = 'https://livsport.pages.dev/';
 async function pool(items, fn) {
   let next = 0;
   const results = [];
@@ -12,24 +12,29 @@ async function pool(items, fn) {
   }));
   return results.flat();
 }
-async function read(path) {
-  const response = await fetch(api + path, {signal: AbortSignal.timeout(15000)});
-  const body = await response.json();
-  if (!response.ok || !body.success) throw Error('Catalogue request failed');
-  return body;
-}
-async function main() {
-  const index = await read('');
-  const events = index.streams.flatMap(c => c.streams);
-  const options = await pool(events, async (event) => {
-    const {data} = await read('/'+event.uri_name);
-    if (data.auth || data.vip_stream) return [];
-    return [data,...(data.substreams || [])].filter(v=>!v.auth && !v.vip_stream)
-      .map(v=>({title:[event.name,v.source_tag].filter(Boolean).join(' - '),
-        sources:[v.m3u8,...(v.sources || []).map(s=>s.data),v.iframe].filter(Boolean)}));
+async function collect(browser) {
+  const page = await browser.newPage();
+  const catalog = new Map();
+  page.on('response', async response => {
+    if (new URL(response.url()).pathname !== '/api/streams' || !response.ok()) return;
+    const index = await response.json().catch(()=>null);
+    for (const category of index?.streams || [])
+      for (const event of category.streams) catalog.set(String(event.id), event);
   });
-  console.log(events.length,'events',options.length,'options');
-  const browser = await chromium.launch();
+  await page.goto(home,{waitUntil:'domcontentloaded'});
+  const live = page.locator('section#live a[id^="card-"]');
+  await live.first().waitFor({timeout:20000});
+  const ids = await live.evaluateAll(cards=>cards.map(card=>card.id.slice(5)));
+  const options = ids.flatMap(id => {
+    const data = catalog.get(id);
+    if (!data) throw Error('Missing live card '+id);
+    if (data.auth || data.vip_stream) return [];
+    return [data,...(data.substreams || [])].filter(v=>!v.auth && !v.vip_stream && v.iframe)
+      .map(v=>({title:[data.name,v.source_tag].filter(Boolean).join(' - '),
+        sources:[v.m3u8,v.iframe].filter(Boolean)}));
+  });
+  console.log(ids.length,'Live now cards',options.length,'options');
+  await page.close();
   let failures = 0, completed = 0;
   const rows = await pool(options, async ({title,sources}) => {
     const links = new Set();
@@ -51,7 +56,11 @@ async function main() {
         page.context().on('request',req=>{
           if (/\.m3u8(?:[?#]|$)/i.test(req.url())) links.add(req.url());
         });
-        const response = await page.goto(src,{waitUntil:'domcontentloaded',timeout:15000});
+        const loaded = page.waitForResponse(r=>r.url()===src,{timeout:12000});
+        await page.route(home, route=>route.fulfill({contentType:'text/html',body:'<iframe allow="autoplay"></iframe>'}));
+        await page.goto(home);
+        await page.locator('iframe').evaluate((el,url)=>el.src=url,src);
+        const response = await loaded;
         if (!response.ok()) throw Error('Player unavailable');
         await page.waitForTimeout(6500);
       } catch { failures++; }
@@ -60,7 +69,7 @@ async function main() {
     if (++completed%25===0) console.log(completed,'checked',failures,'errors');
     return [...links].map(url=>({title,url}));
   });
-  await browser.close();
+
   const seen = new Set(), lines=['#EXTM3U'];
   for (const {title,url} of rows) {
     if (seen.has(url) || !/^https?:\/\/[^\s]+$/i.test(url)) continue;
@@ -70,5 +79,10 @@ async function main() {
   console.log(seen.size,'unique links',failures,'player errors');
   if (!seen.size || failures) throw Error('Incomplete refresh, keeping previous playlist');
   fs.writeFileSync('PPV.m3u',lines.join('\n')+'\n');
+}
+async function main() {
+  const browser = await chromium.launch({headless:false});
+  try { await collect(browser); }
+  finally { await browser.close(); }
 }
 main().catch(error=>{console.error(error.message);process.exit(1)});
