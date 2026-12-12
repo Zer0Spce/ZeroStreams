@@ -30,13 +30,15 @@ async function collect(browser) {
     if (!data) throw Error('Missing live card '+id);
     if (data.auth || data.vip_stream) return [];
     return [data,...(data.substreams || [])].filter(v=>!v.auth && !v.vip_stream && v.iframe)
-      .map(v=>({title:[data.name,v.source_tag].filter(Boolean).join(' - '),
+      .map(v=>({name:data.name, source_tag:v.source_tag || '', locale:v.locale || data.locale || '',
+        provider:'PPV', group:data.category_name || 'PPV', poster:data.poster || '',
+        starts_at:data.starts_at || 0, identity:'livsport:'+id+':'+v.id, page:v.iframe,
         sources:[v.m3u8,v.iframe].filter(Boolean)}));
   });
   console.log(ids.length,'Live now cards',options.length,'options');
   await page.close();
   let failures = 0, completed = 0;
-  const rows = await pool(options, async ({title,sources}) => {
+  const rows = await pool(options, async ({sources,...entry}) => {
     const links = new Set();
     for (const src of new Set(sources)) {
       if (/^https?:\/\/[^\s]+\.m3u8(?:[?#]|$)/i.test(src)) {
@@ -67,19 +69,23 @@ async function collect(browser) {
       finally { await page.context().close(); }
     }
     if (++completed%25===0) console.log(completed,'checked',failures,'errors');
-    return [...links].map(url=>({title,url}));
+    return [...links].map(url=>({...entry,url}));
   });
 
-  const seen = new Set(), lines=['#EXTM3U'];
-  for (const {title,url} of rows) {
+  const seen = new Set(), entries=[];
+  for (const row of rows) {
+    const {url} = row;
     if (seen.has(url) || !/^https?:\/\/[^\s]+$/i.test(url)) continue;
     seen.add(url);
-    lines.push('#EXTINF:-1 group-title="PPV",'+title.replace(/[\r\n]/g,' '),url);
+    if (!/^https:\/\/[^\s]+$/.test(row.page)) throw Error('Invalid player URL');
+    entries.push(row);
   }
   console.log(seen.size,'unique links',failures,'player errors');
   if (failures) console.warn("::warning::Some live players failed to load");
   if (!seen.size) throw Error('Incomplete refresh, keeping previous playlist');
-  fs.writeFileSync('PPV.m3u',lines.join('\n')+'\n');
+  const playlist = require('node:child_process').execFileSync(
+    'python3', ['-m','ppv.format_playlist'], {input:JSON.stringify(entries)});
+  fs.writeFileSync('PPV.m3u', playlist);
 }
 async function main() {
   const browser = await chromium.launch({headless:false});
