@@ -1,87 +1,189 @@
 #EXTM3U
-#EXTINF:-1 group-title="PPV",Willow - HD | Willow
-https://netanyahu.indianservers.st/secure/BXSEbfvIvnjlZrqCfcFDbNgJXwNhsork/0/1797127061/streamed-willow/index.m3u8
-#EXTINF:-1 group-title="PPV",Willow - SD | Willow
-https://netanyahu.indianservers.st/secure/PxLAiUczPYcLQjusWkkpPipCqIULFefm/0/1797127105/streamed-willow_540p/index.m3u8
-#EXTINF:-1 group-title="PPV",Willow - HD | Willow 2
-https://netanyahu.indianservers.st/secure/WTqVDzxrLiEHEXdhtYuPthheFELPoNYL/0/1797127105/streamed-willow2/index.m3u8
-#EXTINF:-1 group-title="PPV",Willow - SD | Willow 2
-https://netanyahu.indianservers.st/secure/gHhaECAPAkFeMqlTpytjCciYakYEyupI/0/1797127105/streamed-willow2_540p/index.m3u8
-#EXTINF:-1 group-title="PPV",Willow - HD | Willow Sports
-https://netanyahu.indianservers.st/secure/GTWnaHMqTiPDDKjyWWbLQtvEchvmJpoL/0/1797127091/streamed-willowsports/index.m3u8
-#EXTINF:-1 group-title="PPV",Willow - SD | Willow Sports
-https://netanyahu.indianservers.st/secure/duOFJwQjzvXRgANarvQNYptFhPogdfRC/0/1797127090/streamed-willowsports_540p/index.m3u8
-#EXTINF:-1 group-title="PPV",Tennis Channel - HD | Tennis Channel
-https://vishnu.indianservers.st/secure/dXouCMfzWAhjQnNipxgWZMtQStBJsglx/0/1797127060/tennis/index.m3u8
-#EXTINF:-1 group-title="PPV",Tennis Channel - SD | Tennis Channel
-https://vishnu.indianservers.st/secure/emPKJgVaBJoatjyGYTElWxnrYktzyqzW/0/1797127102/tennis_540p/index.m3u8
-#EXTINF:-1 group-title="PPV",24/7 COWS - HD | 24/7 channel
-https://bharat.indianservers.st/secure/cTsdadeRnElwcDOcQQkkjfgyTvGYcQRw/0/1797127113/cows/index.m3u8
-#EXTINF:-1 group-title="PPV",24/7 COWS - SD | 24/7 channel
-https://bharat.indianservers.st/secure/lwaatPLCjKkFiiNtHVMXiVEzpLqMVpmn/0/1797127113/cows_540p/index.m3u8
-#EXTINF:-1 group-title="PPV",24/7 Family Guy - HD | 24/7 channel
-https://bharat.indianservers.st/secure/GGrSmsPGFLOFRrpFJiFQaWQQbWjHUmOA/0/1797127101/familyguy/index.m3u8
-#EXTINF:-1 group-title="PPV",24/7 Family Guy - SD | 24/7 channel
-https://bharat.indianservers.st/secure/NLdHVvTGTcxlwnvoSyqLDtSLtYymUKOy/0/1797127113/familyguy_540p/index.m3u8
-#EXTINF:-1 group-title="PPV",24/7 The Simpsons - HD | 24/7 channel
-https://vishnu.indianservers.st/secure/JWSnCRVLqOnjGYImzEcUAexarbVbKdPm/0/1797127121/thesimpsons/index.m3u8
-#EXTINF:-1 group-title="PPV",24/7 The Simpsons - SD | 24/7 channel
-https://vishnu.indianservers.st/secure/bMZhfvXTdXDqSIxkoXYvdOpMMEwRlJSH/0/1797127121/thesimpsons_540p/index.m3u8
-#EXTINF:-1 group-title="PPV",24/7 SpongeBob Squarepants - HD | 24/7 channel
-https://vishnu.indianservers.st/secure/utHoipPViNpiZkvUxcIDYFQcJNwXiOZF/0/1797127121/spongebob/index.m3u8
-#EXTINF:-1 group-title="PPV",24/7 SpongeBob Squarepants - SD | 24/7 channel
-https://vishnu.indianservers.st/secure/vPJkElBCqzZYxJzJSaeXUhqSMHqYkXtN/0/1797127121/spongebob_540p/index.m3u8
-#EXTINF:-1 group-title="PPV",CNN - HD | CNN
-https://vishnu.indianservers.st/secure/sKxpvEInHhIGBedZbgFkPHctbtLjYQIx/0/1797127080/CNN/index.m3u8
-#EXTINF:-1 group-title="PPV",CNN - SD | CNN
-https://vishnu.indianservers.st/secure/QSpsEARwTuBTeVeKhLfNHxnRTYTUmJBA/0/1797127121/CNN_540p/index.m3u8
-#EXTINF:-1 group-title="PPV",Fox News - HD | Fox News
-https://bharat.indianservers.st/secure/YDLjbvQEHSDTNGPVgwCvlPBPSwQzunOF/0/1797127080/FOXN/index.m3u8
-#EXTINF:-1 group-title="PPV",Fox News - SD | Fox News
-https://bharat.indianservers.st/secure/sJQZYvgRmlIatWtjWKzCniVCHypgNqHD/0/1797127127/FOXN_540p/index.m3u8
-#EXTINF:-1 group-title="PPV",Tyson Fury vs Anthony Joshua - HD | Netflix
-https://bharat.indianservers.st/secure/DsZKoorUNSIBAsLRibXlWEFVEtVhsYdo/1797019200/1797066000/box_fury/index.m3u8
-#EXTINF:-1 group-title="PPV",Tyson Fury vs Anthony Joshua - SD | Netflix
-https://bharat.indianservers.st/secure/EDQGCgGydWPGRFFqKCHCBPZRaVOWYMCJ/1797019200/1797066000/box_fury_540p/index.m3u8
-#EXTINF:-1 group-title="PPV",New York Rangers vs. Detroit Red Wings - HD | DSN
-https://bharat.indianservers.st/secure/pitAMiuzHUbbmuwuzHzHgpfGckGdrNUR/1797022800/1797051600/detroitredwings/index.m3u8
-#EXTINF:-1 group-title="PPV",New York Rangers vs. Detroit Red Wings - SD | DSN
-https://bharat.indianservers.st/secure/JXgBYeUrPiaJTCUDhpAlpNYtngZUjuXv/1797022800/1797051600/detroitredwings_540p/index.m3u8
-#EXTINF:-1 group-title="PPV",Calgary Flames vs. Philadelphia Flyers - HD | NBC Sports Phil
-https://vishnu.indianservers.st/secure/miGbIbJBGkhBdrCGRDfwASfFHnzJSCII/1797022800/1797051600/philadelphiaflyers/index.m3u8
-#EXTINF:-1 group-title="PPV",Calgary Flames vs. Philadelphia Flyers - SD | NBC Sports Phil
-https://vishnu.indianservers.st/secure/mxXwrQKfWBMveYONgXsHEstDBZvdzNFj/1797022800/1797051600/philadelphiaflyers_540p/index.m3u8
-#EXTINF:-1 group-title="PPV",New York Islanders vs. Carolina Hurricanes - HD | CARNHL
-https://vishnu.indianservers.st/secure/nVHSoAUcLflZrjHKukSHjjIZYkNPRPlH/1797022800/1797051600/carolinahurricanes/index.m3u8
-#EXTINF:-1 group-title="PPV",New York Islanders vs. Carolina Hurricanes - SD | CARNHL
-https://vishnu.indianservers.st/secure/clqVWMDRTTHIBmXJbtdXzgfXmlkMvvRE/1797022800/1797051600/carolinahurricanes_540p/index.m3u8
-#EXTINF:-1 group-title="PPV",San Antonio Spurs vs. Boston Celtics - HD | Prime Video
-https://vishnu.indianservers.st/secure/YeDAQUBfXxfkwRjKxonsaMIikCxAwqwq/1797026400/1797055200/nba_bostonceltics_national/index.m3u8
-#EXTINF:-1 group-title="PPV",San Antonio Spurs vs. Boston Celtics - SD | Prime Video
-https://vishnu.indianservers.st/secure/dguVGADRpbGYZTKJWcIvUtkwqLsVcHan/1797026400/1797055200/nba_bostonceltics_national_540p/index.m3u8
-#EXTINF:-1 group-title="PPV",Tennessee Volunteers at Purdue Boilermakers - HD | Fox
-https://bharat.indianservers.st/secure/AFLhYKqMFZxXlQJNGutbJBqiJxTtoRPZ/1797026400/1797055200/Fox/index.m3u8
-#EXTINF:-1 group-title="PPV",Tennessee Volunteers at Purdue Boilermakers - SD | Fox
-https://bharat.indianservers.st/secure/hmhLfLGDibaHEQmShTiJTkAnDbPaKETH/1797026400/1797055200/Fox_540p/index.m3u8
-#EXTINF:-1 group-title="PPV",WWE Friday Night Smackdown - HD | USA
-https://bharat.indianservers.st/secure/QfXvbSuoitAnuozyhljMMoGglVcxmqSk/1797026400/1797055200/USA/index.m3u8
-#EXTINF:-1 group-title="PPV",WWE Friday Night Smackdown - SD | USA
-https://bharat.indianservers.st/secure/lVbkiUXbaqgytNFHaRIGFwIPgNtabxRE/1797026400/1797055200/USA_540p/index.m3u8
-#EXTINF:-1 group-title="PPV",NFL Network - HD | NFL Network (ESPN)
-https://bharat.indianservers.st/secure/bsHQxmjmTNiuUckacsGFGETVtPmZQiBN/0/1797127098/NFLN/index.m3u8
-#EXTINF:-1 group-title="PPV",NFL Network - SD | NFL Network (ESPN)
-https://bharat.indianservers.st/secure/XjNmRcABVtvAdFUdFoyrvelQXWyESOco/0/1797127089/NFLN_540p/index.m3u8
-#EXTINF:-1 group-title="PPV",NHL Network - HD | NHL Network
-https://netanyahu.indianservers.st/secure/LDyneHTsHrJjvLbdYwzxfpZitJnUCvEK/0/1797127106/NHLN/index.m3u8
-#EXTINF:-1 group-title="PPV",NHL Network - SD | NHL Network
-https://bharat.indianservers.st/secure/nEwspHqDaytchGVIKmiQKWDNmaGlZpJU/0/1797127159/NHLN_540p/index.m3u8
-#EXTINF:-1 group-title="PPV",Fox League - HD | Kayo
-https://bharat.indianservers.st/secure/iXxgeTLiOmsbKpRbaHwiUiCLEzTCxIym/0/1797127118/foxleague/index.m3u8
-#EXTINF:-1 group-title="PPV",Fox League - SD | Kayo
-https://bharat.indianservers.st/secure/TLKhVcqwilDXuNCqKMhUTsONnuHiHxlc/0/1797127161/foxleague_540p/index.m3u8
-#EXTINF:-1 group-title="PPV",24/7 South Park - HD | 24/7 channel
-https://vishnu.indianservers.st/secure/BXTdJJtxraahfCukETsMyAzdEGiNOQud/0/1797127108/southpark/index.m3u8
-#EXTINF:-1 group-title="PPV",24/7 South Park - SD | 24/7 channel
-https://bharat.indianservers.st/secure/gAZCJKaKJlGEVlcjlXzYiGUxXGEJUvlP/0/1797127162/southpark_540p/index.m3u8
-#EXTINF:-1 group-title="PPV",Rally TV - 24/7 channel
+#EXTINF:-1 tvg-id="zerostreams.d319401bfd55a0d8" tvg-name="Cricket | Willow — Feed 1 · PPV · HD | Willow · EN" tvg-logo="https://static.ppvservices.st/assets/thumb/2e3cba2a94ae6af4b958675e73fe91e9-thumbnail.jpg" group-title="Cricket" x-stream-status="unverified",Cricket | Willow — Feed 1 · PPV · HD | Willow · EN
+#EXTVLCOPT:http-referrer=https://taifood-blog.asia/embed/247-willow
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://bharat.indianservers.st/secure/DLKPyBjpNzrZGvttQJvjFGhgZeMYAkhL/0/1797128266/streamed-willow/index.m3u8
+#EXTINF:-1 tvg-id="zerostreams.4ede113cdccd9dc6" tvg-name="Cricket | Willow — Feed 4 · PPV · SD | Willow · EN" tvg-logo="https://static.ppvservices.st/assets/thumb/2e3cba2a94ae6af4b958675e73fe91e9-thumbnail.jpg" group-title="Cricket" x-stream-status="unverified",Cricket | Willow — Feed 4 · PPV · SD | Willow · EN
+#EXTVLCOPT:http-referrer=https://taifood-blog.asia/embed/247-willow_540p
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://bharat.indianservers.st/secure/MoHtztJyFoFLMYQoJuIIpoyndtQHVgZj/0/1797128266/streamed-willow_540p/index.m3u8
+#EXTINF:-1 tvg-id="zerostreams.fee6e439079a2421" tvg-name="Cricket | Willow — Feed 2 · PPV · HD | Willow 2 · EN" tvg-logo="https://static.ppvservices.st/assets/thumb/2e3cba2a94ae6af4b958675e73fe91e9-thumbnail.jpg" group-title="Cricket" x-stream-status="unverified",Cricket | Willow — Feed 2 · PPV · HD | Willow 2 · EN
+#EXTVLCOPT:http-referrer=https://taifood-blog.asia/embed/247-willow-2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://bharat.indianservers.st/secure/snscgiOfVUayWbonWpAsqzTZZDqzWmdO/0/1797128213/streamed-willow2/index.m3u8
+#EXTINF:-1 tvg-id="zerostreams.58767a6f2af5e988" tvg-name="Cricket | Willow — Feed 5 · PPV · SD | Willow 2 · EN" tvg-logo="https://static.ppvservices.st/assets/thumb/2e3cba2a94ae6af4b958675e73fe91e9-thumbnail.jpg" group-title="Cricket" x-stream-status="unverified",Cricket | Willow — Feed 5 · PPV · SD | Willow 2 · EN
+#EXTVLCOPT:http-referrer=https://taifood-blog.asia/embed/247-willow-2_540p
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://bharat.indianservers.st/secure/IBmJJFbgDwkNJLukwzkxTVoLXsJakmmK/0/1797128266/streamed-willow2_540p/index.m3u8
+#EXTINF:-1 tvg-id="zerostreams.b08f53e4683b03e6" tvg-name="Cricket | Willow — Feed 3 · PPV · HD | Willow Sports · EN" tvg-logo="https://static.ppvservices.st/assets/thumb/2e3cba2a94ae6af4b958675e73fe91e9-thumbnail.jpg" group-title="Cricket" x-stream-status="unverified",Cricket | Willow — Feed 3 · PPV · HD | Willow Sports · EN
+#EXTVLCOPT:http-referrer=https://taifood-blog.asia/embed/247-willow-sports
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://bharat.indianservers.st/secure/idNUcxuIFdFRkbazceTHvsQOtuZmbVhp/0/1797128266/streamed-willowsports/index.m3u8
+#EXTINF:-1 tvg-id="zerostreams.c8a231ea351c940d" tvg-name="Cricket | Willow — Feed 6 · PPV · SD | Willow Sports · EN" tvg-logo="https://static.ppvservices.st/assets/thumb/2e3cba2a94ae6af4b958675e73fe91e9-thumbnail.jpg" group-title="Cricket" x-stream-status="unverified",Cricket | Willow — Feed 6 · PPV · SD | Willow Sports · EN
+#EXTVLCOPT:http-referrer=https://taifood-blog.asia/embed/247-willow-sports_540p
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://bharat.indianservers.st/secure/KWlqRnmwEqoWjsMmffLVDvvdBnCCTktZ/0/1797128266/streamed-willowsports_540p/index.m3u8
+#EXTINF:-1 tvg-id="zerostreams.4878532e44dff456" tvg-name="Tennis Channel — Feed 1 · PPV · HD | Tennis Channel · EN" tvg-logo="https://static.ppvservices.st/assets/thumb/cdab425a6142f35617238cfe7a753d18-thumbnail.jpg" group-title="Tennis" x-stream-status="unverified",Tennis Channel — Feed 1 · PPV · HD | Tennis Channel · EN
+#EXTVLCOPT:http-referrer=https://taifood-blog.asia/embed/tennis-channel
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://netanyahu.indianservers.st/secure/LOgrBYqQazVbosKVlhfXDuDqQJtvpZeS/0/1797128258/tennis/index.m3u8
+#EXTINF:-1 tvg-id="zerostreams.12dc3ad460a5363c" tvg-name="Tennis Channel — Feed 2 · PPV · SD | Tennis Channel · EN" tvg-logo="https://static.ppvservices.st/assets/thumb/cdab425a6142f35617238cfe7a753d18-thumbnail.jpg" group-title="Tennis" x-stream-status="unverified",Tennis Channel — Feed 2 · PPV · SD | Tennis Channel · EN
+#EXTVLCOPT:http-referrer=https://taifood-blog.asia/embed/tennis-channel_540p
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://netanyahu.indianservers.st/secure/RxUwlZgyTDAeAKpijgcmYDyRfcWxYpLk/0/1797128273/tennis_540p/index.m3u8
+#EXTINF:-1 tvg-id="zerostreams.b54ba29ec45fb447" tvg-name="24/7 Streams | 24/7 COWS — Feed 1 · PPV · HD | 24/7 channel · EN" tvg-logo="https://static.ppvservices.st/assets/thumb/213d77252211e1926309f43b38263a4f-thumbnail.jpg" group-title="24/7 Streams" x-stream-status="unverified",24/7 Streams | 24/7 COWS — Feed 1 · PPV · HD | 24/7 channel · EN
+#EXTVLCOPT:http-referrer=https://taifood-blog.asia/embed/247-cows
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://netanyahu.indianservers.st/secure/YzBPyvkLRCmUPrspHzGAGQPkhTrTCyGe/0/1797128273/cows/index.m3u8
+#EXTINF:-1 tvg-id="zerostreams.f9182b7d3b7a74e4" tvg-name="24/7 Streams | 24/7 COWS — Feed 2 · PPV · SD | 24/7 channel · EN" tvg-logo="https://static.ppvservices.st/assets/thumb/213d77252211e1926309f43b38263a4f-thumbnail.jpg" group-title="24/7 Streams" x-stream-status="unverified",24/7 Streams | 24/7 COWS — Feed 2 · PPV · SD | 24/7 channel · EN
+#EXTVLCOPT:http-referrer=https://taifood-blog.asia/embed/247-cows_540p
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://netanyahu.indianservers.st/secure/fxHvFteDJlwgMtpgCMTHUUEVhmxxsUCq/0/1797128273/cows_540p/index.m3u8
+#EXTINF:-1 tvg-id="zerostreams.baf10230028e05ad" tvg-name="24/7 Streams | 24/7 Family Guy — Feed 1 · PPV · HD | 24/7 channel · EN" tvg-logo="https://thumbs.poocloud.in/familyguy/preview.jpg" group-title="24/7 Streams" x-stream-status="unverified",24/7 Streams | 24/7 Family Guy — Feed 1 · PPV · HD | 24/7 channel · EN
+#EXTVLCOPT:http-referrer=https://taifood-blog.asia/embed/247-family-guy
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://netanyahu.indianservers.st/secure/HPcllUZVpleJVqgyTuFLUyLOByJuHphI/0/1797128272/familyguy/index.m3u8
+#EXTINF:-1 tvg-id="zerostreams.8cc892cbc34ff060" tvg-name="24/7 Streams | 24/7 Family Guy — Feed 2 · PPV · SD | 24/7 channel · EN" tvg-logo="https://thumbs.poocloud.in/familyguy/preview.jpg" group-title="24/7 Streams" x-stream-status="unverified",24/7 Streams | 24/7 Family Guy — Feed 2 · PPV · SD | 24/7 channel · EN
+#EXTVLCOPT:http-referrer=https://taifood-blog.asia/embed/247-family-guy_540p
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://netanyahu.indianservers.st/secure/SmWWfkWLIrakKUHzINixzfjeoDLwEQmT/0/1797128272/familyguy_540p/index.m3u8
+#EXTINF:-1 tvg-id="zerostreams.efdf5a63cfd7a375" tvg-name="24/7 Streams | 24/7 The Simpsons — Feed 1 · PPV · HD | 24/7 channel · EN" tvg-logo="https://thumbs.poocloud.in/thesimpsons/preview.jpg" group-title="24/7 Streams" x-stream-status="unverified",24/7 Streams | 24/7 The Simpsons — Feed 1 · PPV · HD | 24/7 channel · EN
+#EXTVLCOPT:http-referrer=https://taifood-blog.asia/embed/247-the-simpsons
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://bharat.indianservers.st/secure/OGlnWlqIPWHwaLsuDXXYJMVgvpfwIBwD/0/1797128250/thesimpsons/index.m3u8
+#EXTINF:-1 tvg-id="zerostreams.5ebc3c9596d9e94a" tvg-name="24/7 Streams | 24/7 The Simpsons — Feed 2 · PPV · SD | 24/7 channel · EN" tvg-logo="https://thumbs.poocloud.in/thesimpsons/preview.jpg" group-title="24/7 Streams" x-stream-status="unverified",24/7 Streams | 24/7 The Simpsons — Feed 2 · PPV · SD | 24/7 channel · EN
+#EXTVLCOPT:http-referrer=https://taifood-blog.asia/embed/247-the-simpsons_540p
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://bharat.indianservers.st/secure/HKVvbpBUIBbZhtvUFxwjgpUbZKTWOkJH/0/1797128250/thesimpsons_540p/index.m3u8
+#EXTINF:-1 tvg-id="zerostreams.92546f5c1fc15daf" tvg-name="24/7 Streams | 24/7 SpongeBob Squarepants — Feed 1 · PPV · HD | 24/7 channel · EN" tvg-logo="https://static.ppvservices.st/assets/thumb/f8e24d78314ed44b137c90cbf50b1c1d-thumbnail.jpg" group-title="24/7 Streams" x-stream-status="unverified",24/7 Streams | 24/7 SpongeBob Squarepants — Feed 1 · PPV · HD | 24/7 channel · EN
+#EXTVLCOPT:http-referrer=https://taifood-blog.asia/embed/247-spongebob-squarepants
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://bharat.indianservers.st/secure/NOOtMcbLrZAqrlyqlbkfQfnlsDguqPak/0/1797128281/spongebob/index.m3u8
+#EXTINF:-1 tvg-id="zerostreams.7c2206f944475893" tvg-name="24/7 Streams | 24/7 SpongeBob Squarepants — Feed 2 · PPV · SD | 24/7 channel · EN" tvg-logo="https://static.ppvservices.st/assets/thumb/f8e24d78314ed44b137c90cbf50b1c1d-thumbnail.jpg" group-title="24/7 Streams" x-stream-status="unverified",24/7 Streams | 24/7 SpongeBob Squarepants — Feed 2 · PPV · SD | 24/7 channel · EN
+#EXTVLCOPT:http-referrer=https://taifood-blog.asia/embed/247-spongebob-squarepants_540p
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://bharat.indianservers.st/secure/prLxsOCCToGWLfeqwoIjTarytRBqEATp/0/1797128279/spongebob_540p/index.m3u8
+#EXTINF:-1 tvg-id="zerostreams.d8e4dafa737549f4" tvg-name="24/7 Streams | CNN — Feed 1 · PPV · HD | CNN · EN" tvg-logo="https://static.ppvservices.st/assets/thumb/d7f778fdf3a78f715d03d17e67451530-thumbnail.jpg" group-title="24/7 Streams" x-stream-status="unverified",24/7 Streams | CNN — Feed 1 · PPV · HD | CNN · EN
+#EXTVLCOPT:http-referrer=https://taifood-blog.asia/embed/cnn-31729
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://bharat.indianservers.st/secure/BwxnIQiKGjCXhmpGoLAjhQVAvXdsWKoF/0/1797128270/CNN/index.m3u8
+#EXTINF:-1 tvg-id="zerostreams.c53451245328f0b5" tvg-name="24/7 Streams | CNN — Feed 2 · PPV · SD | CNN · EN" tvg-logo="https://static.ppvservices.st/assets/thumb/d7f778fdf3a78f715d03d17e67451530-thumbnail.jpg" group-title="24/7 Streams" x-stream-status="unverified",24/7 Streams | CNN — Feed 2 · PPV · SD | CNN · EN
+#EXTVLCOPT:http-referrer=https://taifood-blog.asia/embed/cnn-31729_540p
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://bharat.indianservers.st/secure/vsqGIbfaGiaWcuNYtfKrVCjwHYbjESDK/0/1797128279/CNN_540p/index.m3u8
+#EXTINF:-1 tvg-id="zerostreams.9a415a515a5ec5bb" tvg-name="24/7 Streams | Fox News — Feed 1 · PPV · HD | Fox News · EN" tvg-logo="https://static.ppvservices.st/assets/thumb/d2a0d8cc64b2affb7efc5b466a31f524-thumbnail.jpg" group-title="24/7 Streams" x-stream-status="unverified",24/7 Streams | Fox News — Feed 1 · PPV · HD | Fox News · EN
+#EXTVLCOPT:http-referrer=https://taifood-blog.asia/embed/fox-news-31730
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://netanyahu.indianservers.st/secure/aqBdaLypLedBSvnnlilDpNlMXXfRMaXg/0/1797128270/FOXN/index.m3u8
+#EXTINF:-1 tvg-id="zerostreams.b9d9e62aeb9db2f7" tvg-name="24/7 Streams | Fox News — Feed 2 · PPV · SD | Fox News · EN" tvg-logo="https://static.ppvservices.st/assets/thumb/d2a0d8cc64b2affb7efc5b466a31f524-thumbnail.jpg" group-title="24/7 Streams" x-stream-status="unverified",24/7 Streams | Fox News — Feed 2 · PPV · SD | Fox News · EN
+#EXTVLCOPT:http-referrer=https://taifood-blog.asia/embed/fox-news-31730_540p
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://netanyahu.indianservers.st/secure/ApmwdekALOrFKOLOCLItkVfhINisjXMw/0/1797128244/FOXN_540p/index.m3u8
+#EXTINF:-1 tvg-id="zerostreams.fe80824a5a308df2" tvg-name="Combat Sports | Tyson Fury vs Anthony Joshua — Feed 1 · PPV · HD | Netflix · EN" tvg-logo="https://static.ppvservices.st/assets/thumb/07ff94f08cdbc070b983ac6c3ced953c-thumbnail.jpg" group-title="Combat Sports" x-stream-status="unverified",Combat Sports | Tyson Fury vs Anthony Joshua — Feed 1 · PPV · HD | Netflix · EN
+#EXTVLCOPT:http-referrer=https://taifood-blog.asia/embed/tyson-fury-vs-anthony-joshua-33660
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://netanyahu.indianservers.st/secure/XknvcWYINRGvIxJEVrQEcOGyZFsrjgqN/1797019200/1797066000/box_fury/index.m3u8
+#EXTINF:-1 tvg-id="zerostreams.c7cb8fa68f4fe3af" tvg-name="Combat Sports | Tyson Fury vs Anthony Joshua — Feed 2 · PPV · SD | Netflix · EN" tvg-logo="https://static.ppvservices.st/assets/thumb/07ff94f08cdbc070b983ac6c3ced953c-thumbnail.jpg" group-title="Combat Sports" x-stream-status="unverified",Combat Sports | Tyson Fury vs Anthony Joshua — Feed 2 · PPV · SD | Netflix · EN
+#EXTVLCOPT:http-referrer=https://taifood-blog.asia/embed/tyson-fury-vs-anthony-joshua-33660_540p
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://netanyahu.indianservers.st/secure/GzNEBwODobGhGyClahfauBvxnhUyeTKr/1797019200/1797066000/box_fury_540p/index.m3u8
+#EXTINF:-1 tvg-id="zerostreams.80ebf08c4718d908" tvg-name="Ice Hockey | New York Rangers vs Detroit Red Wings — Feed 1 · PPV · HD | DSN · EN" tvg-logo="https://static.ppvservices.st/assets/thumb/f59afeaf48f603d5e8fce58c7e67033f-thumbnail.jpg" group-title="Ice Hockey" x-stream-status="unverified",Ice Hockey | New York Rangers vs Detroit Red Wings — Feed 1 · PPV · HD | DSN · EN
+#EXTVLCOPT:http-referrer=https://taifood-blog.asia/embed/nhl/2026-12-11/nyr-det
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://netanyahu.indianservers.st/secure/DHuSZFRtmoBAHvohjibgPtWJaOgCukEX/1797022800/1797051600/detroitredwings/index.m3u8
+#EXTINF:-1 tvg-id="zerostreams.56c6715d655833e8" tvg-name="Ice Hockey | New York Rangers vs Detroit Red Wings — Feed 2 · PPV · SD | DSN · EN" tvg-logo="https://static.ppvservices.st/assets/thumb/f59afeaf48f603d5e8fce58c7e67033f-thumbnail.jpg" group-title="Ice Hockey" x-stream-status="unverified",Ice Hockey | New York Rangers vs Detroit Red Wings — Feed 2 · PPV · SD | DSN · EN
+#EXTVLCOPT:http-referrer=https://taifood-blog.asia/embed/nhl/2026-12-11/nyr-det_540p
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://netanyahu.indianservers.st/secure/baRbTvgBCZocnqshsUNemVTkkclneuHc/1797022800/1797051600/detroitredwings_540p/index.m3u8
+#EXTINF:-1 tvg-id="zerostreams.eafa02b03ccd2ee1" tvg-name="Ice Hockey | Calgary Flames vs Philadelphia Flyers — Feed 1 · PPV · HD | NBC Sports Phil · EN" tvg-logo="https://static.ppvservices.st/assets/thumb/00b372ee38b2b3371e3eac741867e64b-thumbnail.jpg" group-title="Ice Hockey" x-stream-status="unverified",Ice Hockey | Calgary Flames vs Philadelphia Flyers — Feed 1 · PPV · HD | NBC Sports Phil · EN
+#EXTVLCOPT:http-referrer=https://taifood-blog.asia/embed/nhl/2026-12-11/cgy-phi
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://bharat.indianservers.st/secure/ZlVmXdsECVQpYbPerTZtENioriXgHZcF/1797022800/1797051600/philadelphiaflyers/index.m3u8
+#EXTINF:-1 tvg-id="zerostreams.86cb5e9b38f7901a" tvg-name="Ice Hockey | Calgary Flames vs Philadelphia Flyers — Feed 2 · PPV · SD | NBC Sports Phil · EN" tvg-logo="https://static.ppvservices.st/assets/thumb/00b372ee38b2b3371e3eac741867e64b-thumbnail.jpg" group-title="Ice Hockey" x-stream-status="unverified",Ice Hockey | Calgary Flames vs Philadelphia Flyers — Feed 2 · PPV · SD | NBC Sports Phil · EN
+#EXTVLCOPT:http-referrer=https://taifood-blog.asia/embed/nhl/2026-12-11/cgy-phi_540p
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://bharat.indianservers.st/secure/pPNpfeemnjdlyudZaSRWdkGCOIlcnpxF/1797022800/1797051600/philadelphiaflyers_540p/index.m3u8
+#EXTINF:-1 tvg-id="zerostreams.317436efaf9cd4d2" tvg-name="Ice Hockey | New York Islanders vs Carolina Hurricanes — Feed 1 · PPV · HD | CARNHL · EN" tvg-logo="https://static.ppvservices.st/assets/thumb/1f8d3dada391237c941fe6cb65c3fd6f-thumbnail.jpg" group-title="Ice Hockey" x-stream-status="unverified",Ice Hockey | New York Islanders vs Carolina Hurricanes — Feed 1 · PPV · HD | CARNHL · EN
+#EXTVLCOPT:http-referrer=https://taifood-blog.asia/embed/nhl/2026-12-11/nyi-car
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://bharat.indianservers.st/secure/FWHexjIUbutFdJaBBDFdGQTzsHQydyjv/1797022800/1797051600/carolinahurricanes/index.m3u8
+#EXTINF:-1 tvg-id="zerostreams.7d3cf75c8b69a084" tvg-name="Ice Hockey | New York Islanders vs Carolina Hurricanes — Feed 2 · PPV · SD | CARNHL · EN" tvg-logo="https://static.ppvservices.st/assets/thumb/1f8d3dada391237c941fe6cb65c3fd6f-thumbnail.jpg" group-title="Ice Hockey" x-stream-status="unverified",Ice Hockey | New York Islanders vs Carolina Hurricanes — Feed 2 · PPV · SD | CARNHL · EN
+#EXTVLCOPT:http-referrer=https://taifood-blog.asia/embed/nhl/2026-12-11/nyi-car_540p
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://bharat.indianservers.st/secure/UHPjzrgatfvksWmbSCjzsafoNsIwuioX/1797022800/1797051600/carolinahurricanes_540p/index.m3u8
+#EXTINF:-1 tvg-id="zerostreams.7a441f826430331b" tvg-name="Basketball | San Antonio Spurs vs Boston Celtics — Feed 1 · PPV · HD | Prime Video · EN" tvg-logo="https://static.ppvservices.st/assets/thumb/8d53f19a53037034cde009067e8b6e27-thumbnail.jpg" group-title="Basketball" x-stream-status="unverified",Basketball | San Antonio Spurs vs Boston Celtics — Feed 1 · PPV · HD | Prime Video · EN
+#EXTVLCOPT:http-referrer=https://taifood-blog.asia/embed/nba/2026-12-11/sa-bos
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://bharat.indianservers.st/secure/AKHbQpVfedBzAQRTZcqYHYDVsDQkKZEG/1797026400/1797055200/nba_bostonceltics_national/index.m3u8
+#EXTINF:-1 tvg-id="zerostreams.5060c009f84f8805" tvg-name="Basketball | San Antonio Spurs vs Boston Celtics — Feed 2 · PPV · SD | Prime Video · EN" tvg-logo="https://static.ppvservices.st/assets/thumb/8d53f19a53037034cde009067e8b6e27-thumbnail.jpg" group-title="Basketball" x-stream-status="unverified",Basketball | San Antonio Spurs vs Boston Celtics — Feed 2 · PPV · SD | Prime Video · EN
+#EXTVLCOPT:http-referrer=https://taifood-blog.asia/embed/nba/2026-12-11/sa-bos_540p
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://bharat.indianservers.st/secure/uECAAARipvXfnOnjaKRGYqAANlNWqTUe/1797026400/1797055200/nba_bostonceltics_national_540p/index.m3u8
+#EXTINF:-1 tvg-id="zerostreams.e0b2e40c36af2606" tvg-name="Basketball | Tennessee Volunteers vs Purdue Boilermakers — Feed 1 · PPV · HD | Fox · EN" tvg-logo="https://static.ppvservices.st/assets/thumb/66b1bdcb6bd6b37bb21306b94139f0ce-thumbnail.jpg" group-title="Basketball" x-stream-status="unverified",Basketball | Tennessee Volunteers vs Purdue Boilermakers — Feed 1 · PPV · HD | Fox · EN
+#EXTVLCOPT:http-referrer=https://taifood-blog.asia/embed/cbb/2026-12-11/tenn-pur
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://bharat.indianservers.st/secure/QPiESOIACDpQFKIKgoAFdnGdAWqZJAvd/1797026400/1797055200/Fox/index.m3u8
+#EXTINF:-1 tvg-id="zerostreams.469dae17a15cd596" tvg-name="Basketball | Tennessee Volunteers vs Purdue Boilermakers — Feed 2 · PPV · SD | Fox · EN" tvg-logo="https://static.ppvservices.st/assets/thumb/66b1bdcb6bd6b37bb21306b94139f0ce-thumbnail.jpg" group-title="Basketball" x-stream-status="unverified",Basketball | Tennessee Volunteers vs Purdue Boilermakers — Feed 2 · PPV · SD | Fox · EN
+#EXTVLCOPT:http-referrer=https://taifood-blog.asia/embed/cbb/2026-12-11/tenn-pur_540p
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://bharat.indianservers.st/secure/qNcKGoapneZysCiwYJrwjIsNOGdUBfEP/1797026400/1797055200/Fox_540p/index.m3u8
+#EXTINF:-1 tvg-id="zerostreams.57bbd1b7f18e0294" tvg-name="Wrestling | WWE Friday Night Smackdown — Feed 1 · PPV · HD | USA · EN" tvg-logo="https://static.ppvservices.st/assets/thumb/ec7810b68fc39115ce3510bcf9687a63-thumbnail.jpg" group-title="Wrestling" x-stream-status="unverified",Wrestling | WWE Friday Night Smackdown — Feed 1 · PPV · HD | USA · EN
+#EXTVLCOPT:http-referrer=https://taifood-blog.asia/embed/wwe/2026-12-11
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://bharat.indianservers.st/secure/RMAomEFrcWosnHQTPFLHMtjlSijhbhXj/1797026400/1797055200/USA/index.m3u8
+#EXTINF:-1 tvg-id="zerostreams.130053fe66b60178" tvg-name="Wrestling | WWE Friday Night Smackdown — Feed 2 · PPV · SD | USA · EN" tvg-logo="https://static.ppvservices.st/assets/thumb/ec7810b68fc39115ce3510bcf9687a63-thumbnail.jpg" group-title="Wrestling" x-stream-status="unverified",Wrestling | WWE Friday Night Smackdown — Feed 2 · PPV · SD | USA · EN
+#EXTVLCOPT:http-referrer=https://taifood-blog.asia/embed/wwe/2026-12-11_540p
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://bharat.indianservers.st/secure/SrEXXWwAGrUwEcCjZFGLKPavyrHQPfyP/1797026400/1797055200/USA_540p/index.m3u8
+#EXTINF:-1 tvg-id="zerostreams.18934c81ed14e600" tvg-name="American Football | NFL Network — Feed 1 · PPV · HD | NFL Network (ESPN) · EN" tvg-logo="https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg" group-title="American Football" x-stream-status="unverified",American Football | NFL Network — Feed 1 · PPV · HD | NFL Network (ESPN) · EN
+#EXTVLCOPT:http-referrer=https://taifood-blog.asia/embed/nfl-network
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://bharat.indianservers.st/secure/TJjHeEVYcdgdyyJovduFspRzHbsFQZkK/0/1797128289/NFLN/index.m3u8
+#EXTINF:-1 tvg-id="zerostreams.7086f3a1cfe6bbe5" tvg-name="American Football | NFL Network — Feed 2 · PPV · SD | NFL Network (ESPN) · EN" tvg-logo="https://static.ppvservices.st/assets/thumb/5ed7ea60fe8e3842203b0741187f0fd7-thumbnail.jpg" group-title="American Football" x-stream-status="unverified",American Football | NFL Network — Feed 2 · PPV · SD | NFL Network (ESPN) · EN
+#EXTVLCOPT:http-referrer=https://taifood-blog.asia/embed/nfl-network_540p
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://bharat.indianservers.st/secure/TZwLzoUbtlBGEpnAJHvDQBwXxKwRKfrN/0/1797128304/NFLN_540p/index.m3u8
+#EXTINF:-1 tvg-id="zerostreams.acc629f59033dfba" tvg-name="Australian Football | Fox Footy — Feed 1 · PPV · HD | Kayo · EN" tvg-logo="https://static.ppvservices.st/assets/thumb/514cf8272ec290889a5ce6fd299fb9c8-thumbnail.jpg" group-title="Australian Football" x-stream-status="unverified",Australian Football | Fox Footy — Feed 1 · PPV · HD | Kayo · EN
+#EXTVLCOPT:http-referrer=https://taifood-blog.asia/embed/247-fox-footy
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://netanyahu.indianservers.st/secure/KvOsNBOFOGxMSdjFYdjsXPqqVAHGyTPX/0/1797128312/foxfooty/index.m3u8
+#EXTINF:-1 tvg-id="zerostreams.d9fea07a42e15d75" tvg-name="Australian Football | Fox Footy — Feed 2 · PPV · SD | Kayo · EN" tvg-logo="https://static.ppvservices.st/assets/thumb/514cf8272ec290889a5ce6fd299fb9c8-thumbnail.jpg" group-title="Australian Football" x-stream-status="unverified",Australian Football | Fox Footy — Feed 2 · PPV · SD | Kayo · EN
+#EXTVLCOPT:http-referrer=https://taifood-blog.asia/embed/247-fox-footy_540p
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://netanyahu.indianservers.st/secure/tnlKIUXpspshrIbdwqSuZgLNBznyUIqF/0/1797128312/foxfooty_540p/index.m3u8
+#EXTINF:-1 tvg-id="zerostreams.27b6b04189dfe0df" tvg-name="Cricket | Fox Cricket — Feed 1 · PPV · HD | Kayo · EN" tvg-logo="https://static.ppvservices.st/assets/thumb/5dfe2fc8e56d59add47afb0f6e996e55-thumbnail.jpg" group-title="Cricket" x-stream-status="unverified",Cricket | Fox Cricket — Feed 1 · PPV · HD | Kayo · EN
+#EXTVLCOPT:http-referrer=https://taifood-blog.asia/embed/247-fox-cricket
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://netanyahu.indianservers.st/secure/EfnoPxHlUzWapZFRNZYCGmKnyNXTpzkF/0/1797128281/foxcricket/index.m3u8
+#EXTINF:-1 tvg-id="zerostreams.e4fa9c9c4b0ec0f0" tvg-name="Cricket | Fox Cricket — Feed 2 · PPV · SD | Kayo · EN" tvg-logo="https://static.ppvservices.st/assets/thumb/5dfe2fc8e56d59add47afb0f6e996e55-thumbnail.jpg" group-title="Cricket" x-stream-status="unverified",Cricket | Fox Cricket — Feed 2 · PPV · SD | Kayo · EN
+#EXTVLCOPT:http-referrer=https://taifood-blog.asia/embed/247-fox-cricket_540p
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://netanyahu.indianservers.st/secure/iUaXPgJicybVNnNVLoTEOfMPmzoTLyHh/0/1797128312/foxcricket_540p/index.m3u8
+#EXTINF:-1 tvg-id="zerostreams.ff8258c23a2dd444" tvg-name="Ice Hockey | NHL Network — Feed 1 · PPV · HD | NHL Network · EN" tvg-logo="https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg" group-title="Ice Hockey" x-stream-status="unverified",Ice Hockey | NHL Network — Feed 1 · PPV · HD | NHL Network · EN
+#EXTVLCOPT:http-referrer=https://taifood-blog.asia/embed/nhl-network-29780
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://netanyahu.indianservers.st/secure/QwOqbGFSBmHKUdDeUeYYehfYgXPPRGZy/0/1797128312/NHLN/index.m3u8
+#EXTINF:-1 tvg-id="zerostreams.e06a053b8a5d2375" tvg-name="Ice Hockey | NHL Network — Feed 2 · PPV · SD | NHL Network · EN" tvg-logo="https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg" group-title="Ice Hockey" x-stream-status="unverified",Ice Hockey | NHL Network — Feed 2 · PPV · SD | NHL Network · EN
+#EXTVLCOPT:http-referrer=https://taifood-blog.asia/embed/nhl-network-29780_540p
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://netanyahu.indianservers.st/secure/fjtJqoenLhDvIrUiBCMzSgDyvKXlGZBM/0/1797128263/NHLN_540p/index.m3u8
+#EXTINF:-1 tvg-id="zerostreams.f3ec18ba6eaa6f88" tvg-name="Rugby | Fox League — Feed 1 · PPV · HD | Kayo · EN" tvg-logo="https://static.ppvservices.st/assets/thumb/5ec4933f4ae6363e151dfe5c75ad24e3-thumbnail.jpg" group-title="Rugby" x-stream-status="unverified",Rugby | Fox League — Feed 1 · PPV · HD | Kayo · EN
+#EXTVLCOPT:http-referrer=https://taifood-blog.asia/embed/247-fox-league
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://bharat.indianservers.st/secure/vQygsQspdBrToNSPCvdtebpsRqyxGbTT/0/1797128320/foxleague/index.m3u8
+#EXTINF:-1 tvg-id="zerostreams.4275ab2d86fcc953" tvg-name="Rugby | Fox League — Feed 2 · PPV · SD | Kayo · EN" tvg-logo="https://static.ppvservices.st/assets/thumb/5ec4933f4ae6363e151dfe5c75ad24e3-thumbnail.jpg" group-title="Rugby" x-stream-status="unverified",Rugby | Fox League — Feed 2 · PPV · SD | Kayo · EN
+#EXTVLCOPT:http-referrer=https://taifood-blog.asia/embed/247-fox-league_540p
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://bharat.indianservers.st/secure/fiDzIRCndsjFGLhrHYdMiElRImVaGPJq/0/1797128320/foxleague_540p/index.m3u8
+#EXTINF:-1 tvg-id="zerostreams.a09fa6741af0f382" tvg-name="24/7 Streams | 24/7 South Park — Feed 1 · PPV · HD | 24/7 channel · EN" tvg-logo="https://thumbs.poocloud.in/southpark/preview.jpg" group-title="24/7 Streams" x-stream-status="unverified",24/7 Streams | 24/7 South Park — Feed 1 · PPV · HD | 24/7 channel · EN
+#EXTVLCOPT:http-referrer=https://taifood-blog.asia/embed/247-south-park
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://bharat.indianservers.st/secure/OBKpwjpkDFuVpWNAEqNBDUFJGjiJPpqt/0/1797128278/southpark/index.m3u8
+#EXTINF:-1 tvg-id="zerostreams.6f1bb38b69479c38" tvg-name="24/7 Streams | 24/7 South Park — Feed 2 · PPV · SD | 24/7 channel · EN" tvg-logo="https://thumbs.poocloud.in/southpark/preview.jpg" group-title="24/7 Streams" x-stream-status="unverified",24/7 Streams | 24/7 South Park — Feed 2 · PPV · SD | 24/7 channel · EN
+#EXTVLCOPT:http-referrer=https://taifood-blog.asia/embed/247-south-park_540p
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
+https://bharat.indianservers.st/secure/XNFoxSpGPQxMtEWONlYBJDWEXEnIodKm/0/1797128318/southpark_540p/index.m3u8
+#EXTINF:-1 tvg-id="zerostreams.62d68a7410adfcbd" tvg-name="24/7 Streams | Rally TV — PPV · 24/7 channel · EN" tvg-logo="https://static.ppvservices.st/assets/thumb/0b5137de6f5809a3c652fad1b9c1bd57-thumbnail.jpg" group-title="24/7 Streams" x-stream-status="unverified",24/7 Streams | Rally TV — PPV · 24/7 channel · EN
+#EXTVLCOPT:http-referrer=https://taifood-blog.asia/embed/rally-tv
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; LivePlaylist/1.0)
 https://rally-tv-live.akamaized.net/hls/live/2117704/RallyTV-Pri/master.m3u8
