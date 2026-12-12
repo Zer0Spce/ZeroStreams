@@ -77,7 +77,8 @@ async function collect(browser) {
     lines.push('#EXTINF:-1 group-title="PPV",'+title.replace(/[\r\n]/g,' '),url);
   }
   console.log(seen.size,'unique links',failures,'player errors');
-  if (!seen.size || failures) throw Error('Incomplete refresh, keeping previous playlist');
+  if (failures) console.warn("::warning::Some live players failed to load");
+  if (!seen.size) throw Error('Incomplete refresh, keeping previous playlist');
   fs.writeFileSync('PPV.m3u',lines.join('\n')+'\n');
 }
 async function main() {
