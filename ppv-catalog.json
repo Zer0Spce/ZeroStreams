@@ -20,76 +20,6 @@
     "page": "https://ppv.st/live/247-fox-footy"
   },
   {
-    "name": "New York Knicks vs Miami Heat",
-    "poster": "https://static.ppvservices.st/assets/thumb/7d3f0a960f1c43d2117888432e92d4ef-thumbnail.jpg",
-    "tag": "NBA",
-    "category": "Basketball",
-    "uri": "nba/2026-12-12/ny-mia",
-    "starts_at": 1797125400,
-    "ends_at": 1797136200,
-    "page": "https://ppv.st/live/nba/2026-12-12/ny-mia"
-  },
-  {
-    "name": "Minnesota Timberwolves vs Phoenix Suns",
-    "poster": "https://static.ppvservices.st/assets/thumb/c6a4b80f726f5c19a8bf1c56518122f2-thumbnail.jpg",
-    "tag": "NBA",
-    "category": "Basketball",
-    "uri": "nba/2026-12-12/min-phx",
-    "starts_at": 1797127200,
-    "ends_at": 1797138000,
-    "page": "https://ppv.st/live/nba/2026-12-12/min-phx"
-  },
-  {
-    "name": "Denver Nuggets vs Utah Jazz",
-    "poster": "https://static.ppvservices.st/assets/thumb/4e5dc37469424e4d422f7f5e7c6b41bf-thumbnail.jpg",
-    "tag": "NBA",
-    "category": "Basketball",
-    "uri": "nba/2026-12-12/den-utah",
-    "starts_at": 1797129000,
-    "ends_at": 1797139800,
-    "page": "https://ppv.st/live/nba/2026-12-12/den-utah"
-  },
-  {
-    "name": "Atlanta Hawks vs Portland Trail Blazers",
-    "poster": "https://static.ppvservices.st/assets/thumb/191e5fbd7ed454f55f00fb7876b15bf0-thumbnail.jpg",
-    "tag": "NBA",
-    "category": "Basketball",
-    "uri": "nba/2026-12-12/atl-por",
-    "starts_at": 1797130800,
-    "ends_at": 1797141600,
-    "page": "https://ppv.st/live/nba/2026-12-12/atl-por"
-  },
-  {
-    "name": "Winthrop Eagles vs Utah State Aggies",
-    "poster": "https://static.ppvservices.st/assets/thumb/9461e61679074874b2b89b95ba8cb0fb-thumbnail.jpg",
-    "tag": "College Basketball",
-    "category": "Basketball",
-    "uri": "cbb/2026-12-12/win-usu",
-    "starts_at": 1797130800,
-    "ends_at": 1797141600,
-    "page": "https://ppv.st/live/cbb/2026-12-12/win-usu"
-  },
-  {
-    "name": "Adelaide 36ers vs Sydney Kings",
-    "poster": "https://static.ppvservices.st/assets/thumb/69d13bf0413bec6b9cd90b4f87ff5f9f-thumbnail.jpg",
-    "tag": "NBL",
-    "category": "Basketball",
-    "uri": "nbl/2026-12-13/adl-syd",
-    "starts_at": 1797134400,
-    "ends_at": 1797145200,
-    "page": "https://ppv.st/live/nbl/2026-12-13/adl-syd"
-  },
-  {
-    "name": "UFC 335: Oliveira vs Lopes",
-    "poster": "https://static.ppvservices.st/assets/thumb/eab32ef0996852f9de69bc33963114f1-thumbnail.jpg",
-    "tag": "Mixed Martial Arts",
-    "category": "Combat Sports",
-    "uri": "ufc-335-oliveira-vs-lopes-33694",
-    "starts_at": 1797112800,
-    "ends_at": 1797141600,
-    "page": "https://ppv.st/live/ufc-335-oliveira-vs-lopes-33694"
-  },
-  {
     "name": "Willow",
     "poster": "https://static.ppvservices.st/assets/thumb/2e3cba2a94ae6af4b958675e73fe91e9-thumbnail.jpg",
     "tag": "24/7 channel",
@@ -110,6 +40,116 @@
     "page": "https://ppv.st/live/247-fox-cricket"
   },
   {
+    "name": "World Darts Championship: D3 Aft",
+    "poster": "https://static.ppvservices.st/assets/thumb/74368e0a38c52d55ba97fa2f59a7e0cb-thumbnail.jpg",
+    "tag": "Darts",
+    "category": "Darts",
+    "uri": "world-darts-championship-d3-aft-33664",
+    "starts_at": 1797165000,
+    "ends_at": 1797179400,
+    "page": "https://ppv.st/live/world-darts-championship-d3-aft-33664"
+  },
+  {
+    "name": "Atl\u00e9tico Madrid vs Valencia",
+    "poster": "https://static.ppvservices.st/assets/thumb/f7a619b54b1085f52bc3c83d99672df3-thumbnail.jpg",
+    "tag": "LaLiga",
+    "category": "Football",
+    "uri": "laliga/2026-12-13/atm-val",
+    "starts_at": 1797166800,
+    "ends_at": 1797175800,
+    "page": "https://ppv.st/live/laliga/2026-12-13/atm-val"
+  },
+  {
+    "name": "FC Groningen vs Feyenoord Rotterdam",
+    "poster": "https://static.ppvservices.st/assets/thumb/5a2d098e3dc00b3b542813bd0a7ea711-thumbnail.jpg",
+    "tag": "Eredivisie",
+    "category": "Football",
+    "uri": "eredivisie/2026-12-13/gro-fey",
+    "starts_at": 1797168600,
+    "ends_at": 1797177600,
+    "page": "https://ppv.st/live/eredivisie/2026-12-13/gro-fey"
+  },
+  {
+    "name": "Willem II vs ADO Den Haag",
+    "poster": "https://static.ppvservices.st/assets/thumb/7444d1456b9278ee1d9bb98b6bddfd02-thumbnail.jpg",
+    "tag": "Eredivisie",
+    "category": "Football",
+    "uri": "eredivisie/2026-12-13/wil-ado",
+    "starts_at": 1797168600,
+    "ends_at": 1797177600,
+    "page": "https://ppv.st/live/eredivisie/2026-12-13/wil-ado"
+  },
+  {
+    "name": "Arsenal vs AFC Bournemouth",
+    "poster": "https://static.ppvservices.st/assets/thumb/29f76e1e8d47f590cc4de0af2211b0fa-thumbnail.jpg",
+    "tag": "Premier League",
+    "category": "Football",
+    "uri": "pl/2026-12-13/ars-bou",
+    "starts_at": 1797170400,
+    "ends_at": 1797179400,
+    "page": "https://ppv.st/live/pl/2026-12-13/ars-bou"
+  },
+  {
+    "name": "Brighton & Hove Albion vs Everton",
+    "poster": "https://static.ppvservices.st/assets/thumb/681ba6081d14a7592a14a55316589a42-thumbnail.jpg",
+    "tag": "Premier League",
+    "category": "Football",
+    "uri": "pl/2026-12-13/bha-eve",
+    "starts_at": 1797170400,
+    "ends_at": 1797179400,
+    "page": "https://ppv.st/live/pl/2026-12-13/bha-eve"
+  },
+  {
+    "name": "Sunderland vs Nottingham Forest",
+    "poster": "https://static.ppvservices.st/assets/thumb/16d78ea10b319455cd18bb3dcb67b6d3-thumbnail.jpg",
+    "tag": "Premier League",
+    "category": "Football",
+    "uri": "pl/2026-12-13/sun-nfo",
+    "starts_at": 1797170400,
+    "ends_at": 1797179400,
+    "page": "https://ppv.st/live/pl/2026-12-13/sun-nfo"
+  },
+  {
+    "name": "Inter Milan vs Torino",
+    "poster": "https://static.ppvservices.st/assets/thumb/7e464f233d37aff07aaeddd65aab62dd-thumbnail.jpg",
+    "tag": "Serie A",
+    "category": "Football",
+    "uri": "seriea/2026-12-13/int-tor",
+    "starts_at": 1797170400,
+    "ends_at": 1797179400,
+    "page": "https://ppv.st/live/seriea/2026-12-13/int-tor"
+  },
+  {
+    "name": "Lorient vs Lille",
+    "poster": "https://static.ppvservices.st/assets/thumb/02637c01265bce2cbcd77aaba8b81bfd-thumbnail.jpg",
+    "tag": "Ligue 1",
+    "category": "Football",
+    "uri": "ligue1/2026-12-13/lor-lill",
+    "starts_at": 1797170400,
+    "ends_at": 1797179400,
+    "page": "https://ppv.st/live/ligue1/2026-12-13/lor-lill"
+  },
+  {
+    "name": "Mainz vs SC Freiburg",
+    "poster": "https://static.ppvservices.st/assets/thumb/7499240156a5e7af59c5a5f84952171f-thumbnail.jpg",
+    "tag": "Bundesliga",
+    "category": "Football",
+    "uri": "bundesliga/2026-12-13/m05-scf",
+    "starts_at": 1797172200,
+    "ends_at": 1797181200,
+    "page": "https://ppv.st/live/bundesliga/2026-12-13/m05-scf"
+  },
+  {
+    "name": "Deportivo vs Athletic Club",
+    "poster": "https://static.ppvservices.st/assets/thumb/ac68c7bfdf57529c2ca55649b85649b5-thumbnail.jpg",
+    "tag": "LaLiga",
+    "category": "Football",
+    "uri": "laliga/2026-12-13/dep-ath",
+    "starts_at": 1797174900,
+    "ends_at": 1797183900,
+    "page": "https://ppv.st/live/laliga/2026-12-13/dep-ath"
+  },
+  {
     "name": "NHL Network",
     "poster": "https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg",
     "tag": "24/7 channel",
@@ -118,36 +158,6 @@
     "starts_at": 0,
     "ends_at": 14400,
     "page": "https://ppv.st/live/nhl-network-29780"
-  },
-  {
-    "name": "Washington Capitals vs Colorado Avalanche",
-    "poster": "https://static.ppvservices.st/assets/thumb/6e26f3d2d65d244a3b372929fb2d972b-thumbnail.jpg",
-    "tag": "NHL",
-    "category": "Ice Hockey",
-    "uri": "nhl/2026-12-12/wsh-col",
-    "starts_at": 1797127200,
-    "ends_at": 1797138000,
-    "page": "https://ppv.st/live/nhl/2026-12-12/wsh-col"
-  },
-  {
-    "name": "Vancouver Canucks vs Los Angeles Kings",
-    "poster": "https://static.ppvservices.st/assets/thumb/39f09727b1d7462a615e0bcadce2d264-thumbnail.jpg",
-    "tag": "NHL",
-    "category": "Ice Hockey",
-    "uri": "nhl/2026-12-12/van-la",
-    "starts_at": 1797130800,
-    "ends_at": 1797141600,
-    "page": "https://ppv.st/live/nhl/2026-12-12/van-la"
-  },
-  {
-    "name": "Nashville Predators vs Seattle Kraken",
-    "poster": "https://static.ppvservices.st/assets/thumb/d56df826f91bcf8792af024dff6c4f19-thumbnail.jpg",
-    "tag": "NHL",
-    "category": "Ice Hockey",
-    "uri": "nhl/2026-12-12/nsh-sea",
-    "starts_at": 1797130800,
-    "ends_at": 1797141600,
-    "page": "https://ppv.st/live/nhl/2026-12-12/nsh-sea"
   },
   {
     "name": "Fox League",
