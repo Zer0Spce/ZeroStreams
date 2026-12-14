@@ -10,6 +10,16 @@
     "page": "https://ppv.st/live/nfl-network"
   },
   {
+    "name": "Buffalo Bills vs Green Bay Packers",
+    "poster": "https://static.ppvservices.st/assets/thumb/8ee2cdf4c5d738af1965783d3d50d699-thumbnail.jpg",
+    "tag": "NFL",
+    "category": "American Football",
+    "uri": "nfl/2026-12-13/buf-gb",
+    "starts_at": 1797211200,
+    "ends_at": 1797225600,
+    "page": "https://ppv.st/live/nfl/2026-12-13/buf-gb"
+  },
+  {
     "name": "Fox Footy",
     "poster": "https://static.ppvservices.st/assets/thumb/514cf8272ec290889a5ce6fd299fb9c8-thumbnail.jpg",
     "tag": "24/7 channel",
@@ -18,6 +28,36 @@
     "starts_at": -60,
     "ends_at": 10740,
     "page": "https://ppv.st/live/247-fox-footy"
+  },
+  {
+    "name": "Houston Rockets vs Chicago Bulls",
+    "poster": "https://static.ppvservices.st/assets/thumb/c665bea25050eb39e64a6699569f766a-thumbnail.jpg",
+    "tag": "NBA",
+    "category": "Basketball",
+    "uri": "nba/2026-12-13/hou-chi",
+    "starts_at": 1797202800,
+    "ends_at": 1797213600,
+    "page": "https://ppv.st/live/nba/2026-12-13/hou-chi"
+  },
+  {
+    "name": "Los Angeles Clippers vs San Antonio Spurs",
+    "poster": "https://static.ppvservices.st/assets/thumb/6156689b3f51a358c8621a684bc2efe7-thumbnail.jpg",
+    "tag": "NBA",
+    "category": "Basketball",
+    "uri": "nba/2026-12-13/lac-sa",
+    "starts_at": 1797206400,
+    "ends_at": 1797217200,
+    "page": "https://ppv.st/live/nba/2026-12-13/lac-sa"
+  },
+  {
+    "name": "UCLA Bruins vs Washington Huskies",
+    "poster": "https://static.ppvservices.st/assets/thumb/d7139640eb056426fcba44880a410c72-thumbnail.jpg",
+    "tag": "College Basketball",
+    "category": "Basketball",
+    "uri": "cbb/2026-12-13/ucla-wash",
+    "starts_at": 1797210000,
+    "ends_at": 1797220800,
+    "page": "https://ppv.st/live/cbb/2026-12-13/ucla-wash"
   },
   {
     "name": "Willow",
@@ -40,116 +80,6 @@
     "page": "https://ppv.st/live/247-fox-cricket"
   },
   {
-    "name": "World Darts Championship: D3 Aft",
-    "poster": "https://static.ppvservices.st/assets/thumb/74368e0a38c52d55ba97fa2f59a7e0cb-thumbnail.jpg",
-    "tag": "Darts",
-    "category": "Darts",
-    "uri": "world-darts-championship-d3-aft-33664",
-    "starts_at": 1797165000,
-    "ends_at": 1797179400,
-    "page": "https://ppv.st/live/world-darts-championship-d3-aft-33664"
-  },
-  {
-    "name": "Atl\u00e9tico Madrid vs Valencia",
-    "poster": "https://static.ppvservices.st/assets/thumb/f7a619b54b1085f52bc3c83d99672df3-thumbnail.jpg",
-    "tag": "LaLiga",
-    "category": "Football",
-    "uri": "laliga/2026-12-13/atm-val",
-    "starts_at": 1797166800,
-    "ends_at": 1797175800,
-    "page": "https://ppv.st/live/laliga/2026-12-13/atm-val"
-  },
-  {
-    "name": "FC Groningen vs Feyenoord Rotterdam",
-    "poster": "https://static.ppvservices.st/assets/thumb/5a2d098e3dc00b3b542813bd0a7ea711-thumbnail.jpg",
-    "tag": "Eredivisie",
-    "category": "Football",
-    "uri": "eredivisie/2026-12-13/gro-fey",
-    "starts_at": 1797168600,
-    "ends_at": 1797177600,
-    "page": "https://ppv.st/live/eredivisie/2026-12-13/gro-fey"
-  },
-  {
-    "name": "Willem II vs ADO Den Haag",
-    "poster": "https://static.ppvservices.st/assets/thumb/7444d1456b9278ee1d9bb98b6bddfd02-thumbnail.jpg",
-    "tag": "Eredivisie",
-    "category": "Football",
-    "uri": "eredivisie/2026-12-13/wil-ado",
-    "starts_at": 1797168600,
-    "ends_at": 1797177600,
-    "page": "https://ppv.st/live/eredivisie/2026-12-13/wil-ado"
-  },
-  {
-    "name": "Arsenal vs AFC Bournemouth",
-    "poster": "https://static.ppvservices.st/assets/thumb/29f76e1e8d47f590cc4de0af2211b0fa-thumbnail.jpg",
-    "tag": "Premier League",
-    "category": "Football",
-    "uri": "pl/2026-12-13/ars-bou",
-    "starts_at": 1797170400,
-    "ends_at": 1797179400,
-    "page": "https://ppv.st/live/pl/2026-12-13/ars-bou"
-  },
-  {
-    "name": "Brighton & Hove Albion vs Everton",
-    "poster": "https://static.ppvservices.st/assets/thumb/681ba6081d14a7592a14a55316589a42-thumbnail.jpg",
-    "tag": "Premier League",
-    "category": "Football",
-    "uri": "pl/2026-12-13/bha-eve",
-    "starts_at": 1797170400,
-    "ends_at": 1797179400,
-    "page": "https://ppv.st/live/pl/2026-12-13/bha-eve"
-  },
-  {
-    "name": "Sunderland vs Nottingham Forest",
-    "poster": "https://static.ppvservices.st/assets/thumb/16d78ea10b319455cd18bb3dcb67b6d3-thumbnail.jpg",
-    "tag": "Premier League",
-    "category": "Football",
-    "uri": "pl/2026-12-13/sun-nfo",
-    "starts_at": 1797170400,
-    "ends_at": 1797179400,
-    "page": "https://ppv.st/live/pl/2026-12-13/sun-nfo"
-  },
-  {
-    "name": "Inter Milan vs Torino",
-    "poster": "https://static.ppvservices.st/assets/thumb/7e464f233d37aff07aaeddd65aab62dd-thumbnail.jpg",
-    "tag": "Serie A",
-    "category": "Football",
-    "uri": "seriea/2026-12-13/int-tor",
-    "starts_at": 1797170400,
-    "ends_at": 1797179400,
-    "page": "https://ppv.st/live/seriea/2026-12-13/int-tor"
-  },
-  {
-    "name": "Lorient vs Lille",
-    "poster": "https://static.ppvservices.st/assets/thumb/02637c01265bce2cbcd77aaba8b81bfd-thumbnail.jpg",
-    "tag": "Ligue 1",
-    "category": "Football",
-    "uri": "ligue1/2026-12-13/lor-lill",
-    "starts_at": 1797170400,
-    "ends_at": 1797179400,
-    "page": "https://ppv.st/live/ligue1/2026-12-13/lor-lill"
-  },
-  {
-    "name": "Mainz vs SC Freiburg",
-    "poster": "https://static.ppvservices.st/assets/thumb/7499240156a5e7af59c5a5f84952171f-thumbnail.jpg",
-    "tag": "Bundesliga",
-    "category": "Football",
-    "uri": "bundesliga/2026-12-13/m05-scf",
-    "starts_at": 1797172200,
-    "ends_at": 1797181200,
-    "page": "https://ppv.st/live/bundesliga/2026-12-13/m05-scf"
-  },
-  {
-    "name": "Deportivo vs Athletic Club",
-    "poster": "https://static.ppvservices.st/assets/thumb/ac68c7bfdf57529c2ca55649b85649b5-thumbnail.jpg",
-    "tag": "LaLiga",
-    "category": "Football",
-    "uri": "laliga/2026-12-13/dep-ath",
-    "starts_at": 1797174900,
-    "ends_at": 1797183900,
-    "page": "https://ppv.st/live/laliga/2026-12-13/dep-ath"
-  },
-  {
     "name": "NHL Network",
     "poster": "https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg",
     "tag": "24/7 channel",
@@ -158,6 +88,36 @@
     "starts_at": 0,
     "ends_at": 14400,
     "page": "https://ppv.st/live/nhl-network-29780"
+  },
+  {
+    "name": "Columbus Blue Jackets vs New York Rangers",
+    "poster": "https://static.ppvservices.st/assets/thumb/3123ea64105ce8971f2c9a28d30f92fc-thumbnail.jpg",
+    "tag": "NHL",
+    "category": "Ice Hockey",
+    "uri": "nhl/2026-12-13/cbj-nyr",
+    "starts_at": 1797202800,
+    "ends_at": 1797213600,
+    "page": "https://ppv.st/live/nhl/2026-12-13/cbj-nyr"
+  },
+  {
+    "name": "Anaheim Ducks vs Toronto Maple Leafs",
+    "poster": "https://static.ppvservices.st/assets/thumb/3412a3e348bff2f3f7321ba40e5494bd-thumbnail.jpg",
+    "tag": "NHL",
+    "category": "Ice Hockey",
+    "uri": "nhl/2026-12-13/ana-tor",
+    "starts_at": 1797206400,
+    "ends_at": 1797217200,
+    "page": "https://ppv.st/live/nhl/2026-12-13/ana-tor"
+  },
+  {
+    "name": "Tampa Bay Lightning vs St. Louis Blues",
+    "poster": "https://static.ppvservices.st/assets/thumb/f40c39b6f40a84a94d25d5f7272e5a03-thumbnail.jpg",
+    "tag": "NHL",
+    "category": "Ice Hockey",
+    "uri": "nhl/2026-12-13/tb-stl",
+    "starts_at": 1797210000,
+    "ends_at": 1797220800,
+    "page": "https://ppv.st/live/nhl/2026-12-13/tb-stl"
   },
   {
     "name": "Fox League",
