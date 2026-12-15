@@ -10,6 +10,16 @@
     "page": "https://ppv.st/live/nfl-network"
   },
   {
+    "name": "Pittsburgh Steelers vs Jacksonville Jaguars",
+    "poster": "https://static.ppvservices.st/assets/thumb/044ec7b8ed87382224ab201b46ef6d4e-thumbnail.jpg",
+    "tag": "NFL",
+    "category": "American Football",
+    "uri": "nfl/2026-12-14/pit-jax",
+    "starts_at": 1797297300,
+    "ends_at": 1797311700,
+    "page": "https://ppv.st/live/nfl/2026-12-14/pit-jax"
+  },
+  {
     "name": "Fox Footy",
     "poster": "https://static.ppvservices.st/assets/thumb/514cf8272ec290889a5ce6fd299fb9c8-thumbnail.jpg",
     "tag": "24/7 channel",
@@ -18,6 +28,86 @@
     "starts_at": -60,
     "ends_at": 10740,
     "page": "https://ppv.st/live/247-fox-footy"
+  },
+  {
+    "name": "Washington Wizards vs Boston Celtics",
+    "poster": "https://static.ppvservices.st/assets/thumb/c6257ffae93e9bd9c5d2744d582b51cc-thumbnail.jpg",
+    "tag": "NBA",
+    "category": "Basketball",
+    "uri": "nba/2026-12-14/wsh-bos",
+    "starts_at": 1797294600,
+    "ends_at": 1797305400,
+    "page": "https://ppv.st/live/nba/2026-12-14/wsh-bos"
+  },
+  {
+    "name": "Miami Heat vs Chicago Bulls",
+    "poster": "https://static.ppvservices.st/assets/thumb/1d9ad522196c8f930771fdd4499e482f-thumbnail.jpg",
+    "tag": "NBA",
+    "category": "Basketball",
+    "uri": "nba/2026-12-14/mia-chi",
+    "starts_at": 1797296400,
+    "ends_at": 1797307200,
+    "page": "https://ppv.st/live/nba/2026-12-14/mia-chi"
+  },
+  {
+    "name": "Milwaukee Bucks vs Dallas Mavericks",
+    "poster": "https://static.ppvservices.st/assets/thumb/208589e5ba193d4d4e59cbe8e3816590-thumbnail.jpg",
+    "tag": "NBA",
+    "category": "Basketball",
+    "uri": "nba/2026-12-14/mil-dal",
+    "starts_at": 1797296400,
+    "ends_at": 1797307200,
+    "page": "https://ppv.st/live/nba/2026-12-14/mil-dal"
+  },
+  {
+    "name": "Golden State Warriors vs Memphis Grizzlies",
+    "poster": "https://static.ppvservices.st/assets/thumb/bafa03ed95e4c63a924c9130d8f682c4-thumbnail.jpg",
+    "tag": "NBA",
+    "category": "Basketball",
+    "uri": "nba/2026-12-14/gs-mem",
+    "starts_at": 1797296400,
+    "ends_at": 1797307200,
+    "page": "https://ppv.st/live/nba/2026-12-14/gs-mem"
+  },
+  {
+    "name": "New York Knicks vs Houston Rockets",
+    "poster": "https://static.ppvservices.st/assets/thumb/4da74d2787c51964050011d4301372c3-thumbnail.jpg",
+    "tag": "NBA",
+    "category": "Basketball",
+    "uri": "nba/2026-12-14/ny-hou",
+    "starts_at": 1797298200,
+    "ends_at": 1797309000,
+    "page": "https://ppv.st/live/nba/2026-12-14/ny-hou"
+  },
+  {
+    "name": "Atlanta Hawks vs Phoenix Suns",
+    "poster": "https://static.ppvservices.st/assets/thumb/13748255098743f5c8be6eb19496f0e0-thumbnail.jpg",
+    "tag": "NBA",
+    "category": "Basketball",
+    "uri": "nba/2026-12-14/atl-phx",
+    "starts_at": 1797300000,
+    "ends_at": 1797310800,
+    "page": "https://ppv.st/live/nba/2026-12-14/atl-phx"
+  },
+  {
+    "name": "Minnesota Timberwolves vs Utah Jazz",
+    "poster": "https://static.ppvservices.st/assets/thumb/4736efa668c4c6571c4ebc99ceed73aa-thumbnail.jpg",
+    "tag": "NBA",
+    "category": "Basketball",
+    "uri": "nba/2026-12-14/min-utah",
+    "starts_at": 1797300000,
+    "ends_at": 1797310800,
+    "page": "https://ppv.st/live/nba/2026-12-14/min-utah"
+  },
+  {
+    "name": "New Orleans Pelicans vs Los Angeles Lakers",
+    "poster": "https://static.ppvservices.st/assets/thumb/a1d3d7f9d7407de6d71b6179243a5094-thumbnail.jpg",
+    "tag": "NBA",
+    "category": "Basketball",
+    "uri": "nba/2026-12-14/no-lal",
+    "starts_at": 1797303600,
+    "ends_at": 1797314400,
+    "page": "https://ppv.st/live/nba/2026-12-14/no-lal"
   },
   {
     "name": "Willow",
@@ -48,6 +138,36 @@
     "starts_at": 0,
     "ends_at": 14400,
     "page": "https://ppv.st/live/nhl-network-29780"
+  },
+  {
+    "name": "Edmonton Oilers vs Montreal Canadiens",
+    "poster": "https://static.ppvservices.st/assets/thumb/0d7cc56d84da5911dd52720336d444ce-thumbnail.jpg",
+    "tag": "NHL",
+    "category": "Ice Hockey",
+    "uri": "nhl/2026-12-14/edm-mtl",
+    "starts_at": 1797294600,
+    "ends_at": 1797305400,
+    "page": "https://ppv.st/live/nhl/2026-12-14/edm-mtl"
+  },
+  {
+    "name": "Utah Mammoth vs Colorado Avalanche",
+    "poster": "https://static.ppvservices.st/assets/thumb/1e95e002c0248fd0676f7d00faedd237-thumbnail.jpg",
+    "tag": "NHL",
+    "category": "Ice Hockey",
+    "uri": "nhl/2026-12-14/uta-col",
+    "starts_at": 1797300000,
+    "ends_at": 1797310800,
+    "page": "https://ppv.st/live/nhl/2026-12-14/uta-col"
+  },
+  {
+    "name": "Vancouver Canucks vs San Jose Sharks",
+    "poster": "https://static.ppvservices.st/assets/thumb/19a0a883b56c9a0c9ffe7f23c6da0c3b-thumbnail.jpg",
+    "tag": "NHL",
+    "category": "Ice Hockey",
+    "uri": "nhl/2026-12-14/van-sj",
+    "starts_at": 1797303600,
+    "ends_at": 1797314400,
+    "page": "https://ppv.st/live/nhl/2026-12-14/van-sj"
   },
   {
     "name": "Fox League",
