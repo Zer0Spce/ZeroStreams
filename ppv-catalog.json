@@ -170,6 +170,16 @@
     "page": "https://ppv.st/live/nba/2026-12-16/mil-hou"
   },
   {
+    "name": "Memphis Tigers vs Texas Longhorns",
+    "poster": "https://static.ppvservices.st/assets/thumb/2da005e058021542b222283b92ec52ae-thumbnail.jpg",
+    "tag": "College Basketball",
+    "category": "Basketball",
+    "uri": "cbb/2026-12-16/mem-tex",
+    "starts_at": 1797472800,
+    "ends_at": 1797483600,
+    "page": "https://ppv.st/live/cbb/2026-12-16/mem-tex"
+  },
+  {
     "name": "Willow",
     "poster": "https://static.ppvservices.st/assets/thumb/2e3cba2a94ae6af4b958675e73fe91e9-thumbnail.jpg",
     "tag": "24/7 channel",
@@ -208,6 +218,26 @@
     "starts_at": 1797467400,
     "ends_at": 1797478200,
     "page": "https://ppv.st/live/nhl/2026-12-16/nyr-phi"
+  },
+  {
+    "name": "New York Islanders vs Colorado Avalanche",
+    "poster": "https://static.ppvservices.st/assets/thumb/22ba0f4a4973560315b4e07e936f0f0a-thumbnail.jpg",
+    "tag": "NHL",
+    "category": "Ice Hockey",
+    "uri": "nhl/2026-12-16/nyi-col",
+    "starts_at": 1797472800,
+    "ends_at": 1797483600,
+    "page": "https://ppv.st/live/nhl/2026-12-16/nyi-col"
+  },
+  {
+    "name": "Vancouver Canucks vs Anaheim Ducks",
+    "poster": "https://static.ppvservices.st/assets/thumb/dd4bea5d9b6cb289bc7be439d21765f8-thumbnail.jpg",
+    "tag": "NHL",
+    "category": "Ice Hockey",
+    "uri": "nhl/2026-12-16/van-ana",
+    "starts_at": 1797472800,
+    "ends_at": 1797483600,
+    "page": "https://ppv.st/live/nhl/2026-12-16/van-ana"
   },
   {
     "name": "Fox League",
