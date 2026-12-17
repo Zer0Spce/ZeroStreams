@@ -20,6 +20,156 @@
     "page": "https://ppv.st/live/247-fox-footy"
   },
   {
+    "name": "Washington Wizards vs Boston Celtics",
+    "poster": "https://static.ppvservices.st/assets/thumb/c6257ffae93e9bd9c5d2744d582b51cc-thumbnail.jpg",
+    "tag": "NBA",
+    "category": "Basketball",
+    "uri": "nba/2026-12-16/wsh-bos",
+    "starts_at": 1797465600,
+    "ends_at": 1797476400,
+    "page": "https://ppv.st/live/nba/2026-12-16/wsh-bos"
+  },
+  {
+    "name": "Los Angeles Clippers vs Charlotte Hornets",
+    "poster": "https://static.ppvservices.st/assets/thumb/57ff948c7bccfc1167dbba2a80f68af0-thumbnail.jpg",
+    "tag": "NBA",
+    "category": "Basketball",
+    "uri": "nba/2026-12-16/lac-cha",
+    "starts_at": 1797465600,
+    "ends_at": 1797476400,
+    "page": "https://ppv.st/live/nba/2026-12-16/lac-cha"
+  },
+  {
+    "name": "Phoenix Suns vs Detroit Pistons",
+    "poster": "https://static.ppvservices.st/assets/thumb/57a43779e86828836b553a6534cdf88b-thumbnail.jpg",
+    "tag": "NBA",
+    "category": "Basketball",
+    "uri": "nba/2026-12-16/phx-det",
+    "starts_at": 1797465600,
+    "ends_at": 1797476400,
+    "page": "https://ppv.st/live/nba/2026-12-16/phx-det"
+  },
+  {
+    "name": "Golden State Warriors vs Indiana Pacers",
+    "poster": "https://static.ppvservices.st/assets/thumb/ec2e450f27bddf9b7d75648215785581-thumbnail.jpg",
+    "tag": "NBA",
+    "category": "Basketball",
+    "uri": "nba/2026-12-16/gs-ind",
+    "starts_at": 1797465600,
+    "ends_at": 1797476400,
+    "page": "https://ppv.st/live/nba/2026-12-16/gs-ind"
+  },
+  {
+    "name": "Cleveland Cavaliers vs Orlando Magic",
+    "poster": "https://static.ppvservices.st/assets/thumb/fde41226886cdbab00a0fd8aba58d595-thumbnail.jpg",
+    "tag": "NBA",
+    "category": "Basketball",
+    "uri": "nba/2026-12-16/cle-orl",
+    "starts_at": 1797465600,
+    "ends_at": 1797476400,
+    "page": "https://ppv.st/live/nba/2026-12-16/cle-orl"
+  },
+  {
+    "name": "Alcorn State Braves vs Miami Hurricanes",
+    "poster": "https://static.ppvservices.st/assets/thumb/af435af9ce65d0b43721b0566d02f4b0-thumbnail.jpg",
+    "tag": "College Basketball",
+    "category": "Basketball",
+    "uri": "cbb/2026-12-16/alcn-mia",
+    "starts_at": 1797465600,
+    "ends_at": 1797476400,
+    "page": "https://ppv.st/live/cbb/2026-12-16/alcn-mia"
+  },
+  {
+    "name": "Northern Arizona Lumberjacks vs West Virginia Mountaineers",
+    "poster": "https://static.ppvservices.st/assets/thumb/69ce7d2f323eee7493c676240ae842bb-thumbnail.jpg",
+    "tag": "College Basketball",
+    "category": "Basketball",
+    "uri": "cbb/2026-12-16/nau-wvu",
+    "starts_at": 1797465600,
+    "ends_at": 1797476400,
+    "page": "https://ppv.st/live/cbb/2026-12-16/nau-wvu"
+  },
+  {
+    "name": "Dallas Mavericks vs Brooklyn Nets",
+    "poster": "https://static.ppvservices.st/assets/thumb/c8690d6bc58deab9ddc8cec59d2fd9d1-thumbnail.jpg",
+    "tag": "NBA",
+    "category": "Basketball",
+    "uri": "nba/2026-12-16/dal-bkn",
+    "starts_at": 1797467400,
+    "ends_at": 1797478200,
+    "page": "https://ppv.st/live/nba/2026-12-16/dal-bkn"
+  },
+  {
+    "name": "San Antonio Spurs vs Toronto Raptors",
+    "poster": "https://static.ppvservices.st/assets/thumb/ee01cfeb3c11e68ab769bfaf18dbc26f-thumbnail.jpg",
+    "tag": "NBA",
+    "category": "Basketball",
+    "uri": "nba/2026-12-16/sa-tor",
+    "starts_at": 1797467400,
+    "ends_at": 1797478200,
+    "page": "https://ppv.st/live/nba/2026-12-16/sa-tor"
+  },
+  {
+    "name": "Utah Jazz vs Chicago Bulls",
+    "poster": "https://static.ppvservices.st/assets/thumb/d13fec117abd7faab6d49d3edb913db6-thumbnail.jpg",
+    "tag": "NBA",
+    "category": "Basketball",
+    "uri": "nba/2026-12-16/utah-chi",
+    "starts_at": 1797469200,
+    "ends_at": 1797480000,
+    "page": "https://ppv.st/live/nba/2026-12-16/utah-chi"
+  },
+  {
+    "name": "Miami Heat vs Memphis Grizzlies",
+    "poster": "https://static.ppvservices.st/assets/thumb/0fa0b9a72ec0628656cbb3f5f51886b4-thumbnail.jpg",
+    "tag": "NBA",
+    "category": "Basketball",
+    "uri": "nba/2026-12-16/mia-mem",
+    "starts_at": 1797469200,
+    "ends_at": 1797480000,
+    "page": "https://ppv.st/live/nba/2026-12-16/mia-mem"
+  },
+  {
+    "name": "New York Knicks vs New Orleans Pelicans",
+    "poster": "https://static.ppvservices.st/assets/thumb/a59d688b892e6619f396905d8b10dd35-thumbnail.jpg",
+    "tag": "NBA",
+    "category": "Basketball",
+    "uri": "nba/2026-12-16/ny-no",
+    "starts_at": 1797469200,
+    "ends_at": 1797480000,
+    "page": "https://ppv.st/live/nba/2026-12-16/ny-no"
+  },
+  {
+    "name": "Sacramento Kings vs Oklahoma City Thunder",
+    "poster": "https://static.ppvservices.st/assets/thumb/6b2d08543de77c447e0523360b9ae001-thumbnail.jpg",
+    "tag": "NBA",
+    "category": "Basketball",
+    "uri": "nba/2026-12-16/sac-okc",
+    "starts_at": 1797469200,
+    "ends_at": 1797480000,
+    "page": "https://ppv.st/live/nba/2026-12-16/sac-okc"
+  },
+  {
+    "name": "Morehead State Eagles vs Tennessee Volunteers",
+    "poster": "https://static.ppvservices.st/assets/thumb/16afc4b5201ee4bfb96ebebd42c6dbb0-thumbnail.jpg",
+    "tag": "College Basketball",
+    "category": "Basketball",
+    "uri": "cbb/2026-12-16/more-tenn",
+    "starts_at": 1797469200,
+    "ends_at": 1797480000,
+    "page": "https://ppv.st/live/cbb/2026-12-16/more-tenn"
+  },
+  {
+    "name": "Milwaukee Bucks vs Houston Rockets",
+    "poster": "https://static.ppvservices.st/assets/thumb/7c2a8b53bf6e8f25374c451550ae9966-thumbnail.jpg",
+    "tag": "NBA",
+    "category": "Basketball",
+    "uri": "nba/2026-12-16/mil-hou",
+    "starts_at": 1797471000,
+    "ends_at": 1797481800,
+    "page": "https://ppv.st/live/nba/2026-12-16/mil-hou"
+  },
+  {
     "name": "Willow",
     "poster": "https://static.ppvservices.st/assets/thumb/2e3cba2a94ae6af4b958675e73fe91e9-thumbnail.jpg",
     "tag": "24/7 channel",
@@ -40,36 +190,6 @@
     "page": "https://ppv.st/live/247-fox-cricket"
   },
   {
-    "name": "World Darts Championship - Day 6 Evening",
-    "poster": "https://static.ppvservices.st/assets/thumb/9663390f2b19b4419f86f22be294c482-thumbnail.jpg",
-    "tag": "Darts",
-    "category": "Darts",
-    "uri": "world-darts-championship---day-6-evening-33911",
-    "starts_at": 1797447600,
-    "ends_at": 1797462000,
-    "page": "https://ppv.st/live/world-darts-championship---day-6-evening-33911"
-  },
-  {
-    "name": "Crystal Palace vs Sunderland",
-    "poster": "https://static.ppvservices.st/assets/thumb/c7660adc4b99d964698152722452c8f4-thumbnail.jpg",
-    "tag": "Carabao Cup",
-    "category": "Football",
-    "uri": "carabao-cup/2026-12-16/cry-sun",
-    "starts_at": 1797449400,
-    "ends_at": 1797458400,
-    "page": "https://ppv.st/live/carabao-cup/2026-12-16/cry-sun"
-  },
-  {
-    "name": "Liverpool vs AFC Bournemouth",
-    "poster": "https://static.ppvservices.st/assets/thumb/924c5c1252ce09c46aa7e22c354b6f09-thumbnail.jpg",
-    "tag": "Carabao Cup",
-    "category": "Football",
-    "uri": "carabao-cup/2026-12-16/liv-bou",
-    "starts_at": 1797451200,
-    "ends_at": 1797460200,
-    "page": "https://ppv.st/live/carabao-cup/2026-12-16/liv-bou"
-  },
-  {
     "name": "NHL Network",
     "poster": "https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg",
     "tag": "24/7 channel",
@@ -78,6 +198,16 @@
     "starts_at": 0,
     "ends_at": 14400,
     "page": "https://ppv.st/live/nhl-network-29780"
+  },
+  {
+    "name": "New York Rangers vs Philadelphia Flyers",
+    "poster": "https://static.ppvservices.st/assets/thumb/5cfcb2e0fe01c0c6787f5edc4f8edb62-thumbnail.jpg",
+    "tag": "NHL",
+    "category": "Ice Hockey",
+    "uri": "nhl/2026-12-16/nyr-phi",
+    "starts_at": 1797467400,
+    "ends_at": 1797478200,
+    "page": "https://ppv.st/live/nhl/2026-12-16/nyr-phi"
   },
   {
     "name": "Fox League",
@@ -98,6 +228,16 @@
     "starts_at": 60,
     "ends_at": 10860,
     "page": "https://ppv.st/live/tennis-channel"
+  },
+  {
+    "name": "AEW Wednesday Night Dynamite",
+    "poster": "https://static.ppvservices.st/assets/thumb/b406ff9100d91b9210600260350246ff-thumbnail.jpg",
+    "tag": "Wrestling",
+    "category": "Wrestling",
+    "uri": "aew/2026-12-16",
+    "starts_at": 1797469200,
+    "ends_at": 1797480000,
+    "page": "https://ppv.st/live/aew/2026-12-16"
   },
   {
     "name": "24/7 South Park",
