@@ -10,6 +10,16 @@
     "page": "https://ppv.st/live/nfl-network"
   },
   {
+    "name": "San Francisco 49ers vs Los Angeles Chargers",
+    "poster": "https://static.ppvservices.st/assets/thumb/951bc448f99e678bb3670908c611c417-thumbnail.jpg",
+    "tag": "NFL",
+    "category": "American Football",
+    "uri": "nfl/2026-12-17/sf-lac",
+    "starts_at": 1797556500,
+    "ends_at": 1797570900,
+    "page": "https://ppv.st/live/nfl/2026-12-17/sf-lac"
+  },
+  {
     "name": "Fox Footy",
     "poster": "https://static.ppvservices.st/assets/thumb/514cf8272ec290889a5ce6fd299fb9c8-thumbnail.jpg",
     "tag": "24/7 channel",
@@ -18,6 +28,26 @@
     "starts_at": -60,
     "ends_at": 10740,
     "page": "https://ppv.st/live/247-fox-footy"
+  },
+  {
+    "name": "Grambling Tigers vs Duke Blue Devils",
+    "poster": "https://static.ppvservices.st/assets/thumb/619828f0fa0ebf9529a21e12eeba4ab8-thumbnail.jpg",
+    "tag": "College Basketball",
+    "category": "Basketball",
+    "uri": "cbb/2026-12-17/gram-duke",
+    "starts_at": 1797555600,
+    "ends_at": 1797566400,
+    "page": "https://ppv.st/live/cbb/2026-12-17/gram-duke"
+  },
+  {
+    "name": "Atlanta Hawks vs Denver Nuggets",
+    "poster": "https://static.ppvservices.st/assets/thumb/a349c9aa20b7b34f991e04ee56ea13a5-thumbnail.jpg",
+    "tag": "NBA",
+    "category": "Basketball",
+    "uri": "nba/2026-12-17/atl-den",
+    "starts_at": 1797559200,
+    "ends_at": 1797570000,
+    "page": "https://ppv.st/live/nba/2026-12-17/atl-den"
   },
   {
     "name": "Willow",
@@ -60,6 +90,26 @@
     "page": "https://ppv.st/live/nhl-network-29780"
   },
   {
+    "name": "Dallas Stars vs Edmonton Oilers",
+    "poster": "https://static.ppvservices.st/assets/thumb/24e98d95259ec6351d53785df4c5843f-thumbnail.jpg",
+    "tag": "NHL",
+    "category": "Ice Hockey",
+    "uri": "nhl/2026-12-17/dal-edm",
+    "starts_at": 1797555600,
+    "ends_at": 1797566400,
+    "page": "https://ppv.st/live/nhl/2026-12-17/dal-edm"
+  },
+  {
+    "name": "Carolina Hurricanes vs Utah Mammoth",
+    "poster": "https://static.ppvservices.st/assets/thumb/699f79dc18a576b4fad5c4150b4cbf61-thumbnail.jpg",
+    "tag": "NHL",
+    "category": "Ice Hockey",
+    "uri": "nhl/2026-12-17/car-uta",
+    "starts_at": 1797559200,
+    "ends_at": 1797570000,
+    "page": "https://ppv.st/live/nhl/2026-12-17/car-uta"
+  },
+  {
     "name": "Fox League",
     "poster": "https://static.ppvservices.st/assets/thumb/5ec4933f4ae6363e151dfe5c75ad24e3-thumbnail.jpg",
     "tag": "24/7 channel",
@@ -78,6 +128,16 @@
     "starts_at": 60,
     "ends_at": 10860,
     "page": "https://ppv.st/live/tennis-channel"
+  },
+  {
+    "name": "TNA Impact",
+    "poster": "https://static.ppvservices.st/assets/thumb/78f581ee61589a76f6bcdeb095f95c12-thumbnail.jpg",
+    "tag": "Wrestling",
+    "category": "Wrestling",
+    "uri": "tna/2026-12-17",
+    "starts_at": 1797559200,
+    "ends_at": 1797570000,
+    "page": "https://ppv.st/live/tna/2026-12-17"
   },
   {
     "name": "24/7 South Park",
