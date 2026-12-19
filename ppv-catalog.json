@@ -10,14 +10,24 @@
     "page": "https://ppv.st/live/nfl-network"
   },
   {
-    "name": "Iowa Hawkeyes vs Tennessee Volunteers",
-    "poster": "https://static.ppvservices.st/assets/thumb/cd991eccfa14fbeb7857a59c6b642efa-thumbnail.jpg",
+    "name": "Boise State Broncos vs Texas Longhorns",
+    "poster": "https://static.ppvservices.st/assets/thumb/845ac66c6ec6f570c14e3013bd33ac10-thumbnail.jpg",
     "tag": "College Football",
     "category": "American Football",
-    "uri": "cfb/2026-12-19/iowa-tenn",
-    "starts_at": 1797699600,
-    "ends_at": 1797714000,
-    "page": "https://ppv.st/live/cfb/2026-12-19/iowa-tenn"
+    "uri": "cfb/2026-12-19/bois-tex",
+    "starts_at": 1797712200,
+    "ends_at": 1797726600,
+    "page": "https://ppv.st/live/cfb/2026-12-19/bois-tex"
+  },
+  {
+    "name": "Seattle Seahawks vs Philadelphia Eagles",
+    "poster": "https://static.ppvservices.st/assets/thumb/af98fdb1c6ef693f0201a210e4d8b3ea-thumbnail.jpg",
+    "tag": "NFL",
+    "category": "American Football",
+    "uri": "nfl/2026-12-19/sea-phi",
+    "starts_at": 1797717600,
+    "ends_at": 1797732000,
+    "page": "https://ppv.st/live/nfl/2026-12-19/sea-phi"
   },
   {
     "name": "Fox Footy",
@@ -30,14 +40,44 @@
     "page": "https://ppv.st/live/247-fox-footy"
   },
   {
-    "name": "Kansas Jayhawks vs Ohio State Buckeyes",
-    "poster": "https://static.ppvservices.st/assets/thumb/0620a6d8839dfc74ecaf8600d6801c41-thumbnail.jpg",
+    "name": "West Virginia Mountaineers vs Wake Forest Demon Deacons",
+    "poster": "https://static.ppvservices.st/assets/thumb/98ebe6874b95d75a10913073fc736166-thumbnail.jpg",
     "tag": "College Basketball",
     "category": "Basketball",
-    "uri": "cbb/2026-12-19/ku-osu",
-    "starts_at": 1797699600,
-    "ends_at": 1797710400,
-    "page": "https://ppv.st/live/cbb/2026-12-19/ku-osu"
+    "uri": "cbb/2026-12-19/wvu-wake",
+    "starts_at": 1797713100,
+    "ends_at": 1797723900,
+    "page": "https://ppv.st/live/cbb/2026-12-19/wvu-wake"
+  },
+  {
+    "name": "Quinnipiac Bobcats vs UCLA Bruins",
+    "poster": "https://static.ppvservices.st/assets/thumb/09f774942661f3bc29584e7c39e2385e-thumbnail.jpg",
+    "tag": "College Basketball",
+    "category": "Basketball",
+    "uri": "cbb/2026-12-19/quin-ucla",
+    "starts_at": 1797715800,
+    "ends_at": 1797726600,
+    "page": "https://ppv.st/live/cbb/2026-12-19/quin-ucla"
+  },
+  {
+    "name": "Jacksonville Dolphins vs USC Trojans",
+    "poster": "https://static.ppvservices.st/assets/thumb/046848f6ea5b614131955c7be0322c02-thumbnail.jpg",
+    "tag": "College Basketball",
+    "category": "Basketball",
+    "uri": "cbb/2026-12-19/jax-usc",
+    "starts_at": 1797715800,
+    "ends_at": 1797726600,
+    "page": "https://ppv.st/live/cbb/2026-12-19/jax-usc"
+  },
+  {
+    "name": "Gonzaga Bulldogs vs Michigan State Spartans",
+    "poster": "https://static.ppvservices.st/assets/thumb/bee37168ca3c8bf922a119589c268170-thumbnail.jpg",
+    "tag": "College Basketball",
+    "category": "Basketball",
+    "uri": "cbb/2026-12-19/gonz-msu",
+    "starts_at": 1797717600,
+    "ends_at": 1797728400,
+    "page": "https://ppv.st/live/cbb/2026-12-19/gonz-msu"
   },
   {
     "name": "PFL Lyon",
@@ -80,56 +120,6 @@
     "page": "https://ppv.st/live/sky-sports-darts-33944"
   },
   {
-    "name": "AC Milan vs Como",
-    "poster": "https://static.ppvservices.st/assets/thumb/47c50cf02aca77cb0bbe1e6db5f3bbbb-thumbnail.jpg",
-    "tag": "Serie A",
-    "category": "Football",
-    "uri": "seriea/2026-12-19/mil-como",
-    "starts_at": 1797699600,
-    "ends_at": 1797708600,
-    "page": "https://ppv.st/live/seriea/2026-12-19/mil-como"
-  },
-  {
-    "name": "Osasuna vs Villarreal",
-    "poster": "https://static.ppvservices.st/assets/thumb/c67c37cd0b18a538b0f4195c46a3cb73-thumbnail.jpg",
-    "tag": "LaLiga",
-    "category": "Football",
-    "uri": "laliga/2026-12-19/osa-vil",
-    "starts_at": 1797701400,
-    "ends_at": 1797710400,
-    "page": "https://ppv.st/live/laliga/2026-12-19/osa-vil"
-  },
-  {
-    "name": "RB Leipzig vs Borussia Dortmund",
-    "poster": "https://static.ppvservices.st/assets/thumb/b5e4a3f17f6d91d0c29470d6204989a7-thumbnail.jpg",
-    "tag": "Bundesliga",
-    "category": "Football",
-    "uri": "bundesliga/2026-12-19/rbl-dor",
-    "starts_at": 1797701400,
-    "ends_at": 1797710400,
-    "page": "https://ppv.st/live/bundesliga/2026-12-19/rbl-dor"
-  },
-  {
-    "name": "Liverpool vs Tottenham Hotspur",
-    "poster": "https://static.ppvservices.st/assets/thumb/32645d61f85d6f550e7a1927f60b184a-thumbnail.jpg",
-    "tag": "Premier League",
-    "category": "Football",
-    "uri": "pl/2026-12-19/liv-tot",
-    "starts_at": 1797701400,
-    "ends_at": 1797710400,
-    "page": "https://ppv.st/live/pl/2026-12-19/liv-tot"
-  },
-  {
-    "name": "Fortuna Sittard vs Sparta Rotterdam",
-    "poster": "https://static.ppvservices.st/assets/thumb/1e48e85c266f6509226e5c8a48ecd114-thumbnail.jpg",
-    "tag": "Eredivisie",
-    "category": "Football",
-    "uri": "eredivisie/2026-12-19/for-spa",
-    "starts_at": 1797702300,
-    "ends_at": 1797711300,
-    "page": "https://ppv.st/live/eredivisie/2026-12-19/for-spa"
-  },
-  {
     "name": "NHL Network",
     "poster": "https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg",
     "tag": "24/7 channel",
@@ -140,24 +130,14 @@
     "page": "https://ppv.st/live/nhl-network-29780"
   },
   {
-    "name": "Boston Bruins vs New Jersey Devils",
-    "poster": "https://static.ppvservices.st/assets/thumb/c41166fa1e8137a82a93d921ea471b5e-thumbnail.jpg",
+    "name": "Utah Mammoth vs Edmonton Oilers",
+    "poster": "https://static.ppvservices.st/assets/thumb/b3752bb7827c45cf04c09164354fdc72-thumbnail.jpg",
     "tag": "NHL",
     "category": "Ice Hockey",
-    "uri": "nhl/2026-12-19/bos-nj",
-    "starts_at": 1797699600,
-    "ends_at": 1797710400,
-    "page": "https://ppv.st/live/nhl/2026-12-19/bos-nj"
-  },
-  {
-    "name": "Calgary Flames vs Florida Panthers",
-    "poster": "https://static.ppvservices.st/assets/thumb/a4be31badbfc2d8c824571a3aaa7ec2a-thumbnail.jpg",
-    "tag": "NHL",
-    "category": "Ice Hockey",
-    "uri": "nhl/2026-12-19/cgy-fla",
-    "starts_at": 1797703200,
-    "ends_at": 1797714000,
-    "page": "https://ppv.st/live/nhl/2026-12-19/cgy-fla"
+    "uri": "nhl/2026-12-19/uta-edm",
+    "starts_at": 1797712200,
+    "ends_at": 1797723000,
+    "page": "https://ppv.st/live/nhl/2026-12-19/uta-edm"
   },
   {
     "name": "Fox League",
