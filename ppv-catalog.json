@@ -20,16 +20,6 @@
     "page": "https://ppv.st/live/247-fox-footy"
   },
   {
-    "name": "South East Melbourne Phoenix vs Sydney Kings",
-    "poster": "https://static.ppvservices.st/assets/thumb/82a5d8ff1e805f8a339774e10b4a39f4-thumbnail.jpg",
-    "tag": "NBL",
-    "category": "Basketball",
-    "uri": "nbl/2026-12-19/pnx-syd",
-    "starts_at": 1797670800,
-    "ends_at": 1797681600,
-    "page": "https://ppv.st/live/nbl/2026-12-19/pnx-syd"
-  },
-  {
     "name": "Willow",
     "poster": "https://static.ppvservices.st/assets/thumb/2e3cba2a94ae6af4b958675e73fe91e9-thumbnail.jpg",
     "tag": "24/7 channel",
@@ -58,6 +48,106 @@
     "starts_at": 1796947200,
     "ends_at": 1799539200,
     "page": "https://ppv.st/live/sky-sports-darts-33944"
+  },
+  {
+    "name": "Sevilla vs Racing Santander",
+    "poster": "https://static.ppvservices.st/assets/thumb/f78e245e131068a7f8e1f93be63b3ad5-thumbnail.jpg",
+    "tag": "LaLiga",
+    "category": "Football",
+    "uri": "laliga/2026-12-19/sev-rac",
+    "starts_at": 1797685200,
+    "ends_at": 1797694200,
+    "page": "https://ppv.st/live/laliga/2026-12-19/sev-rac"
+  },
+  {
+    "name": "Sassuolo vs Parma",
+    "poster": "https://static.ppvservices.st/assets/thumb/9b726440995d25108e03faa143e4b1f4-thumbnail.jpg",
+    "tag": "Serie A",
+    "category": "Football",
+    "uri": "seriea/2026-12-19/sas-par",
+    "starts_at": 1797688800,
+    "ends_at": 1797697800,
+    "page": "https://ppv.st/live/seriea/2026-12-19/sas-par"
+  },
+  {
+    "name": "Bayer Leverkusen vs Eintracht Frankfurt",
+    "poster": "https://static.ppvservices.st/assets/thumb/ad27feecae153ec519adf8731b74c48b-thumbnail.jpg",
+    "tag": "Bundesliga",
+    "category": "Football",
+    "uri": "bundesliga/2026-12-19/b04-sge",
+    "starts_at": 1797690600,
+    "ends_at": 1797699600,
+    "page": "https://ppv.st/live/bundesliga/2026-12-19/b04-sge"
+  },
+  {
+    "name": "FC Augsburg vs SC Paderborn 07",
+    "poster": "https://static.ppvservices.st/assets/thumb/f6c4185f9206d99b63b329d2574d0f1d-thumbnail.jpg",
+    "tag": "Bundesliga",
+    "category": "Football",
+    "uri": "bundesliga/2026-12-19/fca-scp",
+    "starts_at": 1797690600,
+    "ends_at": 1797699600,
+    "page": "https://ppv.st/live/bundesliga/2026-12-19/fca-scp"
+  },
+  {
+    "name": "Mainz vs FC Cologne",
+    "poster": "https://static.ppvservices.st/assets/thumb/fba5eebfe050740a63e8282c12ac4b7a-thumbnail.jpg",
+    "tag": "Bundesliga",
+    "category": "Football",
+    "uri": "bundesliga/2026-12-19/m05-koe",
+    "starts_at": 1797690600,
+    "ends_at": 1797699600,
+    "page": "https://ppv.st/live/bundesliga/2026-12-19/m05-koe"
+  },
+  {
+    "name": "SV Elversberg vs Hamburg SV",
+    "poster": "https://static.ppvservices.st/assets/thumb/db182a9969f88b8df8b87316d41f85ff-thumbnail.jpg",
+    "tag": "Bundesliga",
+    "category": "Football",
+    "uri": "bundesliga/2026-12-19/elv-hsv",
+    "starts_at": 1797690600,
+    "ends_at": 1797699600,
+    "page": "https://ppv.st/live/bundesliga/2026-12-19/elv-hsv"
+  },
+  {
+    "name": "AFC Bournemouth vs Coventry City",
+    "poster": "https://static.ppvservices.st/assets/thumb/503ac4f87874782f4bd7cf7b1280a11c-thumbnail.jpg",
+    "tag": "Premier League",
+    "category": "Football",
+    "uri": "pl/2026-12-19/bou-cov",
+    "starts_at": 1797692400,
+    "ends_at": 1797701400,
+    "page": "https://ppv.st/live/pl/2026-12-19/bou-cov"
+  },
+  {
+    "name": "Leeds United vs Fulham",
+    "poster": "https://static.ppvservices.st/assets/thumb/759929073742531abf42d13f3ceb52ca-thumbnail.jpg",
+    "tag": "Premier League",
+    "category": "Football",
+    "uri": "pl/2026-12-19/lee-ful",
+    "starts_at": 1797692400,
+    "ends_at": 1797701400,
+    "page": "https://ppv.st/live/pl/2026-12-19/lee-ful"
+  },
+  {
+    "name": "Manchester City vs Hull City",
+    "poster": "https://static.ppvservices.st/assets/thumb/5a15e66df8fb8f9526458b203dd926ef-thumbnail.jpg",
+    "tag": "Premier League",
+    "category": "Football",
+    "uri": "pl/2026-12-19/mci-hul",
+    "starts_at": 1797692400,
+    "ends_at": 1797701400,
+    "page": "https://ppv.st/live/pl/2026-12-19/mci-hul"
+  },
+  {
+    "name": "Valencia vs Espanyol",
+    "poster": "https://static.ppvservices.st/assets/thumb/a2d71f16655336636a973dbcf938161f-thumbnail.jpg",
+    "tag": "LaLiga",
+    "category": "Football",
+    "uri": "laliga/2026-12-19/val-esp",
+    "starts_at": 1797693300,
+    "ends_at": 1797702300,
+    "page": "https://ppv.st/live/laliga/2026-12-19/val-esp"
   },
   {
     "name": "NHL Network",
