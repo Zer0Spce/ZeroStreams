@@ -20,6 +20,26 @@
     "page": "https://ppv.st/live/247-fox-footy"
   },
   {
+    "name": "South Carolina Upstate Spartans vs Miami Hurricanes",
+    "poster": "https://static.ppvservices.st/assets/thumb/d46123739e927f01c9c12ee7742bc11b-thumbnail.jpg",
+    "tag": "College Basketball",
+    "category": "Basketball",
+    "uri": "cbb/2026-12-21/upst-mia",
+    "starts_at": 1797876000,
+    "ends_at": 1797886800,
+    "page": "https://ppv.st/live/cbb/2026-12-21/upst-mia"
+  },
+  {
+    "name": "North Florida Ospreys vs Texas A&M Aggies",
+    "poster": "https://static.ppvservices.st/assets/thumb/b2522619bdc1ebb092d76db6aaf343c7-thumbnail.jpg",
+    "tag": "College Basketball",
+    "category": "Basketball",
+    "uri": "cbb/2026-12-21/unf-tam",
+    "starts_at": 1797879600,
+    "ends_at": 1797890400,
+    "page": "https://ppv.st/live/cbb/2026-12-21/unf-tam"
+  },
+  {
     "name": "Willow",
     "poster": "https://static.ppvservices.st/assets/thumb/2e3cba2a94ae6af4b958675e73fe91e9-thumbnail.jpg",
     "tag": "24/7 channel",
@@ -58,6 +78,16 @@
     "starts_at": 0,
     "ends_at": 14400,
     "page": "https://ppv.st/live/nhl-network-29780"
+  },
+  {
+    "name": "Washington Capitals vs Toronto Maple Leafs",
+    "poster": "https://static.ppvservices.st/assets/thumb/534974cd4ea8d568581bc61a5390e7a6-thumbnail.jpg",
+    "tag": "NHL",
+    "category": "Ice Hockey",
+    "uri": "nhl/2026-12-21/wsh-tor",
+    "starts_at": 1797879600,
+    "ends_at": 1797890400,
+    "page": "https://ppv.st/live/nhl/2026-12-21/wsh-tor"
   },
   {
     "name": "Fox League",
