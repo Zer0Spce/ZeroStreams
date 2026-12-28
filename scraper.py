@@ -11,6 +11,7 @@ import re
 import time
 from urllib.parse import urljoin, urlsplit, urlunsplit
 from urllib.request import Request, urlopen
+from urllib.error import HTTPError
 from metadata import clean_title, decorate, ppv_catalog, roxie_group
 
 BASE = os.getenv('SOURCE_URL', 'https://roxiestreams.info/').rstrip('/') + '/'
@@ -25,6 +26,11 @@ def fetch(url, referer=BASE):
         try:
             with urlopen(Request(url, headers={'User-Agent': UA, 'Referer': referer}), timeout=TIMEOUT) as response:
                 return response.read(2_000_000).decode('utf-8', errors='replace')
+        except HTTPError as exc:
+            # Do not retry authorization or access-denied responses.
+            if exc.code in (401, 403) or attempt:
+                raise
+            time.sleep(0.5)
         except Exception:
             if attempt:
                 raise
@@ -323,7 +329,7 @@ def main():
     print(json.dumps(report, indent=2))
     # Retain the last successful playlist only when no entries were discovered.
     if not entries:
-        raise RuntimeError('No entries discovered; playlist was not updated. See status.json.')
+        raise RuntimeError('No public HLS entries discovered; previous playlist retained. Check upstream HTTP errors in the playlist-diagnostics artifact.')
     if errors:
         print(f'Publishing partial discovery; {len(errors)} errors recorded in status.json.', flush=True)
     temporary = Path('playlist.m3u.tmp')

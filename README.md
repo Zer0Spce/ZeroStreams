@@ -2,7 +2,7 @@
 
 Live-event M3U playlist restored from the **October 5, 2026 absolute backup**.
 The protected [ZeroStreamsBAK](https://github.com/Zer0Spce/ZeroStreamsBAK) repository remains unchanged.
-Only the refresh schedule and unverified-stream publishing rule have been added.
+The live playlist refresh schedule remains unchanged.
 
 **[M3U playlist](https://raw.githubusercontent.com/Zer0Spce/ZeroStreams/main/playlist.m3u)** ·
 **[Manual refresh / Actions](https://github.com/Zer0Spce/ZeroStreams/actions/workflows/refresh.yml)** ·
@@ -37,6 +37,23 @@ The **Run workflow** manual refresh remains available.
 `status.json` includes `validation_mode: discovery_only`,
 `unverified_urls`, and `published_urls`. `live_urls` remains zero because
 playback is no longer verified.
+
+## Source availability and Livsport
+
+The separate Livsport PPV scraper and its scheduled and manual workflow have
+been removed. The existing `PPV.m3u` file is retained as-is and is no longer
+automatically refreshed. The separate PPV public event catalogue used by the
+main Python scraper is unchanged.
+
+Roxie mirrors returning HTTP 401/403 are denying access; the scraper does not
+retry those responses. When discovery returns no entries, the previous
+playlist is retained, and the run fails with diagnostics. Download the
+`playlist-diagnostics` artifact on the failed Actions run for the fresh
+report; the committed `status.json` may reflect the last successful run.
+
+For an updated source you have permission to access, configure repository
+Actions variables `SOURCE_URL` and `ROXIE_BACKUP_URLS` (comma-separated) in
+Settings → Secrets and variables → Actions. Existing defaults are unchanged.
 
 ## Local tests
 

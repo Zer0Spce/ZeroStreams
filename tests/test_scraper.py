@@ -3,6 +3,15 @@ from unittest.mock import patch
 import scraper
 
 class ParserTests(unittest.TestCase):
+    def test_access_denied_is_not_retried(self):
+        from urllib.error import HTTPError
+        for code in (401, 403):
+            error = HTTPError('https://example.org/', code, 'Denied', {}, None)
+            with patch('scraper.urlopen', side_effect=error) as request:
+                with self.assertRaises(HTTPError):
+                    scraper.fetch('https://example.org/')
+                self.assertEqual(request.call_count, 1)
+
     def test_generated_domain_urls(self):
         source = """fetch('domains.txt'); function getRandomStream(path, subdomain = 'tedesco') {} getRandomStream('tsn.m3u8'); getRandomStream('nfl.m3u8', 'admin2')"""
         urls = scraper.extract_sources(source, scraper.BASE+'nfl-streams-1', lambda *args: 'example.org\n')

@@ -25,6 +25,9 @@ jobs:
       - name: Test parser
         run: python -m unittest discover -s tests -v
       - name: Generate playlist
+        env:
+          SOURCE_URL: ${{ vars.SOURCE_URL || 'https://roxiestreams.info/' }}
+          ROXIE_BACKUP_URLS: ${{ vars.ROXIE_BACKUP_URLS || 'https://roxiestreams.biz/,https://roxiestreams.su/' }}
         run: python scraper.py
       - name: Upload diagnostics
         if: always()
