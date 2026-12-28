@@ -30,36 +30,6 @@
     "page": "https://ppv.st/live/247-fox-footy"
   },
   {
-    "name": "Portland Trail Blazers vs Detroit Pistons",
-    "poster": "https://static.ppvservices.st/assets/thumb/6a792955fc1fb966614c9d2e76483a83-thumbnail.jpg",
-    "tag": "NBA",
-    "category": "Basketball",
-    "uri": "nba/2026-12-27/por-det",
-    "starts_at": 1798416000,
-    "ends_at": 1798426800,
-    "page": "https://ppv.st/live/nba/2026-12-27/por-det"
-  },
-  {
-    "name": "Atlanta Hawks vs San Antonio Spurs",
-    "poster": "https://static.ppvservices.st/assets/thumb/a80dac850716b2a8e8cc50d8a2e11db3-thumbnail.jpg",
-    "tag": "NBA",
-    "category": "Basketball",
-    "uri": "nba/2026-12-27/atl-sa",
-    "starts_at": 1798416000,
-    "ends_at": 1798426800,
-    "page": "https://ppv.st/live/nba/2026-12-27/atl-sa"
-  },
-  {
-    "name": "Indiana Pacers vs Denver Nuggets",
-    "poster": "https://static.ppvservices.st/assets/thumb/434564daf1051534f22d4ef7cdd34aed-thumbnail.jpg",
-    "tag": "NBA",
-    "category": "Basketball",
-    "uri": "nba/2026-12-27/ind-den",
-    "starts_at": 1798419600,
-    "ends_at": 1798430400,
-    "page": "https://ppv.st/live/nba/2026-12-27/ind-den"
-  },
-  {
     "name": "Minnesota Timberwolves vs Golden State Warriors",
     "poster": "https://static.ppvservices.st/assets/thumb/8c86109955f7c5dbd82f2578ea2fff05-thumbnail.jpg",
     "tag": "NBA",
@@ -118,46 +88,6 @@
     "starts_at": 0,
     "ends_at": 14400,
     "page": "https://ppv.st/live/nhl-network-29780"
-  },
-  {
-    "name": "Dallas Stars vs Montreal Canadiens",
-    "poster": "https://static.ppvservices.st/assets/thumb/f7093f2362d1ba3388571cb2c6ed5403-thumbnail.jpg",
-    "tag": "NHL",
-    "category": "Ice Hockey",
-    "uri": "nhl/2026-12-27/dal-mtl",
-    "starts_at": 1798416000,
-    "ends_at": 1798426800,
-    "page": "https://ppv.st/live/nhl/2026-12-27/dal-mtl"
-  },
-  {
-    "name": "Boston Bruins vs New Jersey Devils",
-    "poster": "https://static.ppvservices.st/assets/thumb/c41166fa1e8137a82a93d921ea471b5e-thumbnail.jpg",
-    "tag": "NHL",
-    "category": "Ice Hockey",
-    "uri": "nhl/2026-12-27/bos-nj",
-    "starts_at": 1798416000,
-    "ends_at": 1798426800,
-    "page": "https://ppv.st/live/nhl/2026-12-27/bos-nj"
-  },
-  {
-    "name": "Ottawa Senators vs New York Islanders",
-    "poster": "https://static.ppvservices.st/assets/thumb/fe6e3fa87bb0e853ef3079d1d0e8c3a1-thumbnail.jpg",
-    "tag": "NHL",
-    "category": "Ice Hockey",
-    "uri": "nhl/2026-12-27/ott-nyi",
-    "starts_at": 1798416000,
-    "ends_at": 1798426800,
-    "page": "https://ppv.st/live/nhl/2026-12-27/ott-nyi"
-  },
-  {
-    "name": "Colorado Avalanche vs Anaheim Ducks",
-    "poster": "https://static.ppvservices.st/assets/thumb/e6e9f13e4cac6d03419cfd1a6742ae08-thumbnail.jpg",
-    "tag": "NHL",
-    "category": "Ice Hockey",
-    "uri": "nhl/2026-12-27/col-ana",
-    "starts_at": 1798419600,
-    "ends_at": 1798430400,
-    "page": "https://ppv.st/live/nhl/2026-12-27/col-ana"
   },
   {
     "name": "Fox League",
