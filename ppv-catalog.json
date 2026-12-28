@@ -10,16 +10,6 @@
     "page": "https://ppv.st/live/nfl-network"
   },
   {
-    "name": "Jacksonville Jaguars vs Dallas Cowboys",
-    "poster": "https://static.ppvservices.st/assets/thumb/6465a75854bd211adcea140dd19db925-thumbnail.jpg",
-    "tag": "NFL",
-    "category": "American Football",
-    "uri": "nfl/2026-12-27/jax-dal",
-    "starts_at": 1798420800,
-    "ends_at": 1798435200,
-    "page": "https://ppv.st/live/nfl/2026-12-27/jax-dal"
-  },
-  {
     "name": "Fox Footy",
     "poster": "https://static.ppvservices.st/assets/thumb/514cf8272ec290889a5ce6fd299fb9c8-thumbnail.jpg",
     "tag": "24/7 channel",
@@ -28,36 +18,6 @@
     "starts_at": -60,
     "ends_at": 10740,
     "page": "https://ppv.st/live/247-fox-footy"
-  },
-  {
-    "name": "Minnesota Timberwolves vs Golden State Warriors",
-    "poster": "https://static.ppvservices.st/assets/thumb/8c86109955f7c5dbd82f2578ea2fff05-thumbnail.jpg",
-    "tag": "NBA",
-    "category": "Basketball",
-    "uri": "nba/2026-12-27/min-gs",
-    "starts_at": 1798421400,
-    "ends_at": 1798432200,
-    "page": "https://ppv.st/live/nba/2026-12-27/min-gs"
-  },
-  {
-    "name": "Philadelphia 76ers vs Los Angeles Clippers",
-    "poster": "https://static.ppvservices.st/assets/thumb/921eede82ca86d69efe2c889736f6315-thumbnail.jpg",
-    "tag": "NBA",
-    "category": "Basketball",
-    "uri": "nba/2026-12-27/phi-lac",
-    "starts_at": 1798423200,
-    "ends_at": 1798434000,
-    "page": "https://ppv.st/live/nba/2026-12-27/phi-lac"
-  },
-  {
-    "name": "Memphis Grizzlies vs Los Angeles Lakers",
-    "poster": "https://static.ppvservices.st/assets/thumb/958b537fcd11636c07133aa1bed99950-thumbnail.jpg",
-    "tag": "NBA",
-    "category": "Basketball",
-    "uri": "nba/2026-12-27/mem-lal",
-    "starts_at": 1798423200,
-    "ends_at": 1798434000,
-    "page": "https://ppv.st/live/nba/2026-12-27/mem-lal"
   },
   {
     "name": "Willow",
@@ -78,6 +38,16 @@
     "starts_at": -3600,
     "ends_at": 10800,
     "page": "https://ppv.st/live/247-fox-cricket"
+  },
+  {
+    "name": "2026/27 World Championships | Day 15 - Morning Session",
+    "poster": "https://static.ppvservices.st/assets/thumb/dc9cc6790faa637e3154fab50f74fa8f-thumbnail.jpg",
+    "tag": "Darts",
+    "category": "Darts",
+    "uri": "darts/2026-12-28/world-championships-day-15-morning-session",
+    "starts_at": 1798461000,
+    "ends_at": 1798479000,
+    "page": "https://ppv.st/live/darts/2026-12-28/world-championships-day-15-morning-session"
   },
   {
     "name": "NHL Network",
