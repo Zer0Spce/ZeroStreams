@@ -13,6 +13,7 @@ from urllib.parse import urljoin, urlsplit, urlunsplit
 from urllib.request import Request, urlopen
 from urllib.error import HTTPError
 from metadata import clean_title, decorate, ppv_catalog, roxie_group
+from hybrid import collect_imports, load_config
 
 BASE = os.getenv('SOURCE_URL', 'https://crackstreams.fi/').rstrip('/') + '/'
 BACKUPS = tuple(x.strip().rstrip('/')+'/' for x in os.getenv('SOURCE_BACKUP_URLS','').split(',') if x.strip())
@@ -335,17 +336,50 @@ def select_roxie(pool):
     return pages, candidates, unsupported, errors, attempts
 
 
+def cached_playlist_info():
+    """Identify retained entries without rediscovering or probing their URLs."""
+    try:
+        text = Path('playlist.m3u').read_text(encoding='utf-8-sig')
+    except (OSError, UnicodeError):
+        return 0, None
+    count = sum(line.startswith('#EXTINF:') for line in text.splitlines())
+    if not text.lstrip().startswith('#EXTM3U') or not count:
+        return 0, None
+    try:
+        previous = json.loads(Path('status.json').read_text(encoding='utf-8'))
+        last_fresh = previous.get('last_fresh_utc')
+        if not last_fresh and previous.get('refresh_outcome') not in ('cached', 'empty') and previous.get('published_urls'):
+            last_fresh = previous.get('updated_utc')
+    except (OSError, ValueError, AttributeError):
+        last_fresh = None
+    return count, last_fresh
+
+
 def main():
-    print('Discovering stream pages...', flush=True)
+    config = load_config()
+    print('Discovering configured sources...', flush=True)
     with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
-        pages, candidates, unsupported, errors, attempts = select_roxie(pool)
-        print('Loading PPV public catalogue and direct HLS sources...', flush=True)
-        catalog, ppv_entries, ppv_status = ppv_catalog(fetch)
-        for entry in ppv_entries:
+        if config['site_discovery']:
+            pages, candidates, unsupported, errors, attempts = select_roxie(pool)
+        else:
+            pages, candidates, unsupported, errors, attempts = {}, {}, [], [], []
+        if config['ppv_catalogue']:
+            print('Loading PPV public catalogue and direct HLS sources...', flush=True)
+            try:
+                catalog, ppv_entries, ppv_status = ppv_catalog(fetch)
+            except Exception as exc:
+                catalog, ppv_entries, ppv_status = [], [], {'status': 'unavailable', 'error': str(exc)}
+                errors.append({'source': 'ppv_catalogue', 'error': str(exc)})
+        else:
+            catalog, ppv_entries, ppv_status = [], [], {'status': 'disabled'}
+        imported, event_metadata, import_counts, import_errors = collect_imports(config, fetch)
+        errors.extend(import_errors)
+        ppv_snapshot = catalog.copy()
+        catalog = catalog + event_metadata
+        for entry in ppv_entries + imported:
             candidates.setdefault(entry['url'], []).append(entry)
-        # The discovery list is authoritative for inclusion; probe failures never delete it.
         entries = [dict(alias) for aliases in candidates.values() for alias in aliases]
-        print(f'Checking {len(candidates)} HLS candidates from {len(pages)} pages...', flush=True)
+        print(f'Checking {len(candidates)} HLS candidates from {len(pages)} pages and configured sources...', flush=True)
     entries = decorate(entries, catalog)
     probes = verify_candidates(entries)
     for entry in entries:
@@ -367,17 +401,31 @@ def main():
                            'status': e['stream_status'],
                            'checked_at': probes.get(e['url'], {}).get('checked_at')}
                           for e in entries]}
-    Path('ppv-catalog.json').write_text(json.dumps(catalog, indent=2) + '\n')
+    cached_count, last_fresh = cached_playlist_info() if not entries else (0, report['updated_utc'])
+    report.update({
+        'refresh_outcome': 'fresh' if entries else ('cached' if cached_count else 'empty'),
+        'last_fresh_utc': last_fresh,
+        'cached_playlist_entries': cached_count,
+        'previous_playlist_retained': bool(cached_count),
+        'imports': import_counts,
+        'site_discovery_enabled': config['site_discovery'],
+        'ppv_catalogue_enabled': config['ppv_catalogue'],
+    })
+    if entries:
+        temporary = Path('playlist.m3u.tmp')
+        temporary.write_text(render(entries), encoding='utf-8')
+        temporary.replace('playlist.m3u')
+    Path('ppv-catalog.json').write_text(json.dumps(ppv_snapshot, indent=2) + '\n')
     Path('status.json').write_text(json.dumps(report, indent=2) + '\n')
     print(json.dumps(report, indent=2))
     # Retain the last successful playlist only when no entries were discovered.
     if not entries:
-        raise RuntimeError('No public HLS entries discovered; previous playlist retained. Check upstream HTTP errors in the playlist-diagnostics artifact.')
+        if cached_count:
+            print(f'::warning::No fresh HLS entries. Retaining {cached_count} cached entries; playback may be stale. See status.json.', flush=True)
+            return
+        raise RuntimeError('No public HLS entries discovered and no usable cached playlist. See status.json.')
     if errors:
         print(f'Publishing partial discovery; {len(errors)} errors recorded in status.json.', flush=True)
-    temporary = Path('playlist.m3u.tmp')
-    temporary.write_text(render(entries), encoding='utf-8')
-    temporary.replace('playlist.m3u')
 
 
 if __name__ == '__main__':

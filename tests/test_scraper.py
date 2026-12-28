@@ -89,7 +89,7 @@ class ParserTests(unittest.TestCase):
             self.assertTrue(any('timeout' in str(call.args[0]) for call in writes.call_args_list))
 
     def test_empty_discovery_preserves_playlist(self):
-        with patch('scraper.select_roxie', return_value=({}, {}, [], [{'error':'offline'}], [])), patch('scraper.ppv_catalog', return_value=([], [], {})), patch('scraper.verify_candidates', return_value={}), patch('scraper.Path.write_text'), patch('scraper.Path.replace') as replace:
+        with patch('scraper.select_roxie', return_value=({}, {}, [], [{'error':'offline'}], [])), patch('scraper.ppv_catalog', return_value=([], [], {})), patch('scraper.verify_candidates', return_value={}), patch('scraper.cached_playlist_info', return_value=(0, None)), patch('scraper.Path.write_text'), patch('scraper.Path.replace') as replace:
             with self.assertRaises(RuntimeError):
                 scraper.main()
             replace.assert_not_called()
