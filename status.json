@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-12-28T02:27:17.647122+00:00",
-  "pages": 37,
+  "updated_utc": "2026-12-28T02:32:43.368135+00:00",
+  "pages": 1,
   "candidate_urls": 0,
   "live_urls": 0,
   "published_urls": 0,
@@ -10,33 +10,12 @@
   "not_checked_urls": 0,
   "validation_mode": "lightweight_hls",
   "unavailable_urls": 0,
-  "unsupported_pages": [
-    "https://crackstreams.fi/stream/boston-bruins-vs-new-jersey-devils",
-    "https://crackstreams.fi/stream/brooklyn-nets-vs-new-york-knicks",
-    "https://crackstreams.fi/stream/cleveland-cavaliers-vs-washington-wizards",
-    "https://crackstreams.fi/stream/colorado-avalanche-vs-anaheim-ducks",
-    "https://crackstreams.fi/stream/detroit-pistons-vs-portland-trail-blazers",
-    "https://crackstreams.fi/stream/edmonton-oilers-vs-columbus-blue-jackets",
-    "https://crackstreams.fi/stream/indiana-pacers-vs-denver-nuggets",
-    "https://crackstreams.fi/stream/jacksonville-jaguars-vs-dallas-cowboys",
-    "https://crackstreams.fi/stream/las-vegas-raiders-vs-tennessee-titans",
-    "https://crackstreams.fi/stream/memphis-grizzlies-vs-los-angeles-lakers",
-    "https://crackstreams.fi/stream/miami-heat-vs-charlotte-hornets",
-    "https://crackstreams.fi/stream/milwaukee-bucks-vs-orlando-magic",
-    "https://crackstreams.fi/stream/minnesota-timberwolves-vs-golden-state-warriors",
-    "https://crackstreams.fi/stream/montreal-canadiens-vs-dallas-stars",
-    "https://crackstreams.fi/stream/new-york-islanders-vs-ottawa-senators",
-    "https://crackstreams.fi/stream/new-york-rangers-vs-st-louis-blues",
-    "https://crackstreams.fi/stream/nfl-network",
-    "https://crackstreams.fi/stream/nfl-redzone",
-    "https://crackstreams.fi/stream/oklahoma-city-thunder-vs-houston-rockets",
-    "https://crackstreams.fi/stream/philadelphia-76ers-vs-los-angeles-clippers",
-    "https://crackstreams.fi/stream/philadelphia-flyers-vs-chicago-blackhawks",
-    "https://crackstreams.fi/stream/san-antonio-spurs-vs-atlanta-hawks",
-    "https://crackstreams.fi/stream/san-francisco-49ers-vs-kansas-city-chiefs",
-    "https://crackstreams.fi/stream/utah-jazz-vs-sacramento-kings"
-  ],
+  "unsupported_pages": [],
   "errors": [
+    {
+      "page": "https://roxiestreams.su/",
+      "error": "HTTP Error 401: Unauthorized"
+    },
     {
       "error": "No directly published HLS sources discovered; event pages alone are not playable URLs"
     }
@@ -50,24 +29,84 @@
   },
   "event_groups": 0,
   "event_posters": 0,
-  "source": "https://crackstreams.fi/",
+  "source": "https://roxiestreams.su/",
   "source_attempts": [
     {
-      "base": "https://crackstreams.fi/",
-      "pages": 37,
+      "base": "https://roxiestreams.info/",
+      "pages": 1,
       "errors": [
+        {
+          "page": "https://roxiestreams.info/",
+          "error": "HTTP Error 401: Unauthorized"
+        },
+        {
+          "error": "No directly published HLS sources discovered; event pages alone are not playable URLs"
+        }
+      ]
+    },
+    {
+      "base": "https://roxiestreams.biz/",
+      "pages": 1,
+      "errors": [
+        {
+          "page": "https://roxiestreams.biz/",
+          "error": "HTTP Error 401: Unauthorized"
+        },
+        {
+          "error": "No directly published HLS sources discovered; event pages alone are not playable URLs"
+        }
+      ]
+    },
+    {
+      "base": "https://roxiestreams.su/",
+      "pages": 1,
+      "errors": [
+        {
+          "page": "https://roxiestreams.su/",
+          "error": "HTTP Error 401: Unauthorized"
+        },
         {
           "error": "No directly published HLS sources discovered; event pages alone are not playable URLs"
         }
       ]
     }
   ],
-  "roxie_source": "https://crackstreams.fi/",
+  "roxie_source": "https://roxiestreams.su/",
   "roxie_attempts": [
     {
-      "base": "https://crackstreams.fi/",
-      "pages": 37,
+      "base": "https://roxiestreams.info/",
+      "pages": 1,
       "errors": [
+        {
+          "page": "https://roxiestreams.info/",
+          "error": "HTTP Error 401: Unauthorized"
+        },
+        {
+          "error": "No directly published HLS sources discovered; event pages alone are not playable URLs"
+        }
+      ]
+    },
+    {
+      "base": "https://roxiestreams.biz/",
+      "pages": 1,
+      "errors": [
+        {
+          "page": "https://roxiestreams.biz/",
+          "error": "HTTP Error 401: Unauthorized"
+        },
+        {
+          "error": "No directly published HLS sources discovered; event pages alone are not playable URLs"
+        }
+      ]
+    },
+    {
+      "base": "https://roxiestreams.su/",
+      "pages": 1,
+      "errors": [
+        {
+          "page": "https://roxiestreams.su/",
+          "error": "HTTP Error 401: Unauthorized"
+        },
         {
           "error": "No directly published HLS sources discovered; event pages alone are not playable URLs"
         }
