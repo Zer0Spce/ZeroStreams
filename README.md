@@ -21,7 +21,7 @@ The **Run workflow** manual refresh remains available.
 ## Stream discovery and unverified HLS
 
 - Discover publicly exposed direct `.m3u8` sources from
-  the public league and event pages of `crackstreams.fi`, and directly
+  the public event pages of `roxiestreams.info`, with `.biz` and `.su` fallbacks, and directly
   published public HLS sources from the PPV event catalogue.
 - Publish discovered HLS candidates with status attributes from the existing
   lightweight HLS checks. Failed checks never remove candidates; the
@@ -45,8 +45,8 @@ been removed. The existing `PPV.m3u` file is retained as-is and is no longer
 automatically refreshed. The separate PPV public event catalogue used by the
 main Python scraper is unchanged.
 
-CrackStreams replaces the former Roxie defaults. No Roxie mirrors are queried
-by default. Event listings can be reachable even when no direct manifest is
+RoxieStreams is the default website discovery provider again; CrackStreams is
+not queried by default. Event listings can be reachable even when no direct manifest is
 published, and the scraper does not resolve hidden player URLs. Sources
 returning HTTP 401/403 are not retried. A refresh with no fresh entries retains
 a valid previous playlist, records `refresh_outcome: cached` and emits a warning.
@@ -93,8 +93,8 @@ Example configuration (placeholder URLs; replace with your own authorized feeds)
 
 
 For an updated source you have permission to access, configure repository
-Actions variables `CRACKSTREAMS_SOURCE_URL` and `SOURCE_BACKUP_URLS` (comma-separated) in
-Settings → Secrets and variables → Actions. The default source is CrackStreams with no fallback mirrors.
+Actions variables `ROXIE_SOURCE_URL` and `SOURCE_BACKUP_URLS` (comma-separated) in
+Settings → Secrets and variables → Actions. The default source is RoxieStreams with the original .biz and .su fallback mirrors.
 
 ## Local tests
 

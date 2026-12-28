@@ -15,8 +15,8 @@ from urllib.error import HTTPError
 from metadata import clean_title, decorate, ppv_catalog, roxie_group
 from hybrid import collect_imports, load_config
 
-BASE = os.getenv('SOURCE_URL', 'https://crackstreams.fi/').rstrip('/') + '/'
-BACKUPS = tuple(x.strip().rstrip('/')+'/' for x in os.getenv('SOURCE_BACKUP_URLS','').split(',') if x.strip())
+BASE = os.getenv('SOURCE_URL', 'https://roxiestreams.info/').rstrip('/') + '/'
+BACKUPS = tuple(x.strip().rstrip('/')+'/' for x in os.getenv('SOURCE_BACKUP_URLS','https://roxiestreams.biz/,https://roxiestreams.su/').split(',') if x.strip())
 ROXIE_HOSTS = {'roxiestreams.info','roxiestreams.biz','roxiestreams.su'}
 CRACK_HOSTS = {'crackstreams.fi', 'www.crackstreams.fi'}
 CRACK_LEAGUES = {
