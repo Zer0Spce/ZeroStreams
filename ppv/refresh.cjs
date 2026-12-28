@@ -1,5 +1,6 @@
 const {chromium} = require('playwright');
 const fs = require('node:fs');
+const {directHls, catalogueOptions} = require('./catalog.cjs');
 const home = 'https://livsport.pages.dev/';
 async function pool(items, fn) {
   let next = 0;
@@ -15,37 +16,31 @@ async function pool(items, fn) {
 async function collect(browser) {
   const page = await browser.newPage();
   const catalog = new Map();
-  page.on('response', async response => {
-    if (new URL(response.url()).pathname !== '/api/streams' || !response.ok()) return;
-    const index = await response.json().catch(()=>null);
-    for (const category of index?.streams || [])
-      for (const event of category.streams) catalog.set(String(event.id), event);
-  });
-  await page.goto(home,{waitUntil:'domcontentloaded'});
+  // Wait for the catalogue JSON itself; cards may render before the response
+  // callback has finished parsing it.
+  const [response] = await Promise.all([
+    page.waitForResponse(r => new URL(r.url()).pathname === '/api/streams' && r.ok(), {timeout:30000}),
+    page.goto(home,{waitUntil:'domcontentloaded'})
+  ]);
+  const index = await response.json();
+  if (!Array.isArray(index?.streams)) throw Error('Unexpected Livsport catalogue schema');
+  for (const category of index.streams)
+    for (const event of category.streams || []) catalog.set(String(event.id), event);
   const live = page.locator('section#live a[id^="card-"]');
   await live.first().waitFor({timeout:20000});
   const ids = await live.evaluateAll(cards=>cards.map(card=>card.id.slice(5)));
-  const options = ids.flatMap(id => {
-    const data = catalog.get(id);
-    if (!data) throw Error('Missing live card '+id);
-    if (data.auth || data.vip_stream) return [];
-    return [data,...(data.substreams || [])].filter(v=>!v.auth && !v.vip_stream && v.iframe)
-      .map(v=>({name:data.name, source_tag:v.source_tag || '', locale:v.locale || data.locale || '',
-        provider:'PPV', group:data.category_name || 'PPV', poster:data.poster || '',
-        starts_at:data.starts_at || 0, identity:'livsport:'+id+':'+v.id, page:v.iframe,
-        sources:[v.m3u8,v.iframe].filter(Boolean)}));
-  });
-  console.log(ids.length,'Live now cards',options.length,'options');
+  const {options, restricted, noDirect} = catalogueOptions(ids, catalog, home);
+  console.log(ids.length,'Live now cards',options.length,'options',restricted,'restricted variants',noDirect,'without published direct HLS');
   await page.close();
-  let failures = 0, completed = 0;
+  let failures = 0, completed = 0, unsupported = 0;
   const rows = await pool(options, async ({sources,...entry}) => {
     const links = new Set();
     for (const src of new Set(sources)) {
-      if (/^https?:\/\/[^\s]+\.m3u8(?:[?#]|$)/i.test(src)) {
+      if (directHls(src)) {
         links.add(src);
         continue;
       }
-      if (!/^https:\/\/taifood-blog\.asia\/embed\//.test(src)) continue;
+      if (!/^https:\/\/taifood-blog\.asia\/embed\//.test(src)) { unsupported++; continue; }
       const page = await browser.newPage();
       try {
         await page.context().route('**/*', route => {
@@ -80,9 +75,9 @@ async function collect(browser) {
     if (!/^https:\/\/[^\s]+$/.test(row.page)) throw Error('Invalid player URL');
     entries.push(row);
   }
-  console.log(seen.size,'unique links',failures,'player errors');
+  console.log(seen.size,'unique links',failures,'player errors',unsupported,'unsupported source URLs');
   if (failures) console.warn("::warning::Some live players failed to load");
-  if (!seen.size) throw Error('Incomplete refresh, keeping previous playlist');
+  if (!seen.size) throw Error('No supported HLS sources in current catalogue; keeping previous PPV.m3u. Check the published source format.');
   const playlist = require('node:child_process').execFileSync(
     'python3', ['-m','ppv.format_playlist'], {input:JSON.stringify(entries)});
   fs.writeFileSync('PPV.m3u', playlist);

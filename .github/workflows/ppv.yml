@@ -17,6 +17,8 @@ jobs:
       - uses: actions/setup-node@v6
         with:
           node-version: 22
+      - name: Test catalogue parser
+        run: node --test tests/test_ppv_catalog.cjs
       - name: Install browser
         working-directory: ppv
         run: |

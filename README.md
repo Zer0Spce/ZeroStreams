@@ -48,3 +48,19 @@ python scraper.py
 ```
 
 Use only streams you have permission to access.
+
+## Troubleshooting source availability
+
+- HTTP 401/403 from a source means the upstream denied access. The crawler
+  does not retry those responses or attempt to circumvent authorization.
+- If every source fails or the catalogue exposes only unsupported embeds,
+  the refresh fails and retains the previous playlist. Download the
+  `playlist-diagnostics` artifact from the failed refresh for the current
+  `status.json`; the committed report may be from the last successful run.
+- To use a replacement source you have permission to access, set repository
+  Actions variables `SOURCE_URL` and (optionally) `ROXIE_BACKUP_URLS`
+  (comma-separated) in Settings → Secrets and variables → Actions.
+  The existing defaults are unchanged.
+- Livsport now accepts direct HLS fields even when a variant has no iframe
+  and reports restricted variants and unsupported sources separately.
+  Run its offline parser tests with `node --test tests/test_ppv_catalog.cjs`.
