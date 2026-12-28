@@ -1,4 +1,4 @@
-"""Discover RoxieStreams HLS sources and export currently reachable live feeds."""
+"""Discover public stream sources and export reachable live feeds."""
 import concurrent.futures
 import datetime as dt
 import html
@@ -14,9 +14,17 @@ from urllib.request import Request, urlopen
 from urllib.error import HTTPError
 from metadata import clean_title, decorate, ppv_catalog, roxie_group
 
-BASE = os.getenv('SOURCE_URL', 'https://roxiestreams.info/').rstrip('/') + '/'
-BACKUPS = tuple(x.rstrip('/')+'/' for x in os.getenv('ROXIE_BACKUP_URLS','https://roxiestreams.biz/,https://roxiestreams.su/').split(',') if x.strip())
+BASE = os.getenv('SOURCE_URL', 'https://crackstreams.fi/').rstrip('/') + '/'
+BACKUPS = tuple(x.strip().rstrip('/')+'/' for x in os.getenv('SOURCE_BACKUP_URLS','').split(',') if x.strip())
 ROXIE_HOSTS = {'roxiestreams.info','roxiestreams.biz','roxiestreams.su'}
+CRACK_HOSTS = {'crackstreams.fi', 'www.crackstreams.fi'}
+CRACK_LEAGUES = {
+    'nflstreams': 'NFL', 'nbastreams': 'NBA', 'nbaregular66': 'NBA',
+    'mlbwildcard': 'MLB', 'nhlstreams': 'NHL', 'mmastreams': 'Combat Sports',
+    'boxingcasino': 'Boxing', 'ncaa': 'NCAA', 'ncaab': 'NCAAB',
+    'wwestreams': 'WWE', 'wnbastreamss': 'WNBA', 'cfl': 'CFL',
+}
+
 UA = 'Mozilla/5.0 (compatible; LivePlaylist/1.0)'
 TIMEOUT = 12
 
@@ -76,7 +84,7 @@ def internal_links(text, page, base=None):
         if parts.scheme not in ('http', 'https'):
             continue
         # Mirrors sometimes retain absolute links to the original domain.
-        if parts.hostname in ROXIE_HOSTS:
+        if parts.hostname in ROXIE_HOSTS and urlsplit(base).hostname in ROXIE_HOSTS:
             target = urlsplit(base)
             url = urlunsplit((target.scheme,target.netloc,parts.path,parts.query,''))
             parts = urlsplit(url)
@@ -84,6 +92,12 @@ def internal_links(text, page, base=None):
             continue
         if parts.query or re.search(r'\.[a-zA-Z0-9]{2,5}$', parts.path) or parts.path == '/multiview':
             continue
+        if urlsplit(base).hostname in CRACK_HOSTS:
+            # Only public league and event pages; never follow player/redirect paths.
+            if not re.fullmatch(r'/(?:league|stream)/[a-zA-Z0-9_-]+/?', parts.path):
+                continue
+            if urlsplit(page).path.startswith('/stream/') and parts.path.startswith('/stream/'):
+                continue
         yield url, ' '.join(label.split())
 
 
@@ -95,6 +109,9 @@ def load_domains(url, referer):
 def extract_sources(text, page, domain_loader=load_domains):
     text = html.unescape(text).replace(r'\/', '/')
     sources = set(re.findall(r'https?://[^\s\'"<>`]+\.m3u8(?:\?[^\s\'"<>`]*)?', text))
+    if urlsplit(page).hostname in CRACK_HOSTS:
+        # Direct URLs only; do not evaluate JavaScript or reconstruct hidden sources.
+        return sorted(sources)
     calls = re.findall(r"getRandomStream\(\s*['\"]([^'\"]+\.m3u8[^'\"]*)['\"]\s*(?:,\s*['\"]([^'\"]+)['\"])?\s*\)", text)
     if not calls:
         return sorted(sources)
@@ -217,7 +234,7 @@ def render(entries):
 
 
 def discover_roxie(base, pool):
-    pages, errors, labels = {}, [], {base:'RoxieStreams'}
+    pages, errors, labels = {}, [], {base:'CrackStreams' if urlsplit(base).hostname in CRACK_HOSTS else 'RoxieStreams'}
     pending = {base}
     for _ in range(5):
         batch = sorted(pending - pages.keys())
@@ -235,7 +252,13 @@ def discover_roxie(base, pool):
                 pages[page] = text
                 for url, label in internal_links(text,page,base):
                     if label:
-                        labels.setdefault(url,label)
+                        if (urlsplit(base).hostname in CRACK_HOSTS and
+                                urlsplit(url).path.startswith('/stream/') and
+                                'start time:' in label.lower() and
+                                'start time:' not in labels.get(url, '').lower()):
+                            labels[url] = label
+                        else:
+                            labels.setdefault(url,label)
                     if url not in pages:
                         pending.add(url)
             except Exception as exc:
@@ -250,14 +273,32 @@ def collect_roxie(pages, labels):
     errors = []
     candidates = {}
     unsupported = []
+    league_groups = {}
+    for page, text in sorted(pages.items()):
+        parts = urlsplit(page)
+        if parts.hostname in CRACK_HOSTS and parts.path.startswith('/league/'):
+            slug = parts.path.rstrip('/').split('/')[-1]
+            group = CRACK_LEAGUES.get(slug, 'Live')
+            for event, label in internal_links(text, page, BASE):
+                if urlsplit(event).path.startswith('/stream/') and group != 'Live' and 'start time:' in label.lower():
+                    league_groups.setdefault(event, group)
     for page, text in sorted(pages.items()):
         try:
+            is_crack = urlsplit(page).hostname in CRACK_HOSTS
+            if is_crack and not urlsplit(page).path.startswith('/stream/'):
+                continue
             sources = extract_sources(text, page)
+            name = labels.get(page) or urlsplit(page).path.strip('/')
+            if is_crack:
+                name = re.split(r'\s+Start time:', name, maxsplit=1, flags=re.I)[0]
+                if not labels.get(page):
+                    name = urlsplit(page).path.rstrip('/').split('/')[-1].replace('-', ' ').title()
             for url in sources:
-                candidates.setdefault(url, []).append({'name': clean_title(labels.get(page) or urlsplit(page).path.strip('/')),
-                                            'group': roxie_group(page), 'provider':'RoxieStreams',
+                candidates.setdefault(url, []).append({'name': clean_title(name),
+                                            'group': league_groups.get(page, 'Live') if is_crack else roxie_group(page),
+                                            'provider':'CrackStreams' if is_crack else 'RoxieStreams',
                                             'page': page, 'url': url})
-            if not sources and re.search(r'<(?:iframe|video)\b', text):
+            if not sources and (is_crack or re.search(r'<(?:iframe|video)\b', text)):
                 unsupported.append(page)
         except Exception as exc:
             errors.append({'page': page, 'error': str(exc)})
@@ -275,7 +316,7 @@ def select_roxie(pool):
             candidates, unsupported, source_errors = collect_roxie(pages,labels)
             errors.extend(source_errors)
             if not candidates:
-                errors.append({'error':'No HLS sources discovered'})
+                errors.append({'error':'No directly published HLS sources discovered; event pages alone are not playable URLs'})
         except Exception as exc:
             pages, candidates, unsupported, errors = {}, {}, [], [{'error':str(exc)}]
         attempts.append({'base':base,'pages':len(pages),'errors':errors.copy()})
@@ -319,6 +360,8 @@ def main():
               'unavailable_urls': 0, 'unsupported_pages': unsupported, 'errors': errors, 'ppv': ppv_status,
               'event_groups': len({e['event_id'] for e in entries}),
               'event_posters': sum('assets/logos/' not in e['poster'] for e in entries),
+              'source': BASE, 'source_attempts': attempts,
+              # Legacy report keys retained for clients consuming status.json.
               'roxie_source': BASE, 'roxie_attempts': attempts,
               'streams': [{'url': e['url'], 'name': e['display_name'],
                            'status': e['stream_status'],

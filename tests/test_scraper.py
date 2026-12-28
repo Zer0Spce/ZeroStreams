@@ -14,11 +14,38 @@ class ParserTests(unittest.TestCase):
 
     def test_generated_domain_urls(self):
         source = """fetch('domains.txt'); function getRandomStream(path, subdomain = 'tedesco') {} getRandomStream('tsn.m3u8'); getRandomStream('nfl.m3u8', 'admin2')"""
-        urls = scraper.extract_sources(source, scraper.BASE+'nfl-streams-1', lambda *args: 'example.org\n')
+        urls = scraper.extract_sources(source, 'https://roxiestreams.info/nfl-streams-1', lambda *args: 'example.org\n')
         self.assertEqual(urls, ['https://admin2.example.org/nfl.m3u8', 'https://tedesco.example.org/tsn.m3u8'])
     def test_ignore_external_and_assets(self):
-        links = list(scraper.internal_links('<a href="/nfl">NFL</a><a href="https://ads.test/">Ad</a><a href="/x.png">Image</a>', scraper.BASE))
-        self.assertEqual(links, [(scraper.BASE+'nfl', 'NFL')])
+        base = 'https://roxiestreams.info/'
+        links = list(scraper.internal_links('<a href="/nfl">NFL</a><a href="https://ads.test/">Ad</a><a href="/x.png">Image</a>', base, base))
+        self.assertEqual(links, [(base+'nfl', 'NFL')])
+    def test_crackstreams_public_navigation_only(self):
+        base = 'https://crackstreams.fi/'
+        html = '<a href="/league/nflstreams">NFL</a><a href="/stream/game">Game</a><a href="/player/game">Player</a><a href="https://roxiestreams.info/stream/game">External</a>'
+        self.assertEqual(list(scraper.internal_links(html, base, base)), [(base+'league/nflstreams','NFL'), (base+'stream/game','Game')])
+
+    def test_crackstreams_labels_and_public_manifest(self):
+        base = 'https://crackstreams.fi/'
+        page = base+'stream/example-game'
+        league = base+'league/nbastreams'
+        fixture = {league:'<a href="/stream/example-game">Example Game Start time: 7:00 PM ET</a>', page:'<a href="https://example.org/authorized.m3u8">Public manifest</a>'}
+        with patch('scraper.BASE', base):
+            entries, unsupported, errors = scraper.collect_roxie(fixture, {page:'Example Game Start time: 7:00 PM ET'})
+        self.assertEqual(errors, [])
+        self.assertEqual(unsupported, [])
+        entry = entries['https://example.org/authorized.m3u8'][0]
+        self.assertEqual((entry['name'],entry['group'],entry['provider']), ('Example Game','NBA','CrackStreams'))
+
+    def test_crackstreams_missing_direct_manifest_is_reported(self):
+        base = 'https://crackstreams.fi/'
+        page = base+'stream/example-game'
+        with patch('scraper.BASE', base):
+            entries, unsupported, errors = scraper.collect_roxie({page:'<h1>Example Game</h1>'}, {})
+        self.assertEqual(entries, {})
+        self.assertEqual(unsupported, [page])
+        self.assertEqual(errors, [])
+
     def test_backup_rewrites_absolute_primary_links(self):
         links = list(scraper.internal_links('<a href="https://roxiestreams.info/nfl">NFL</a>', 'https://roxiestreams.biz/', 'https://roxiestreams.biz/'))
         self.assertEqual(links, [('https://roxiestreams.biz/nfl', 'NFL')])
