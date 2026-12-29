@@ -20,6 +20,16 @@
     "page": "https://ppv.st/live/247-fox-footy"
   },
   {
+    "name": "Texas A&M-Corpus Christi Islanders vs Houston Cougars",
+    "poster": "https://static.ppvservices.st/assets/thumb/ff9d47ec5b74a706fb755390a5b70376-thumbnail.jpg",
+    "tag": "College Basketball",
+    "category": "Basketball",
+    "uri": "cbb/2026-12-29/amcc-hou",
+    "starts_at": 1798570800,
+    "ends_at": 1798581600,
+    "page": "https://ppv.st/live/cbb/2026-12-29/amcc-hou"
+  },
+  {
     "name": "Willow",
     "poster": "https://static.ppvservices.st/assets/thumb/2e3cba2a94ae6af4b958675e73fe91e9-thumbnail.jpg",
     "tag": "24/7 channel",
@@ -40,6 +50,106 @@
     "page": "https://ppv.st/live/247-fox-cricket"
   },
   {
+    "name": "2026/27 World Championships | Day 16 - Evening Session",
+    "poster": "https://static.ppvservices.st/assets/thumb/dc9cc6790faa637e3154fab50f74fa8f-thumbnail.jpg",
+    "tag": "Darts",
+    "category": "Darts",
+    "uri": "darts/2026-12-29/world-championships-day-16-evening-session",
+    "starts_at": 1798570800,
+    "ends_at": 1798588800,
+    "page": "https://ppv.st/live/darts/2026-12-29/world-championships-day-16-evening-session"
+  },
+  {
+    "name": "Hull City vs Leeds United",
+    "poster": "https://static.ppvservices.st/assets/thumb/34e0ed585581217e73dbe80911fb1c80-thumbnail.jpg",
+    "tag": "Premier League",
+    "category": "Football",
+    "uri": "pl/2026-12-29/hul-lee",
+    "starts_at": 1798572600,
+    "ends_at": 1798581600,
+    "page": "https://ppv.st/live/pl/2026-12-29/hul-lee"
+  },
+  {
+    "name": "Tottenham Hotspur vs Brighton & Hove Albion",
+    "poster": "https://static.ppvservices.st/assets/thumb/25b6ccce29af9369a9b0b067baa06df6-thumbnail.jpg",
+    "tag": "Premier League",
+    "category": "Football",
+    "uri": "pl/2026-12-29/tot-bha",
+    "starts_at": 1798572600,
+    "ends_at": 1798581600,
+    "page": "https://ppv.st/live/pl/2026-12-29/tot-bha"
+  },
+  {
+    "name": "West Bromwich Albion vs Preston North End",
+    "poster": "https://static.ppvservices.st/assets/thumb/4116f1341e7f91c531e612ec2f68d038-thumbnail.jpg",
+    "tag": "EFL Championship",
+    "category": "Football",
+    "uri": "efl-championship/2026-12-29/wba-pne",
+    "starts_at": 1798573500,
+    "ends_at": 1798582500,
+    "page": "https://ppv.st/live/efl-championship/2026-12-29/wba-pne"
+  },
+  {
+    "name": "Watford vs Wolverhampton Wanderers",
+    "poster": "https://static.ppvservices.st/assets/thumb/d8047ab4718ed1fc2852ed39088cf048-thumbnail.jpg",
+    "tag": "EFL Championship",
+    "category": "Football",
+    "uri": "efl-championship/2026-12-29/wat-wol",
+    "starts_at": 1798573500,
+    "ends_at": 1798582500,
+    "page": "https://ppv.st/live/efl-championship/2026-12-29/wat-wol"
+  },
+  {
+    "name": "Grimsby Town vs Oldham Athletic",
+    "poster": "https://static.ppvservices.st/assets/thumb/e59f010b81dceeb114321b4d11cf959a-thumbnail.jpg",
+    "tag": "EFL League Two",
+    "category": "Football",
+    "uri": "efl-league-two/2026-12-29/gri-old",
+    "starts_at": 1798573500,
+    "ends_at": 1798582500,
+    "page": "https://ppv.st/live/efl-league-two/2026-12-29/gri-old"
+  },
+  {
+    "name": "Swansea City vs Queens Park Rangers",
+    "poster": "https://static.ppvservices.st/assets/thumb/eee9601a8dfbd4ee059485d05b02d260-thumbnail.jpg",
+    "tag": "EFL Championship",
+    "category": "Football",
+    "uri": "efl-championship/2026-12-29/swa-qpr",
+    "starts_at": 1798573500,
+    "ends_at": 1798582500,
+    "page": "https://ppv.st/live/efl-championship/2026-12-29/swa-qpr"
+  },
+  {
+    "name": "Wigan Athletic vs Notts County",
+    "poster": "https://static.ppvservices.st/assets/thumb/ba43fed324342fab03890ddeda3b6641-thumbnail.jpg",
+    "tag": "EFL League One",
+    "category": "Football",
+    "uri": "efl-league-one/2026-12-29/wga-nco",
+    "starts_at": 1798573500,
+    "ends_at": 1798582500,
+    "page": "https://ppv.st/live/efl-league-one/2026-12-29/wga-nco"
+  },
+  {
+    "name": "Everton vs Manchester City",
+    "poster": "https://static.ppvservices.st/assets/thumb/354ab3e35e823e86137ea6b4709aaea9-thumbnail.jpg",
+    "tag": "Premier League",
+    "category": "Football",
+    "uri": "pl/2026-12-29/eve-mci",
+    "starts_at": 1798575300,
+    "ends_at": 1798584300,
+    "page": "https://ppv.st/live/pl/2026-12-29/eve-mci"
+  },
+  {
+    "name": "Southampton vs West Ham United",
+    "poster": "https://static.ppvservices.st/assets/thumb/ab3aca5296de340dbb3f8dcee1703b77-thumbnail.jpg",
+    "tag": "EFL Championship",
+    "category": "Football",
+    "uri": "efl-championship/2026-12-29/sou-whu",
+    "starts_at": 1798575300,
+    "ends_at": 1798584300,
+    "page": "https://ppv.st/live/efl-championship/2026-12-29/sou-whu"
+  },
+  {
     "name": "NHL Network",
     "poster": "https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg",
     "tag": "24/7 channel",
@@ -48,6 +158,16 @@
     "starts_at": 0,
     "ends_at": 14400,
     "page": "https://ppv.st/live/nhl-network-29780"
+  },
+  {
+    "name": "Finland vs United States",
+    "poster": "https://static.ppvservices.st/assets/thumb/407a777f821db6d3b9c0cd3e00316654-thumbnail.jpg",
+    "tag": "IIHF World Juniors",
+    "category": "Ice Hockey",
+    "uri": "iihf-world-juniors/2026-12-29/fin-usa",
+    "starts_at": 1798576200,
+    "ends_at": 1798585200,
+    "page": "https://ppv.st/live/iihf-world-juniors/2026-12-29/fin-usa"
   },
   {
     "name": "Fox League",
