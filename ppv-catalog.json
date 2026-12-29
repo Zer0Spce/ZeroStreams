@@ -10,6 +10,16 @@
     "page": "https://ppv.st/live/nfl-network"
   },
   {
+    "name": "New York Giants vs Detroit Lions",
+    "poster": "https://static.ppvservices.st/assets/thumb/4ee64a3d91af1dbeaf677f3daeaa6ddf-thumbnail.jpg",
+    "tag": "NFL",
+    "category": "American Football",
+    "uri": "nfl/2026-12-28/nyg-det",
+    "starts_at": 1798506900,
+    "ends_at": 1798521300,
+    "page": "https://ppv.st/live/nfl/2026-12-28/nyg-det"
+  },
+  {
     "name": "Fox Footy",
     "poster": "https://static.ppvservices.st/assets/thumb/514cf8272ec290889a5ce6fd299fb9c8-thumbnail.jpg",
     "tag": "24/7 channel",
@@ -18,6 +28,86 @@
     "starts_at": -60,
     "ends_at": 10740,
     "page": "https://ppv.st/live/247-fox-footy"
+  },
+  {
+    "name": "Jackson State Tigers vs Ole Miss Rebels",
+    "poster": "https://static.ppvservices.st/assets/thumb/183cca3e1e4642b76a988c5d9f567199-thumbnail.jpg",
+    "tag": "College Basketball",
+    "category": "Basketball",
+    "uri": "cbb/2026-12-28/jkst-miss",
+    "starts_at": 1798502400,
+    "ends_at": 1798513200,
+    "page": "https://ppv.st/live/cbb/2026-12-28/jkst-miss"
+  },
+  {
+    "name": "Gardner-Webb Runnin' Bulldogs vs Kentucky Wildcats",
+    "poster": "https://static.ppvservices.st/assets/thumb/243eb1119be429d06f795b94b729b85f-thumbnail.jpg",
+    "tag": "College Basketball",
+    "category": "Basketball",
+    "uri": "cbb/2026-12-28/gweb-uk",
+    "starts_at": 1798502400,
+    "ends_at": 1798513200,
+    "page": "https://ppv.st/live/cbb/2026-12-28/gweb-uk"
+  },
+  {
+    "name": "New Orleans Pelicans vs Toronto Raptors",
+    "poster": "https://static.ppvservices.st/assets/thumb/22b477266cbf95c2c4106bd5ddcf3f2b-thumbnail.jpg",
+    "tag": "NBA",
+    "category": "Basketball",
+    "uri": "nba/2026-12-28/no-tor",
+    "starts_at": 1798504200,
+    "ends_at": 1798515000,
+    "page": "https://ppv.st/live/nba/2026-12-28/no-tor"
+  },
+  {
+    "name": "Mississippi Valley State Delta Devils vs Texas Tech Red Raiders",
+    "poster": "https://static.ppvservices.st/assets/thumb/d5a9e7ecccaa521220469083222ebef9-thumbnail.jpg",
+    "tag": "College Basketball",
+    "category": "Basketball",
+    "uri": "cbb/2026-12-28/mvsu-ttu",
+    "starts_at": 1798504200,
+    "ends_at": 1798515000,
+    "page": "https://ppv.st/live/cbb/2026-12-28/mvsu-ttu"
+  },
+  {
+    "name": "Cleveland Cavaliers vs Boston Celtics",
+    "poster": "https://static.ppvservices.st/assets/thumb/486afb96e279db41b8b59bccb5b68368-thumbnail.jpg",
+    "tag": "NBA",
+    "category": "Basketball",
+    "uri": "nba/2026-12-28/cle-bos",
+    "starts_at": 1798506000,
+    "ends_at": 1798516800,
+    "page": "https://ppv.st/live/nba/2026-12-28/cle-bos"
+  },
+  {
+    "name": "Washington State Cougars vs LSU Tigers",
+    "poster": "https://static.ppvservices.st/assets/thumb/bc42d26eae70fe793f0a6a014bf9cfc7-thumbnail.jpg",
+    "tag": "College Basketball",
+    "category": "Basketball",
+    "uri": "cbb/2026-12-28/wsu-lsu",
+    "starts_at": 1798506000,
+    "ends_at": 1798516800,
+    "page": "https://ppv.st/live/cbb/2026-12-28/wsu-lsu"
+  },
+  {
+    "name": "Golden State Warriors vs Phoenix Suns",
+    "poster": "https://static.ppvservices.st/assets/thumb/dfc64f7d53acd09851dc99a6dea3bcae-thumbnail.jpg",
+    "tag": "NBA",
+    "category": "Basketball",
+    "uri": "nba/2026-12-28/gs-phx",
+    "starts_at": 1798509600,
+    "ends_at": 1798520400,
+    "page": "https://ppv.st/live/nba/2026-12-28/gs-phx"
+  },
+  {
+    "name": "Incarnate Word Cardinals vs Arizona Wildcats",
+    "poster": "https://static.ppvservices.st/assets/thumb/acdf558a4c434517f677e5c674b16c1e-thumbnail.jpg",
+    "tag": "College Basketball",
+    "category": "Basketball",
+    "uri": "cbb/2026-12-28/uiw-ariz",
+    "starts_at": 1798509600,
+    "ends_at": 1798520400,
+    "page": "https://ppv.st/live/cbb/2026-12-28/uiw-ariz"
   },
   {
     "name": "Willow",
@@ -40,16 +130,6 @@
     "page": "https://ppv.st/live/247-fox-cricket"
   },
   {
-    "name": "2026/27 World Championships | Day 15 - Morning Session",
-    "poster": "https://static.ppvservices.st/assets/thumb/dc9cc6790faa637e3154fab50f74fa8f-thumbnail.jpg",
-    "tag": "Darts",
-    "category": "Darts",
-    "uri": "darts/2026-12-28/world-championships-day-15-morning-session",
-    "starts_at": 1798461000,
-    "ends_at": 1798479000,
-    "page": "https://ppv.st/live/darts/2026-12-28/world-championships-day-15-morning-session"
-  },
-  {
     "name": "NHL Network",
     "poster": "https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg",
     "tag": "24/7 channel",
@@ -58,6 +138,66 @@
     "starts_at": 0,
     "ends_at": 14400,
     "page": "https://ppv.st/live/nhl-network-29780"
+  },
+  {
+    "name": "Detroit Red Wings vs Buffalo Sabres",
+    "poster": "https://static.ppvservices.st/assets/thumb/5047366094ea2856ae2487678cb92ed5-thumbnail.jpg",
+    "tag": "NHL",
+    "category": "Ice Hockey",
+    "uri": "nhl/2026-12-28/det-buf",
+    "starts_at": 1798502400,
+    "ends_at": 1798513200,
+    "page": "https://ppv.st/live/nhl/2026-12-28/det-buf"
+  },
+  {
+    "name": "Nashville Predators vs Florida Panthers",
+    "poster": "https://static.ppvservices.st/assets/thumb/5f6a5c02eca23809a1fc3f51986265a0-thumbnail.jpg",
+    "tag": "NHL",
+    "category": "Ice Hockey",
+    "uri": "nhl/2026-12-28/nsh-fla",
+    "starts_at": 1798502400,
+    "ends_at": 1798513200,
+    "page": "https://ppv.st/live/nhl/2026-12-28/nsh-fla"
+  },
+  {
+    "name": "Edmonton Oilers vs Washington Capitals",
+    "poster": "https://static.ppvservices.st/assets/thumb/d5fd846a0009b506db862a78b56d3ef3-thumbnail.jpg",
+    "tag": "NHL",
+    "category": "Ice Hockey",
+    "uri": "nhl/2026-12-28/edm-wsh",
+    "starts_at": 1798502400,
+    "ends_at": 1798513200,
+    "page": "https://ppv.st/live/nhl/2026-12-28/edm-wsh"
+  },
+  {
+    "name": "Tampa Bay Lightning vs Carolina Hurricanes",
+    "poster": "https://static.ppvservices.st/assets/thumb/715c9e9f3b6a971448cd036af362715d-thumbnail.jpg",
+    "tag": "NHL",
+    "category": "Ice Hockey",
+    "uri": "nhl/2026-12-28/tb-car",
+    "starts_at": 1798502400,
+    "ends_at": 1798513200,
+    "page": "https://ppv.st/live/nhl/2026-12-28/tb-car"
+  },
+  {
+    "name": "San Jose Sharks vs Winnipeg Jets",
+    "poster": "https://static.ppvservices.st/assets/thumb/5e3a9a89ee8f205f9c58da73ead81148-thumbnail.jpg",
+    "tag": "NHL",
+    "category": "Ice Hockey",
+    "uri": "nhl/2026-12-28/sj-wpg",
+    "starts_at": 1798506000,
+    "ends_at": 1798516800,
+    "page": "https://ppv.st/live/nhl/2026-12-28/sj-wpg"
+  },
+  {
+    "name": "Los Angeles Kings vs Vancouver Canucks",
+    "poster": "https://static.ppvservices.st/assets/thumb/c3220bfd2f00e51f982e41715565b14d-thumbnail.jpg",
+    "tag": "NHL",
+    "category": "Ice Hockey",
+    "uri": "nhl/2026-12-28/la-van",
+    "starts_at": 1798511400,
+    "ends_at": 1798522200,
+    "page": "https://ppv.st/live/nhl/2026-12-28/la-van"
   },
   {
     "name": "Fox League",
