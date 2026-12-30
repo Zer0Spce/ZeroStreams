@@ -10,6 +10,16 @@
     "page": "https://ppv.st/live/nfl-network"
   },
   {
+    "name": "Louisville Cardinals vs Auburn Tigers",
+    "poster": "https://static.ppvservices.st/assets/thumb/957e4a4440b3ac6e49b2c07baf3d14f8-thumbnail.jpg",
+    "tag": "College Football",
+    "category": "American Football",
+    "uri": "cfb/2026-12-30/lou-aub",
+    "starts_at": 1798648200,
+    "ends_at": 1798662600,
+    "page": "https://ppv.st/live/cfb/2026-12-30/lou-aub"
+  },
+  {
     "name": "Fox Footy",
     "poster": "https://static.ppvservices.st/assets/thumb/514cf8272ec290889a5ce6fd299fb9c8-thumbnail.jpg",
     "tag": "24/7 channel",
@@ -20,14 +30,14 @@
     "page": "https://ppv.st/live/247-fox-footy"
   },
   {
-    "name": "Brisbane Bullets vs Adelaide 36ers",
-    "poster": "https://static.ppvservices.st/assets/thumb/46f2773e4e2815671d6a3c76fc11ab78-thumbnail.jpg",
-    "tag": "NBL",
+    "name": "New Haven Chargers vs Nebraska Cornhuskers",
+    "poster": "https://static.ppvservices.st/assets/thumb/6b90695f50abf64e90da697975da6f0a-thumbnail.jpg",
+    "tag": "College Basketball",
     "category": "Basketball",
-    "uri": "nbl/2026-12-30/bri-adl",
-    "starts_at": 1798619400,
-    "ends_at": 1798630200,
-    "page": "https://ppv.st/live/nbl/2026-12-30/bri-adl"
+    "uri": "cbb/2026-12-30/nhvn-neb",
+    "starts_at": 1798657200,
+    "ends_at": 1798668000,
+    "page": "https://ppv.st/live/cbb/2026-12-30/nhvn-neb"
   },
   {
     "name": "Willow",
@@ -48,6 +58,86 @@
     "starts_at": -3600,
     "ends_at": 10800,
     "page": "https://ppv.st/live/247-fox-cricket"
+  },
+  {
+    "name": "2026/27 World Championships | Day 17 - Evening Session",
+    "poster": "https://static.ppvservices.st/assets/thumb/dc9cc6790faa637e3154fab50f74fa8f-thumbnail.jpg",
+    "tag": "Darts",
+    "category": "Darts",
+    "uri": "darts/2026-12-30/world-championships-day-17-evening-session",
+    "starts_at": 1798657200,
+    "ends_at": 1798675200,
+    "page": "https://ppv.st/live/darts/2026-12-30/world-championships-day-17-evening-session"
+  },
+  {
+    "name": "Coventry City vs Brentford",
+    "poster": "https://static.ppvservices.st/assets/thumb/a97340198b872d65d0b72757f76668c1-thumbnail.jpg",
+    "tag": "Premier League",
+    "category": "Football",
+    "uri": "pl/2026-12-30/cov-bre",
+    "starts_at": 1798659000,
+    "ends_at": 1798668000,
+    "page": "https://ppv.st/live/pl/2026-12-30/cov-bre"
+  },
+  {
+    "name": "Crystal Palace vs AFC Bournemouth",
+    "poster": "https://static.ppvservices.st/assets/thumb/abf8050bf09480fca543dedfbd74702b-thumbnail.jpg",
+    "tag": "Premier League",
+    "category": "Football",
+    "uri": "pl/2026-12-30/cry-bou",
+    "starts_at": 1798659000,
+    "ends_at": 1798668000,
+    "page": "https://ppv.st/live/pl/2026-12-30/cry-bou"
+  },
+  {
+    "name": "Fulham vs Arsenal",
+    "poster": "https://static.ppvservices.st/assets/thumb/4f1dcb28db4cd3bd26d0a78048d3bfac-thumbnail.jpg",
+    "tag": "Premier League",
+    "category": "Football",
+    "uri": "pl/2026-12-30/ful-ars",
+    "starts_at": 1798659000,
+    "ends_at": 1798668000,
+    "page": "https://ppv.st/live/pl/2026-12-30/ful-ars"
+  },
+  {
+    "name": "Manchester United vs Sunderland",
+    "poster": "https://static.ppvservices.st/assets/thumb/ec17aae319e05e08f3e762ceaae727c0-thumbnail.jpg",
+    "tag": "Premier League",
+    "category": "Football",
+    "uri": "pl/2026-12-30/mun-sun",
+    "starts_at": 1798659000,
+    "ends_at": 1798668000,
+    "page": "https://ppv.st/live/pl/2026-12-30/mun-sun"
+  },
+  {
+    "name": "Newcastle United vs Nottingham Forest",
+    "poster": "https://static.ppvservices.st/assets/thumb/dc18ded93c406d7f5db03ca0a849e7e4-thumbnail.jpg",
+    "tag": "Premier League",
+    "category": "Football",
+    "uri": "pl/2026-12-30/new-nfo",
+    "starts_at": 1798659000,
+    "ends_at": 1798668000,
+    "page": "https://ppv.st/live/pl/2026-12-30/new-nfo"
+  },
+  {
+    "name": "Goal Rush",
+    "poster": "https://static.ppvservices.st/assets/thumb/38fc920f1e8474d74ae5314c519943ae-thumbnail.jpg",
+    "tag": "Premier League",
+    "category": "Football",
+    "uri": "pl/2026-12-30/goal-rush",
+    "starts_at": 1798659000,
+    "ends_at": 1798673400,
+    "page": "https://ppv.st/live/pl/2026-12-30/goal-rush"
+  },
+  {
+    "name": "Dundee United vs Celtic",
+    "poster": "https://static.ppvservices.st/assets/thumb/f459b85a4bc2e9f3bacb6e5606276b9a-thumbnail.jpg",
+    "tag": "SPFL Premiership",
+    "category": "Football",
+    "uri": "spfl-premiership/2026-12-30/dun-cel",
+    "starts_at": 1798659900,
+    "ends_at": 1798668900,
+    "page": "https://ppv.st/live/spfl-premiership/2026-12-30/dun-cel"
   },
   {
     "name": "NHL Network",
