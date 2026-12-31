@@ -10,14 +10,14 @@
     "page": "https://ppv.st/live/nfl-network"
   },
   {
-    "name": "Louisville Cardinals vs Auburn Tigers",
-    "poster": "https://static.ppvservices.st/assets/thumb/957e4a4440b3ac6e49b2c07baf3d14f8-thumbnail.jpg",
+    "name": "Miami Hurricanes vs Utah Utes",
+    "poster": "https://static.ppvservices.st/assets/thumb/3f98a2aacaf1679246b11f2caa9f1db8-thumbnail.jpg",
     "tag": "College Football",
     "category": "American Football",
-    "uri": "cfb/2026-12-30/lou-aub",
-    "starts_at": 1798648200,
-    "ends_at": 1798662600,
-    "page": "https://ppv.st/live/cfb/2026-12-30/lou-aub"
+    "uri": "cfb/2026-12-30/mia-utah",
+    "starts_at": 1798677000,
+    "ends_at": 1798691400,
+    "page": "https://ppv.st/live/cfb/2026-12-30/mia-utah"
   },
   {
     "name": "Fox Footy",
@@ -30,14 +30,54 @@
     "page": "https://ppv.st/live/247-fox-footy"
   },
   {
-    "name": "New Haven Chargers vs Nebraska Cornhuskers",
-    "poster": "https://static.ppvservices.st/assets/thumb/6b90695f50abf64e90da697975da6f0a-thumbnail.jpg",
+    "name": "St. John's Red Storm vs Providence Friars",
+    "poster": "https://static.ppvservices.st/assets/thumb/4a1dab40754ae679cdfa557eea8a5faf-thumbnail.jpg",
     "tag": "College Basketball",
     "category": "Basketball",
-    "uri": "cbb/2026-12-30/nhvn-neb",
-    "starts_at": 1798657200,
-    "ends_at": 1798668000,
-    "page": "https://ppv.st/live/cbb/2026-12-30/nhvn-neb"
+    "uri": "cbb/2026-12-30/sju-prov",
+    "starts_at": 1798671600,
+    "ends_at": 1798682400,
+    "page": "https://ppv.st/live/cbb/2026-12-30/sju-prov"
+  },
+  {
+    "name": "USC Trojans vs Purdue Boilermakers",
+    "poster": "https://static.ppvservices.st/assets/thumb/91f0ff954a8028535526baf04e886aa5-thumbnail.jpg",
+    "tag": "College Basketball",
+    "category": "Basketball",
+    "uri": "cbb/2026-12-30/usc-pur",
+    "starts_at": 1798671600,
+    "ends_at": 1798682400,
+    "page": "https://ppv.st/live/cbb/2026-12-30/usc-pur"
+  },
+  {
+    "name": "New Orleans Pelicans vs Detroit Pistons",
+    "poster": "https://static.ppvservices.st/assets/thumb/cb24874fb51f2003a55265a112ac5480-thumbnail.jpg",
+    "tag": "NBA",
+    "category": "Basketball",
+    "uri": "nba/2026-12-30/no-det",
+    "starts_at": 1798675200,
+    "ends_at": 1798686000,
+    "page": "https://ppv.st/live/nba/2026-12-30/no-det"
+  },
+  {
+    "name": "Washington Wizards vs Toronto Raptors",
+    "poster": "https://static.ppvservices.st/assets/thumb/fd82fc50ca4c7a90d846a1deb61c0e08-thumbnail.jpg",
+    "tag": "NBA",
+    "category": "Basketball",
+    "uri": "nba/2026-12-30/wsh-tor",
+    "starts_at": 1798677000,
+    "ends_at": 1798687800,
+    "page": "https://ppv.st/live/nba/2026-12-30/wsh-tor"
+  },
+  {
+    "name": "Duke Blue Devils vs Georgia Tech Yellow Jackets",
+    "poster": "https://static.ppvservices.st/assets/thumb/d89108b8295cc838086bb95d29cf7481-thumbnail.jpg",
+    "tag": "College Basketball",
+    "category": "Basketball",
+    "uri": "cbb/2026-12-30/duke-gt",
+    "starts_at": 1798677000,
+    "ends_at": 1798687800,
+    "page": "https://ppv.st/live/cbb/2026-12-30/duke-gt"
   },
   {
     "name": "Willow",
@@ -60,86 +100,6 @@
     "page": "https://ppv.st/live/247-fox-cricket"
   },
   {
-    "name": "2026/27 World Championships | Day 17 - Evening Session",
-    "poster": "https://static.ppvservices.st/assets/thumb/dc9cc6790faa637e3154fab50f74fa8f-thumbnail.jpg",
-    "tag": "Darts",
-    "category": "Darts",
-    "uri": "darts/2026-12-30/world-championships-day-17-evening-session",
-    "starts_at": 1798657200,
-    "ends_at": 1798675200,
-    "page": "https://ppv.st/live/darts/2026-12-30/world-championships-day-17-evening-session"
-  },
-  {
-    "name": "Coventry City vs Brentford",
-    "poster": "https://static.ppvservices.st/assets/thumb/a97340198b872d65d0b72757f76668c1-thumbnail.jpg",
-    "tag": "Premier League",
-    "category": "Football",
-    "uri": "pl/2026-12-30/cov-bre",
-    "starts_at": 1798659000,
-    "ends_at": 1798668000,
-    "page": "https://ppv.st/live/pl/2026-12-30/cov-bre"
-  },
-  {
-    "name": "Crystal Palace vs AFC Bournemouth",
-    "poster": "https://static.ppvservices.st/assets/thumb/abf8050bf09480fca543dedfbd74702b-thumbnail.jpg",
-    "tag": "Premier League",
-    "category": "Football",
-    "uri": "pl/2026-12-30/cry-bou",
-    "starts_at": 1798659000,
-    "ends_at": 1798668000,
-    "page": "https://ppv.st/live/pl/2026-12-30/cry-bou"
-  },
-  {
-    "name": "Fulham vs Arsenal",
-    "poster": "https://static.ppvservices.st/assets/thumb/4f1dcb28db4cd3bd26d0a78048d3bfac-thumbnail.jpg",
-    "tag": "Premier League",
-    "category": "Football",
-    "uri": "pl/2026-12-30/ful-ars",
-    "starts_at": 1798659000,
-    "ends_at": 1798668000,
-    "page": "https://ppv.st/live/pl/2026-12-30/ful-ars"
-  },
-  {
-    "name": "Manchester United vs Sunderland",
-    "poster": "https://static.ppvservices.st/assets/thumb/ec17aae319e05e08f3e762ceaae727c0-thumbnail.jpg",
-    "tag": "Premier League",
-    "category": "Football",
-    "uri": "pl/2026-12-30/mun-sun",
-    "starts_at": 1798659000,
-    "ends_at": 1798668000,
-    "page": "https://ppv.st/live/pl/2026-12-30/mun-sun"
-  },
-  {
-    "name": "Newcastle United vs Nottingham Forest",
-    "poster": "https://static.ppvservices.st/assets/thumb/dc18ded93c406d7f5db03ca0a849e7e4-thumbnail.jpg",
-    "tag": "Premier League",
-    "category": "Football",
-    "uri": "pl/2026-12-30/new-nfo",
-    "starts_at": 1798659000,
-    "ends_at": 1798668000,
-    "page": "https://ppv.st/live/pl/2026-12-30/new-nfo"
-  },
-  {
-    "name": "Goal Rush",
-    "poster": "https://static.ppvservices.st/assets/thumb/38fc920f1e8474d74ae5314c519943ae-thumbnail.jpg",
-    "tag": "Premier League",
-    "category": "Football",
-    "uri": "pl/2026-12-30/goal-rush",
-    "starts_at": 1798659000,
-    "ends_at": 1798673400,
-    "page": "https://ppv.st/live/pl/2026-12-30/goal-rush"
-  },
-  {
-    "name": "Dundee United vs Celtic",
-    "poster": "https://static.ppvservices.st/assets/thumb/f459b85a4bc2e9f3bacb6e5606276b9a-thumbnail.jpg",
-    "tag": "SPFL Premiership",
-    "category": "Football",
-    "uri": "spfl-premiership/2026-12-30/dun-cel",
-    "starts_at": 1798659900,
-    "ends_at": 1798668900,
-    "page": "https://ppv.st/live/spfl-premiership/2026-12-30/dun-cel"
-  },
-  {
     "name": "NHL Network",
     "poster": "https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg",
     "tag": "24/7 channel",
@@ -148,6 +108,26 @@
     "starts_at": 0,
     "ends_at": 14400,
     "page": "https://ppv.st/live/nhl-network-29780"
+  },
+  {
+    "name": "Buffalo Sabres vs Florida Panthers",
+    "poster": "https://static.ppvservices.st/assets/thumb/268800077b726a02be359e2d4e94a392-thumbnail.jpg",
+    "tag": "NHL",
+    "category": "Ice Hockey",
+    "uri": "nhl/2026-12-30/buf-fla",
+    "starts_at": 1798675200,
+    "ends_at": 1798686000,
+    "page": "https://ppv.st/live/nhl/2026-12-30/buf-fla"
+  },
+  {
+    "name": "Edmonton Oilers vs Boston Bruins",
+    "poster": "https://static.ppvservices.st/assets/thumb/28676ca5818d889dbe03b676dbb9e3a4-thumbnail.jpg",
+    "tag": "NHL",
+    "category": "Ice Hockey",
+    "uri": "nhl/2026-12-30/edm-bos",
+    "starts_at": 1798677000,
+    "ends_at": 1798687800,
+    "page": "https://ppv.st/live/nhl/2026-12-30/edm-bos"
   },
   {
     "name": "Fox League",
