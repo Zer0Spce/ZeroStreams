@@ -10,6 +10,16 @@
     "page": "https://ppv.st/live/nfl-network"
   },
   {
+    "name": "Florida Gators vs Nebraska Cornhuskers",
+    "poster": "https://static.ppvservices.st/assets/thumb/b4fe07b8dc23c9a962c7ac1d3567b55b-thumbnail.jpg",
+    "tag": "College Football",
+    "category": "American Football",
+    "uri": "cfb/2026-12-31/fla-neb",
+    "starts_at": 1798736400,
+    "ends_at": 1798750800,
+    "page": "https://ppv.st/live/cfb/2026-12-31/fla-neb"
+  },
+  {
     "name": "Fox Footy",
     "poster": "https://static.ppvservices.st/assets/thumb/514cf8272ec290889a5ce6fd299fb9c8-thumbnail.jpg",
     "tag": "24/7 channel",
@@ -18,36 +28,6 @@
     "starts_at": -60,
     "ends_at": 10740,
     "page": "https://ppv.st/live/247-fox-footy"
-  },
-  {
-    "name": "Illawarra Hawks vs South East Melbourne Phoenix",
-    "poster": "https://static.ppvservices.st/assets/thumb/bff81452e49781df7bec11c30d346caf-thumbnail.jpg",
-    "tag": "NBL",
-    "category": "Basketball",
-    "uri": "nbl/2026-12-31/hwk-pnx",
-    "starts_at": 1798698600,
-    "ends_at": 1798709400,
-    "page": "https://ppv.st/live/nbl/2026-12-31/hwk-pnx"
-  },
-  {
-    "name": "Cairns Taipans vs New Zealand Breakers",
-    "poster": "https://static.ppvservices.st/assets/thumb/bbbc8092696c22a96adf3ba9de26f3df-thumbnail.jpg",
-    "tag": "NBL",
-    "category": "Basketball",
-    "uri": "nbl/2026-12-31/cns-nzl",
-    "starts_at": 1798705800,
-    "ends_at": 1798716600,
-    "page": "https://ppv.st/live/nbl/2026-12-31/cns-nzl"
-  },
-  {
-    "name": "SUPER RIZIN.6: Nagoya\u2019s Year-End Underdog Festival",
-    "poster": "https://static.ppvservices.st/assets/thumb/4154aeee74da25f3ebf49bf934309a7d-thumbnail.jpg",
-    "tag": "MMA",
-    "category": "Combat Sports",
-    "uri": "super-rizin6-nagoyas-year-end-underdog-festival-34483",
-    "starts_at": 1798689600,
-    "ends_at": 1798732800,
-    "page": "https://ppv.st/live/super-rizin6-nagoyas-year-end-underdog-festival-34483"
   },
   {
     "name": "Willow",
