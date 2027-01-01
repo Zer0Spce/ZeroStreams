@@ -10,16 +10,6 @@
     "page": "https://ppv.st/live/nfl-network"
   },
   {
-    "name": "Baylor Bears vs Missouri Tigers",
-    "poster": "https://static.ppvservices.st/assets/thumb/b354291da918994380b5e3e35898d39c-thumbnail.jpg",
-    "tag": "College Football",
-    "category": "American Football",
-    "uri": "cfb/2026-12-31/bay-miz",
-    "starts_at": 1798763400,
-    "ends_at": 1798777800,
-    "page": "https://ppv.st/live/cfb/2026-12-31/bay-miz"
-  },
-  {
     "name": "Fox Footy",
     "poster": "https://static.ppvservices.st/assets/thumb/514cf8272ec290889a5ce6fd299fb9c8-thumbnail.jpg",
     "tag": "24/7 channel",
@@ -30,44 +20,14 @@
     "page": "https://ppv.st/live/247-fox-footy"
   },
   {
-    "name": "Brooklyn Nets vs Sacramento Kings",
-    "poster": "https://static.ppvservices.st/assets/thumb/ab28692d12509ff8fe4523b0ce516f7a-thumbnail.jpg",
-    "tag": "NBA",
+    "name": "Tasmania JackJumpers vs Perth Wildcats",
+    "poster": "https://static.ppvservices.st/assets/thumb/00e4a1fdb33e17fe50bb47b2b6ebfdfb-thumbnail.jpg",
+    "tag": "NBL",
     "category": "Basketball",
-    "uri": "nba/2026-12-31/bkn-sac",
-    "starts_at": 1798758000,
-    "ends_at": 1798768800,
-    "page": "https://ppv.st/live/nba/2026-12-31/bkn-sac"
-  },
-  {
-    "name": "UConn Huskies vs Butler Bulldogs",
-    "poster": "https://static.ppvservices.st/assets/thumb/6c3ac49157a0751a52c7110b0f4a79bd-thumbnail.jpg",
-    "tag": "College Basketball",
-    "category": "Basketball",
-    "uri": "cbb/2026-12-31/conn-btlr",
-    "starts_at": 1798761600,
-    "ends_at": 1798772400,
-    "page": "https://ppv.st/live/cbb/2026-12-31/conn-btlr"
-  },
-  {
-    "name": "Los Angeles Lakers vs New Orleans Pelicans",
-    "poster": "https://static.ppvservices.st/assets/thumb/ee8c170abe547f6de54dd03fbba20ba0-thumbnail.jpg",
-    "tag": "NBA",
-    "category": "Basketball",
-    "uri": "nba/2026-12-31/lal-no",
-    "starts_at": 1798765200,
-    "ends_at": 1798776000,
-    "page": "https://ppv.st/live/nba/2026-12-31/lal-no"
-  },
-  {
-    "name": "Miami Heat vs Oklahoma City Thunder",
-    "poster": "https://static.ppvservices.st/assets/thumb/9754b3e36138c919a7cb9c182e3bb87d-thumbnail.jpg",
-    "tag": "NBA",
-    "category": "Basketball",
-    "uri": "nba/2026-12-31/mia-okc",
-    "starts_at": 1798765200,
-    "ends_at": 1798776000,
-    "page": "https://ppv.st/live/nba/2026-12-31/mia-okc"
+    "uri": "nbl/2027-01-01/tas-per",
+    "starts_at": 1798792200,
+    "ends_at": 1798803000,
+    "page": "https://ppv.st/live/nbl/2027-01-01/tas-per"
   },
   {
     "name": "Willow",
@@ -98,46 +58,6 @@
     "starts_at": 0,
     "ends_at": 14400,
     "page": "https://ppv.st/live/nhl-network-29780"
-  },
-  {
-    "name": "Colorado Avalanche vs Utah Mammoth",
-    "poster": "https://static.ppvservices.st/assets/thumb/1ee170eaaf03ab9ad031e8d96b861793-thumbnail.jpg",
-    "tag": "NHL",
-    "category": "Ice Hockey",
-    "uri": "nhl/2026-12-31/col-uta",
-    "starts_at": 1798758000,
-    "ends_at": 1798768800,
-    "page": "https://ppv.st/live/nhl/2026-12-31/col-uta"
-  },
-  {
-    "name": "Czechia vs Canada",
-    "poster": "https://static.ppvservices.st/assets/thumb/cd98c91bba69f58f7457d4b13b213c80-thumbnail.jpg",
-    "tag": "IIHF World Juniors",
-    "category": "Ice Hockey",
-    "uri": "iihf-world-juniors/2026-12-31/cze-can",
-    "starts_at": 1798758000,
-    "ends_at": 1798767000,
-    "page": "https://ppv.st/live/iihf-world-juniors/2026-12-31/cze-can"
-  },
-  {
-    "name": "Winnipeg Jets vs Calgary Flames",
-    "poster": "https://static.ppvservices.st/assets/thumb/3da1c82f1a99c542bbe3f6b4c621eb98-thumbnail.jpg",
-    "tag": "NHL",
-    "category": "Ice Hockey",
-    "uri": "nhl/2026-12-31/wpg-cgy",
-    "starts_at": 1798765200,
-    "ends_at": 1798776000,
-    "page": "https://ppv.st/live/nhl/2026-12-31/wpg-cgy"
-  },
-  {
-    "name": "Kill Tony LIVE New Year's Eve 2026",
-    "poster": "https://static.ppvservices.st/assets/thumb/b34215465588fabefc5ed64051b4f8fc-thumbnail.jpg",
-    "tag": "PPV",
-    "category": "Miscellaneous",
-    "uri": "kill-tony-live-new-years-eve-2026-33049",
-    "starts_at": 1798763400,
-    "ends_at": 1798785000,
-    "page": "https://ppv.st/live/kill-tony-live-new-years-eve-2026-33049"
   },
   {
     "name": "Fox League",
