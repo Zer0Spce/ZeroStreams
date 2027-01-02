@@ -20,34 +20,24 @@
     "page": "https://ppv.st/live/247-fox-footy"
   },
   {
-    "name": "Orlando Magic vs Detroit Pistons",
-    "poster": "https://static.ppvservices.st/assets/thumb/5a1989b847f4d7a9161e93d7d94c2e6c-thumbnail.jpg",
-    "tag": "NBA",
+    "name": "Illawarra Hawks vs Cairns Taipans",
+    "poster": "https://static.ppvservices.st/assets/thumb/268e6f536327b4e614ae56d331fc6b76-thumbnail.jpg",
+    "tag": "NBL",
     "category": "Basketball",
-    "uri": "nba/2027-01-01/orl-det",
-    "starts_at": 1798849800,
-    "ends_at": 1798860600,
-    "page": "https://ppv.st/live/nba/2027-01-01/orl-det"
+    "uri": "nbl/2027-01-02/hwk-cns",
+    "starts_at": 1798871400,
+    "ends_at": 1798882200,
+    "page": "https://ppv.st/live/nbl/2027-01-02/hwk-cns"
   },
   {
-    "name": "Los Angeles Clippers vs Toronto Raptors",
-    "poster": "https://static.ppvservices.st/assets/thumb/6aeb18e95845b52484bbe6c8cc1d13cd-thumbnail.jpg",
-    "tag": "NBA",
+    "name": "Adelaide 36ers vs South East Melbourne Phoenix",
+    "poster": "https://static.ppvservices.st/assets/thumb/42d7a36ab190da9b6fb854fb7c8050ff-thumbnail.jpg",
+    "tag": "NBL",
     "category": "Basketball",
-    "uri": "nba/2027-01-01/lac-tor",
-    "starts_at": 1798849800,
-    "ends_at": 1798860600,
-    "page": "https://ppv.st/live/nba/2027-01-01/lac-tor"
-  },
-  {
-    "name": "Philadelphia 76ers vs Milwaukee Bucks",
-    "poster": "https://static.ppvservices.st/assets/thumb/6da702ff924381e780d596db83c6adfb-thumbnail.jpg",
-    "tag": "NBA",
-    "category": "Basketball",
-    "uri": "nba/2027-01-01/phi-mil",
-    "starts_at": 1798851600,
-    "ends_at": 1798862400,
-    "page": "https://ppv.st/live/nba/2027-01-01/phi-mil"
+    "uri": "nbl/2027-01-02/adl-pnx",
+    "starts_at": 1798878600,
+    "ends_at": 1798889400,
+    "page": "https://ppv.st/live/nbl/2027-01-02/adl-pnx"
   },
   {
     "name": "Willow",
@@ -80,16 +70,6 @@
     "page": "https://ppv.st/live/nhl-network-29780"
   },
   {
-    "name": "Minnesota Wild vs Pittsburgh Penguins",
-    "poster": "https://static.ppvservices.st/assets/thumb/c4674e95def9951303bfa6aba467b046-thumbnail.jpg",
-    "tag": "NHL",
-    "category": "Ice Hockey",
-    "uri": "nhl/2027-01-01/min-pit",
-    "starts_at": 1798844400,
-    "ends_at": 1798855200,
-    "page": "https://ppv.st/live/nhl/2027-01-01/min-pit"
-  },
-  {
     "name": "Fox League",
     "poster": "https://static.ppvservices.st/assets/thumb/5ec4933f4ae6363e151dfe5c75ad24e3-thumbnail.jpg",
     "tag": "24/7 channel",
@@ -108,16 +88,6 @@
     "starts_at": 60,
     "ends_at": 10860,
     "page": "https://ppv.st/live/tennis-channel"
-  },
-  {
-    "name": "WWE Friday Night Smackdown",
-    "poster": "https://static.ppvservices.st/assets/thumb/ec7810b68fc39115ce3510bcf9687a63-thumbnail.jpg",
-    "tag": "Wrestling",
-    "category": "Wrestling",
-    "uri": "wwe/2027-01-01",
-    "starts_at": 1798851600,
-    "ends_at": 1798862400,
-    "page": "https://ppv.st/live/wwe/2027-01-01"
   },
   {
     "name": "24/7 South Park",
